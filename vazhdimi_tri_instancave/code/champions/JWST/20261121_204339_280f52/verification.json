@@ -1,0 +1,12 @@
+{
+    "instanca": "JWST",
+    "kube_sakte": 504,
+    "kube_gjithsej": 643,
+    "perqindja": 78.38258164852255,
+    "fitness_zyrtar": -0.7087875407407408,
+    "komanda": 2774,
+    "burimi": "experiments/JWST/hibrid_gateway_20261120_225253_c46449/chromosome.npy",
+    "chromosome_sha256": "615bfbff2e8b81e534bfcc415063db3cdf8b2d78ff7743eb3cdb1e05ce5e95f3",
+    "verifikuar_me_simulatorin_zyrtar": true,
+    "optimaliteti_global_i_provuar": false
+}

@@ -1,0 +1,14 @@
+{
+    "instanca": "JWST",
+    "kube_sakte": 509,
+    "kube_gjithsej": 643,
+    "kube_sakte_fillimisht": 143,
+    "perqindja": 79.1601866251944,
+    "fitness_zyrtar": -0.7184303185185187,
+    "komanda": 2849,
+    "burimi": "experiments/JWST/route_compression_20261121_212634_e77645/chromosome.npy",
+    "champion_folder": "champions/JWST/20261121_212942_6b69fa",
+    "chromosome_sha256": "60d46cba0a315388fde2f9388efbff56a8d13c45ef8e9b6de338f9d7122a41ba",
+    "verifikuar_me_simulatorin_zyrtar": true,
+    "optimaliteti_global_i_provuar": false
+}
