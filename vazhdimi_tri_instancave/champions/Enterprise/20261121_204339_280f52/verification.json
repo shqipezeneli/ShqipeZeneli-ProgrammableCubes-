@@ -1,0 +1,12 @@
+{
+    "instanca": "Enterprise",
+    "kube_sakte": 1263,
+    "kube_gjithsej": 1472,
+    "perqindja": 85.80163043478261,
+    "fitness_zyrtar": -0.8062898591549296,
+    "komanda": 6759,
+    "burimi": "experiments/Enterprise/route_compression_20261121_203818_4258c8/chromosome.npy",
+    "chromosome_sha256": "0d11a25479d9fcb541789f0dbf841d0d4b099abdac1e7058b625d3dd6136f3e2",
+    "verifikuar_me_simulatorin_zyrtar": true,
+    "optimaliteti_global_i_provuar": false
+}

@@ -1,0 +1,14 @@
+{
+    "instanca": "Enterprise",
+    "kube_sakte": 1263,
+    "kube_gjithsej": 1472,
+    "kube_sakte_fillimisht": 336,
+    "perqindja": 85.80163043478261,
+    "fitness_zyrtar": -0.8062898591549296,
+    "komanda": 6759,
+    "burimi": "experiments/Enterprise/hibrid_gateway_20261121_205404_536a71/chromosome.npy",
+    "champion_folder": "champions/Enterprise/20261121_212942_6b69fa",
+    "chromosome_sha256": "0d11a25479d9fcb541789f0dbf841d0d4b099abdac1e7058b625d3dd6136f3e2",
+    "verifikuar_me_simulatorin_zyrtar": true,
+    "optimaliteti_global_i_provuar": false
+}
