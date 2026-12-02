@@ -1,0 +1,38 @@
+[
+    {
+        "instanca": "ISS",
+        "kube_sakte": 148,
+        "kube_gjithsej": 148,
+        "perqindja": 100.0,
+        "fitness_zyrtar": -0.9837078189300412,
+        "komanda": 749,
+        "burimi": "experiments/ISS/gateway_vazhdim_20261120_220159_20832e/chromosome.npy",
+        "chromosome_sha256": "b0d30b3cbd28ad5b39e56c09fd729f97944427ee1c61ac2071fd4e400adea33e",
+        "verifikuar_me_simulatorin_zyrtar": true,
+        "optimaliteti_global_i_provuar": false
+    },
+    {
+        "instanca": "JWST",
+        "kube_sakte": 504,
+        "kube_gjithsej": 643,
+        "perqindja": 78.38258164852255,
+        "fitness_zyrtar": -0.7087875407407408,
+        "komanda": 2774,
+        "burimi": "experiments/JWST/hibrid_gateway_20261120_225253_c46449/chromosome.npy",
+        "chromosome_sha256": "615bfbff2e8b81e534bfcc415063db3cdf8b2d78ff7743eb3cdb1e05ce5e95f3",
+        "verifikuar_me_simulatorin_zyrtar": true,
+        "optimaliteti_global_i_provuar": false
+    },
+    {
+        "instanca": "Enterprise",
+        "kube_sakte": 1263,
+        "kube_gjithsej": 1472,
+        "perqindja": 85.80163043478261,
+        "fitness_zyrtar": -0.8062898591549296,
+        "komanda": 6759,
+        "burimi": "experiments/Enterprise/route_compression_20261121_203818_4258c8/chromosome.npy",
+        "chromosome_sha256": "0d11a25479d9fcb541789f0dbf841d0d4b099abdac1e7058b625d3dd6136f3e2",
+        "verifikuar_me_simulatorin_zyrtar": true,
+        "optimaliteti_global_i_provuar": false
+    }
+]

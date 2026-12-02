@@ -1,0 +1,44 @@
+[
+    {
+        "instanca": "ISS",
+        "kube_sakte": 148,
+        "kube_gjithsej": 148,
+        "kube_sakte_fillimisht": 22,
+        "perqindja": 100.0,
+        "fitness_zyrtar": -0.9837078189300412,
+        "komanda": 749,
+        "burimi": "experiments/ISS/gateway_vazhdim_20261120_220159_20832e/chromosome.npy",
+        "champion_folder": "champions/ISS/20261121_212942_6b69fa",
+        "chromosome_sha256": "b0d30b3cbd28ad5b39e56c09fd729f97944427ee1c61ac2071fd4e400adea33e",
+        "verifikuar_me_simulatorin_zyrtar": true,
+        "optimaliteti_global_i_provuar": false
+    },
+    {
+        "instanca": "JWST",
+        "kube_sakte": 509,
+        "kube_gjithsej": 643,
+        "kube_sakte_fillimisht": 143,
+        "perqindja": 79.1601866251944,
+        "fitness_zyrtar": -0.7184303185185187,
+        "komanda": 2849,
+        "burimi": "experiments/JWST/route_compression_20261121_212634_e77645/chromosome.npy",
+        "champion_folder": "champions/JWST/20261121_212942_6b69fa",
+        "chromosome_sha256": "60d46cba0a315388fde2f9388efbff56a8d13c45ef8e9b6de338f9d7122a41ba",
+        "verifikuar_me_simulatorin_zyrtar": true,
+        "optimaliteti_global_i_provuar": false
+    },
+    {
+        "instanca": "Enterprise",
+        "kube_sakte": 1263,
+        "kube_gjithsej": 1472,
+        "kube_sakte_fillimisht": 336,
+        "perqindja": 85.80163043478261,
+        "fitness_zyrtar": -0.8062898591549296,
+        "komanda": 6759,
+        "burimi": "experiments/Enterprise/hibrid_gateway_20261121_205404_536a71/chromosome.npy",
+        "champion_folder": "champions/Enterprise/20261121_212942_6b69fa",
+        "chromosome_sha256": "0d11a25479d9fcb541789f0dbf841d0d4b099abdac1e7058b625d3dd6136f3e2",
+        "verifikuar_me_simulatorin_zyrtar": true,
+        "optimaliteti_global_i_provuar": false
+    }
+]

@@ -1,0 +1,1382 @@
+{
+  "instanca": "JWST",
+  "champion_folder": "champions/JWST/20261121_212942_6b69fa",
+  "kube_gabim": [
+    8,
+    12,
+    14,
+    18,
+    19,
+    21,
+    22,
+    28,
+    31,
+    35,
+    38,
+    39,
+    52,
+    61,
+    63,
+    74,
+    78,
+    79,
+    80,
+    81,
+    96,
+    98,
+    99,
+    103,
+    107,
+    109,
+    118,
+    121,
+    134,
+    136,
+    137,
+    139,
+    141,
+    147,
+    152,
+    158,
+    163,
+    168,
+    169,
+    175,
+    187,
+    196,
+    203,
+    205,
+    210,
+    211,
+    215,
+    219,
+    223,
+    231,
+    243,
+    248,
+    251,
+    254,
+    263,
+    275,
+    281,
+    294,
+    300,
+    307,
+    316,
+    318,
+    322,
+    326,
+    328,
+    329,
+    333,
+    336,
+    338,
+    346,
+    349,
+    357,
+    358,
+    365,
+    366,
+    367,
+    371,
+    374,
+    381,
+    383,
+    386,
+    400,
+    407,
+    411,
+    413,
+    415,
+    419,
+    420,
+    422,
+    424,
+    435,
+    443,
+    448,
+    458,
+    464,
+    466,
+    468,
+    469,
+    488,
+    494,
+    502,
+    508,
+    512,
+    514,
+    515,
+    517,
+    521,
+    522,
+    523,
+    524,
+    531,
+    536,
+    538,
+    543,
+    552,
+    555,
+    560,
+    566,
+    578,
+    586,
+    593,
+    597,
+    598,
+    601,
+    604,
+    609,
+    611,
+    612,
+    614,
+    616,
+    622,
+    625,
+    632,
+    641
+  ],
+  "kube_gabim_te_levizshem": [
+    18,
+    38,
+    78,
+    98,
+    103,
+    107,
+    134,
+    136,
+    163,
+    169,
+    196,
+    203,
+    215,
+    223,
+    263,
+    294,
+    300,
+    318,
+    326,
+    336,
+    358,
+    367,
+    419,
+    420,
+    435,
+    443,
+    448,
+    458,
+    468,
+    488,
+    494,
+    502,
+    512,
+    523,
+    536,
+    538,
+    578,
+    604,
+    622,
+    625,
+    641
+  ],
+  "kube_gabim_pika_artikulimi": [
+    8,
+    12,
+    14,
+    19,
+    21,
+    22,
+    28,
+    31,
+    35,
+    39,
+    52,
+    61,
+    63,
+    74,
+    79,
+    80,
+    81,
+    96,
+    99,
+    109,
+    118,
+    121,
+    137,
+    139,
+    141,
+    147,
+    152,
+    158,
+    168,
+    175,
+    187,
+    205,
+    210,
+    211,
+    219,
+    231,
+    243,
+    248,
+    251,
+    254,
+    275,
+    281,
+    307,
+    316,
+    322,
+    328,
+    329,
+    333,
+    338,
+    346,
+    349,
+    357,
+    365,
+    366,
+    371,
+    374,
+    381,
+    383,
+    386,
+    400,
+    407,
+    411,
+    413,
+    415,
+    422,
+    424,
+    464,
+    466,
+    469,
+    508,
+    514,
+    515,
+    517,
+    521,
+    522,
+    524,
+    531,
+    543,
+    552,
+    555,
+    560,
+    566,
+    586,
+    593,
+    597,
+    598,
+    601,
+    609,
+    611,
+    612,
+    614,
+    616,
+    632
+  ],
+  "objektiva_te_lire": [
+    {
+      "pozicioni": [
+        11,
+        13,
+        0
+      ],
+      "tipi_i_kerkuar": 0
+    },
+    {
+      "pozicioni": [
+        10,
+        1,
+        1
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        4,
+        1
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        12,
+        1
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        12,
+        13,
+        1
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        14,
+        1
+      ],
+      "tipi_i_kerkuar": 2
+    },
+    {
+      "pozicioni": [
+        10,
+        0,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        1,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        2,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        3,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        12,
+        3,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        4,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        4,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        5,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        5,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        6,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        14,
+        6,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        7,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        7,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        8,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        13,
+        8,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        8,
+        9,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        12,
+        9,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        15,
+        9,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        10,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        12,
+        10,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        9,
+        11,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        11,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        11,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        13,
+        11,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        12,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        12,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        13,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        12,
+        13,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        14,
+        2
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        9,
+        15,
+        2
+      ],
+      "tipi_i_kerkuar": 2
+    },
+    {
+      "pozicioni": [
+        10,
+        15,
+        2
+      ],
+      "tipi_i_kerkuar": 2
+    },
+    {
+      "pozicioni": [
+        10,
+        16,
+        2
+      ],
+      "tipi_i_kerkuar": 2
+    },
+    {
+      "pozicioni": [
+        11,
+        16,
+        2
+      ],
+      "tipi_i_kerkuar": 2
+    },
+    {
+      "pozicioni": [
+        9,
+        17,
+        2
+      ],
+      "tipi_i_kerkuar": 2
+    },
+    {
+      "pozicioni": [
+        10,
+        17,
+        2
+      ],
+      "tipi_i_kerkuar": 2
+    },
+    {
+      "pozicioni": [
+        11,
+        17,
+        2
+      ],
+      "tipi_i_kerkuar": 2
+    },
+    {
+      "pozicioni": [
+        10,
+        1,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        12,
+        3,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        5,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        6,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        6,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        14,
+        7,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        7,
+        8,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        15,
+        8,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        6,
+        9,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        8,
+        9,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        14,
+        9,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        15,
+        9,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        6,
+        10,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        7,
+        10,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        10,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        10,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        13,
+        10,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        9,
+        11,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        11,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        12,
+        11,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        13,
+        11,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        14,
+        11,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        15,
+        11,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        12,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        12,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        12,
+        12,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        15,
+        12,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        9,
+        13,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        8,
+        14,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        9,
+        14,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        14,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        15,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        15,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        13,
+        15,
+        3
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        9,
+        7,
+        4
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        8,
+        9,
+        4
+      ],
+      "tipi_i_kerkuar": 4
+    },
+    {
+      "pozicioni": [
+        13,
+        9,
+        4
+      ],
+      "tipi_i_kerkuar": 4
+    },
+    {
+      "pozicioni": [
+        11,
+        10,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        15,
+        10,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        8,
+        11,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        12,
+        13,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        13,
+        13,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        12,
+        14,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        13,
+        14,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        8,
+        15,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        9,
+        15,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        15,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        12,
+        15,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        13,
+        15,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        12,
+        16,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        13,
+        16,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        17,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        18,
+        4
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        10,
+        9,
+        5
+      ],
+      "tipi_i_kerkuar": 4
+    },
+    {
+      "pozicioni": [
+        11,
+        9,
+        5
+      ],
+      "tipi_i_kerkuar": 4
+    },
+    {
+      "pozicioni": [
+        12,
+        9,
+        5
+      ],
+      "tipi_i_kerkuar": 4
+    },
+    {
+      "pozicioni": [
+        9,
+        10,
+        5
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        11,
+        10,
+        5
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        10,
+        11,
+        5
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        11,
+        11,
+        5
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        11,
+        12,
+        5
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        11,
+        17,
+        5
+      ],
+      "tipi_i_kerkuar": 1
+    },
+    {
+      "pozicioni": [
+        9,
+        10,
+        6
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        10,
+        10,
+        6
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        11,
+        10,
+        6
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        12,
+        10,
+        6
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        10,
+        11,
+        6
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        11,
+        11,
+        6
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        8,
+        9,
+        7
+      ],
+      "tipi_i_kerkuar": 4
+    },
+    {
+      "pozicioni": [
+        10,
+        10,
+        7
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        11,
+        10,
+        7
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        11,
+        9,
+        8
+      ],
+      "tipi_i_kerkuar": 4
+    },
+    {
+      "pozicioni": [
+        9,
+        10,
+        8
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        10,
+        10,
+        8
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        10,
+        9,
+        9
+      ],
+      "tipi_i_kerkuar": 4
+    },
+    {
+      "pozicioni": [
+        11,
+        10,
+        9
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        11,
+        11,
+        9
+      ],
+      "tipi_i_kerkuar": 3
+    },
+    {
+      "pozicioni": [
+        11,
+        9,
+        10
+      ],
+      "tipi_i_kerkuar": 4
+    }
+  ],
+  "objektiva_me_tip_gabim": [
+    {
+      "pozicioni": [
+        12,
+        7,
+        2
+      ],
+      "tipi_i_kerkuar": 1,
+      "kubi_pengues": 203,
+      "tipi_aktual": 2
+    },
+    {
+      "pozicioni": [
+        10,
+        13,
+        2
+      ],
+      "tipi_i_kerkuar": 1,
+      "kubi_pengues": 488,
+      "tipi_aktual": 2
+    },
+    {
+      "pozicioni": [
+        12,
+        5,
+        3
+      ],
+      "tipi_i_kerkuar": 1,
+      "kubi_pengues": 326,
+      "tipi_aktual": 4
+    },
+    {
+      "pozicioni": [
+        12,
+        8,
+        3
+      ],
+      "tipi_i_kerkuar": 1,
+      "kubi_pengues": 263,
+      "tipi_aktual": 4
+    },
+    {
+      "pozicioni": [
+        11,
+        9,
+        3
+      ],
+      "tipi_i_kerkuar": 1,
+      "kubi_pengues": 523,
+      "tipi_aktual": 3
+    },
+    {
+      "pozicioni": [
+        12,
+        9,
+        3
+      ],
+      "tipi_i_kerkuar": 1,
+      "kubi_pengues": 502,
+      "tipi_aktual": 0
+    },
+    {
+      "pozicioni": [
+        16,
+        11,
+        3
+      ],
+      "tipi_i_kerkuar": 1,
+      "kubi_pengues": 614,
+      "tipi_aktual": 3
+    },
+    {
+      "pozicioni": [
+        8,
+        13,
+        3
+      ],
+      "tipi_i_kerkuar": 1,
+      "kubi_pengues": 336,
+      "tipi_aktual": 2
+    },
+    {
+      "pozicioni": [
+        9,
+        6,
+        5
+      ],
+      "tipi_i_kerkuar": 3,
+      "kubi_pengues": 80,
+      "tipi_aktual": 1
+    },
+    {
+      "pozicioni": [
+        11,
+        9,
+        6
+      ],
+      "tipi_i_kerkuar": 4,
+      "kubi_pengues": 358,
+      "tipi_aktual": 2
+    },
+    {
+      "pozicioni": [
+        11,
+        9,
+        7
+      ],
+      "tipi_i_kerkuar": 4,
+      "kubi_pengues": 367,
+      "tipi_aktual": 3
+    },
+    {
+      "pozicioni": [
+        9,
+        9,
+        8
+      ],
+      "tipi_i_kerkuar": 4,
+      "kubi_pengues": 435,
+      "tipi_aktual": 1
+    },
+    {
+      "pozicioni": [
+        12,
+        9,
+        9
+      ],
+      "tipi_i_kerkuar": 4,
+      "kubi_pengues": 281,
+      "tipi_aktual": 3
+    },
+    {
+      "pozicioni": [
+        13,
+        9,
+        9
+      ],
+      "tipi_i_kerkuar": 4,
+      "kubi_pengues": 365,
+      "tipi_aktual": 3
+    }
+  ]
+}
