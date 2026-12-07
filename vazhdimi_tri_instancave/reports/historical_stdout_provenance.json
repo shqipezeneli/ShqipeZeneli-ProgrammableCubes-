@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "source_streams": [
+    {
+      "source": "github_notebook_snapshot.ipynb",
+      "source_sha256": "773dfda5f94f58d0a506baa3fa98868384a8dadeaa829753ccf1cec49c5732a3",
+      "source_cells_1_based": [
+        159
+      ],
+      "first_batch": 1,
+      "last_batch": 151,
+      "batch_mentions": 139,
+      "stdout_sha256": "e4a46c4581528548be9705c94e143a3c3ce8b2c73142cea65b7d4448de01d0bf",
+      "scope": "Exact saved stdout, not an independent present-day replay or proof of every intermediate chromosome.",
+      "archived_stdout": "vazhdimi_tri_instancave/reports/kerkimi_historik_github_stdout.txt"
+    },
+    {
+      "source": "source_notebook.ipynb",
+      "source_sha256": "31853d4f24bd38fba42c1bcb74e165c028682962b15f1ae4be4366cda2df1cf1",
+      "source_cells_1_based": [
+        177
+      ],
+      "first_batch": 158,
+      "last_batch": 361,
+      "batch_mentions": 204,
+      "stdout_sha256": "b4dce49ddc0efb1d48fe1d0dc1831078066c419ec7e5313f877d54ee1fa0d3b1",
+      "scope": "Exact saved stdout, not an independent present-day replay or proof of every intermediate chromosome.",
+      "archived_stdout": "vazhdimi_tri_instancave/reports/kerkimi_historik_notebook_stdout.txt"
+    }
+  ],
+  "original_cells_preserved": 177,
+  "total_cells": 251,
+  "source_notebook_original_unchanged": true,
+  "optimization_rerun": false,
+  "metrics_changed": false,
+  "notebook_sha256": "8dec1fed6d9e2752be8d6982cbca5b3c3d26b329f9a1e9c6ed7fdf1745a46dce"
+}

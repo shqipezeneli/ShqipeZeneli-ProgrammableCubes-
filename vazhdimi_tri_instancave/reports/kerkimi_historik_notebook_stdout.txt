@@ -1,0 +1,707 @@
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_183024_ae9cdb.zip
+
+=== BEST-ET PARA VAZHDIMIT ===
+JWST: 523/643 kube | fitness -0.7450728740740742 | 3134 komanda
+Enterprise: 1263/1472 kube | fitness -0.8062898591549296 | 6759 komanda
+
+BATCH 158: JWST, bfs, seed 270158
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 523, fitness -0.7450728740740742
+
+BATCH 159: Enterprise, bfs, seed 270159
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 160: JWST, compression, seed 270160
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 523, fitness -0.7450728740740742
+
+BATCH 161: Enterprise, compression, seed 270161
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 162: JWST, gateway, seed 270162
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 523, fitness -0.7450728740740742
+
+BATCH 163: Enterprise, gateway, seed 270163
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_183829_046bfc.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 164: JWST, bfs, seed 270164
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 523, fitness -0.7450728740740742
+
+BATCH 165: Enterprise, bfs, seed 270165
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 166: JWST, compression, seed 270166
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 523, fitness -0.7450728740740742
+
+BATCH 167: Enterprise, compression, seed 270167
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 168: JWST, gateway, seed 270168
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 523, fitness -0.7450728740740742
+
+BATCH 169: Enterprise, gateway, seed 270169
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_184628_601c35.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 170: JWST, bfs, seed 270170
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 523, fitness -0.7450728740740742
+
+BATCH 171: Enterprise, bfs, seed 270171
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 172: JWST, compression, seed 270172
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 523, fitness -0.7450728740740742
+
+BATCH 173: Enterprise, compression, seed 270173
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 174: JWST, gateway, seed 270174
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 523, fitness -0.7450728740740742
+
+BATCH 175: Enterprise, gateway, seed 270175
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_185426_2416c4.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 176: JWST, bfs, seed 270176
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 523, fitness -0.7450728740740742
+
+BATCH 177: Enterprise, bfs, seed 270177
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 178: JWST, compression, seed 270178
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 523, fitness -0.7450728740740742
+
+BATCH 179: Enterprise, compression, seed 270179
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 180: JWST, gateway, seed 270180
+BEST I RI JWST: 524/643, fitness -0.7469919037037038, komanda 3151
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_185752_0a9814.zip
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 181: Enterprise, gateway, seed 270181
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_190054_b4f4cc.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 182: JWST, bfs, seed 270182
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 183: Enterprise, bfs, seed 270183
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 184: JWST, compression, seed 270184
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 185: Enterprise, compression, seed 270185
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 186: JWST, gateway, seed 270186
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 187: Enterprise, gateway, seed 270187
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_190852_bb6074.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 188: JWST, bfs, seed 270188
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 189: Enterprise, bfs, seed 270189
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 190: JWST, compression, seed 270190
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 191: Enterprise, compression, seed 270191
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 192: JWST, gateway, seed 270192
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 193: Enterprise, gateway, seed 270193
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_191649_14df2c.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 194: JWST, bfs, seed 270194
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 195: Enterprise, bfs, seed 270195
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 196: JWST, compression, seed 270196
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 197: Enterprise, compression, seed 270197
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 198: JWST, gateway, seed 270198
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 199: Enterprise, gateway, seed 270199
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_192446_1cb76b.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 200: JWST, bfs, seed 270200
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 201: Enterprise, bfs, seed 270201
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 202: JWST, compression, seed 270202
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 203: Enterprise, compression, seed 270203
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 204: JWST, gateway, seed 270204
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 205: Enterprise, gateway, seed 270205
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_193243_6980b4.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 206: JWST, bfs, seed 270206
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 207: Enterprise, bfs, seed 270207
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 208: JWST, compression, seed 270208
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 209: Enterprise, compression, seed 270209
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 210: JWST, gateway, seed 270210
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 211: Enterprise, gateway, seed 270211
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_194041_b8a9ab.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 212: JWST, bfs, seed 270212
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 213: Enterprise, bfs, seed 270213
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 214: JWST, compression, seed 270214
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 215: Enterprise, compression, seed 270215
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 216: JWST, gateway, seed 270216
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 217: Enterprise, gateway, seed 270217
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_194838_c9665a.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 218: JWST, bfs, seed 270218
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 219: Enterprise, bfs, seed 270219
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 220: JWST, compression, seed 270220
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 221: Enterprise, compression, seed 270221
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 222: JWST, gateway, seed 270222
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 223: Enterprise, gateway, seed 270223
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_195635_661da1.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 224: JWST, bfs, seed 270224
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 225: Enterprise, bfs, seed 270225
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 226: JWST, compression, seed 270226
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 227: Enterprise, compression, seed 270227
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 228: JWST, gateway, seed 270228
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 229: Enterprise, gateway, seed 270229
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_200432_42aba0.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 230: JWST, bfs, seed 270230
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 231: Enterprise, bfs, seed 270231
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 232: JWST, compression, seed 270232
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 233: Enterprise, compression, seed 270233
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 234: JWST, gateway, seed 270234
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 235: Enterprise, gateway, seed 270235
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_201230_57006d.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 236: JWST, bfs, seed 270236
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 237: Enterprise, bfs, seed 270237
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 238: JWST, compression, seed 270238
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 524, fitness -0.7469919037037038
+
+BATCH 239: Enterprise, compression, seed 270239
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 240: JWST, gateway, seed 270240
+BEST I RI JWST: 525/643, fitness -0.7488061481481482, komanda 3190
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_201639_3a5d9f.zip
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 241: Enterprise, gateway, seed 270241
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_201942_7dce8c.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 242: JWST, bfs, seed 270242
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 243: Enterprise, bfs, seed 270243
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 244: JWST, compression, seed 270244
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 245: Enterprise, compression, seed 270245
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 246: JWST, gateway, seed 270246
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 247: Enterprise, gateway, seed 270247
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_202739_789444.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 248: JWST, bfs, seed 270248
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 249: Enterprise, bfs, seed 270249
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 250: JWST, compression, seed 270250
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 251: Enterprise, compression, seed 270251
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 252: JWST, gateway, seed 270252
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 253: Enterprise, gateway, seed 270253
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_203537_62bfff.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 254: JWST, bfs, seed 270254
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 255: Enterprise, bfs, seed 270255
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 256: JWST, compression, seed 270256
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 257: Enterprise, compression, seed 270257
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 258: JWST, gateway, seed 270258
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 259: Enterprise, gateway, seed 270259
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_204333_005d50.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 260: JWST, bfs, seed 270260
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 261: Enterprise, bfs, seed 270261
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 262: JWST, compression, seed 270262
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 263: Enterprise, compression, seed 270263
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 264: JWST, gateway, seed 270264
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 265: Enterprise, gateway, seed 270265
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_205130_e7c993.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 266: JWST, bfs, seed 270266
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 267: Enterprise, bfs, seed 270267
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 268: JWST, compression, seed 270268
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 525, fitness -0.7488061481481482
+
+BATCH 269: Enterprise, compression, seed 270269
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 270: JWST, gateway, seed 270270
+BEST I RI JWST: 526/643, fitness -0.7506965999999999, komanda 3213
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_205516_e65d22.zip
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 526, fitness -0.7506965999999999
+
+BATCH 271: Enterprise, gateway, seed 270271
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_205819_6675be.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 272: JWST, bfs, seed 270272
+BEST I RI JWST: 527/643, fitness -0.7526442074074073, komanda 3224
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_205821_244c82.zip
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 527, fitness -0.7526442074074073
+
+BATCH 273: Enterprise, bfs, seed 270273
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 274: JWST, compression, seed 270274
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 527, fitness -0.7526442074074073
+
+BATCH 275: Enterprise, compression, seed 270275
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 276: JWST, gateway, seed 270276
+BEST I RI JWST: 528/643, fitness -0.7545870518518519, komanda 3236
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_210135_d3a94e.zip
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 528, fitness -0.7545870518518519
+
+BATCH 277: Enterprise, gateway, seed 270277
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_210438_eef5fb.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 278: JWST, bfs, seed 270278
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 528, fitness -0.7545870518518519
+
+BATCH 279: Enterprise, bfs, seed 270279
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 280: JWST, compression, seed 270280
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 528, fitness -0.7545870518518519
+
+BATCH 281: Enterprise, compression, seed 270281
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 282: JWST, gateway, seed 270282
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 528, fitness -0.7545870518518519
+
+BATCH 283: Enterprise, gateway, seed 270283
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_211236_0d32f9.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 284: JWST, bfs, seed 270284
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 528, fitness -0.7545870518518519
+
+BATCH 285: Enterprise, bfs, seed 270285
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 286: JWST, compression, seed 270286
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 528, fitness -0.7545870518518519
+
+BATCH 287: Enterprise, compression, seed 270287
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 288: JWST, gateway, seed 270288
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 528, fitness -0.7545870518518519
+
+BATCH 289: Enterprise, gateway, seed 270289
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_212033_1546c6.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 290: JWST, bfs, seed 270290
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 528, fitness -0.7545870518518519
+
+BATCH 291: Enterprise, bfs, seed 270291
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 292: JWST, compression, seed 270292
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 528, fitness -0.7545870518518519
+
+BATCH 293: Enterprise, compression, seed 270293
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 294: JWST, gateway, seed 270294
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 528, fitness -0.7545870518518519
+
+BATCH 295: Enterprise, gateway, seed 270295
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_212829_5d62fc.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 296: JWST, bfs, seed 270296
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 528, fitness -0.7545870518518519
+
+BATCH 297: Enterprise, bfs, seed 270297
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 298: JWST, compression, seed 270298
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 528, fitness -0.7545870518518519
+
+BATCH 299: Enterprise, compression, seed 270299
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 300: JWST, gateway, seed 270300
+BEST I RI JWST: 529/643, fitness -0.7564822666666667, komanda 3258
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_213255_1feee9.zip
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 301: Enterprise, gateway, seed 270301
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_213559_6b684b.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 302: JWST, bfs, seed 270302
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 303: Enterprise, bfs, seed 270303
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 304: JWST, compression, seed 270304
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 305: Enterprise, compression, seed 270305
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 306: JWST, gateway, seed 270306
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 307: Enterprise, gateway, seed 270307
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_214356_599774.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 308: JWST, bfs, seed 270308
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 309: Enterprise, bfs, seed 270309
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 310: JWST, compression, seed 270310
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 311: Enterprise, compression, seed 270311
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 312: JWST, gateway, seed 270312
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 313: Enterprise, gateway, seed 270313
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_215154_eed4a7.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 314: JWST, bfs, seed 270314
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 315: Enterprise, bfs, seed 270315
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 316: JWST, compression, seed 270316
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 317: Enterprise, compression, seed 270317
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 318: JWST, gateway, seed 270318
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 319: Enterprise, gateway, seed 270319
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_215952_776d1a.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 320: JWST, bfs, seed 270320
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 321: Enterprise, bfs, seed 270321
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 322: JWST, compression, seed 270322
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 323: Enterprise, compression, seed 270323
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 324: JWST, gateway, seed 270324
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 325: Enterprise, gateway, seed 270325
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_220753_0e6a2f.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 326: JWST, bfs, seed 270326
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 327: Enterprise, bfs, seed 270327
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 328: JWST, compression, seed 270328
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 529, fitness -0.7564822666666667
+
+BATCH 329: Enterprise, compression, seed 270329
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 330: JWST, gateway, seed 270330
+BEST I RI JWST: 530/643, fitness -0.7583631925925927, komanda 3283
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_221136_c1cfa2.zip
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 331: Enterprise, gateway, seed 270331
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_221439_fd1b4d.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 332: JWST, bfs, seed 270332
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 333: Enterprise, bfs, seed 270333
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 334: JWST, compression, seed 270334
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 335: Enterprise, compression, seed 270335
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 336: JWST, gateway, seed 270336
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 337: Enterprise, gateway, seed 270337
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_222235_ab9c7f.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 338: JWST, bfs, seed 270338
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 339: Enterprise, bfs, seed 270339
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 340: JWST, compression, seed 270340
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 341: Enterprise, compression, seed 270341
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 342: JWST, gateway, seed 270342
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 343: Enterprise, gateway, seed 270343
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_223032_c55533.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 344: JWST, bfs, seed 270344
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 345: Enterprise, bfs, seed 270345
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 346: JWST, compression, seed 270346
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 347: Enterprise, compression, seed 270347
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 348: JWST, gateway, seed 270348
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 349: Enterprise, gateway, seed 270349
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_223829_177ab4.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 350: JWST, bfs, seed 270350
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 351: Enterprise, bfs, seed 270351
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 352: JWST, compression, seed 270352
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 353: Enterprise, compression, seed 270353
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 354: JWST, gateway, seed 270354
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 355: Enterprise, gateway, seed 270355
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_224624_972171.zip
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 356: JWST, bfs, seed 270356
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 357: Enterprise, bfs, seed 270357
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 358: JWST, compression, seed 270358
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 530, fitness -0.7583631925925927
+
+BATCH 359: Enterprise, compression, seed 270359
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 360: JWST, gateway, seed 270360
+BEST I RI JWST: 531/643, fitness -0.7602441185185185, komanda 3308
+
+BACKUP I KONTROLLUAR: /kaggle/working/ESA_Projekti_Im/codex_experiments/ESA_VAZHDIM_20261204_225013_4b1a07.zip
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 531, fitness -0.7602441185185185
+
+BATCH 361: Enterprise, gateway, seed 270361

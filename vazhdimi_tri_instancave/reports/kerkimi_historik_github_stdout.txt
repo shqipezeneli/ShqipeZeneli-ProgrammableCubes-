@@ -1,0 +1,425 @@
+
+BATCH 1: Enterprise, gateway, seed 270001
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 2: JWST, bfs, seed 270002
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 509, fitness -0.7184303185185187
+
+BATCH 3: Enterprise, bfs, seed 270003
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 4: JWST, compression, seed 270004
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 509, fitness -0.7184303185185187
+
+BATCH 5: Enterprise, compression, seed 270005
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 6: JWST, gateway, seed 270006
+BEST I RI JWST: 510/643, fitness -0.7203398222222223, komanda 2868
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 510, fitness -0.7203398222222223
+
+BATCH 7: Enterprise, gateway, seed 270007
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 8: JWST, bfs, seed 270008
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 510, fitness -0.7203398222222223
+
+BATCH 9: Enterprise, bfs, seed 270009
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 10: JWST, compression, seed 270010
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 510, fitness -0.7203398222222223
+
+BATCH 11: Enterprise, compression, seed 270011
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 12: JWST, gateway, seed 270012
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 510, fitness -0.7203398222222223
+
+BATCH 13: Enterprise, gateway, seed 270013
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 14: JWST, bfs, seed 270014
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 510, fitness -0.7203398222222223
+
+BATCH 15: Enterprise, bfs, seed 270015
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 16: JWST, compression, seed 270016
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 510, fitness -0.7203398222222223
+
+BATCH 17: Enterprise, compression, seed 270017
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 18: JWST, gateway, seed 270018
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 510, fitness -0.7203398222222223
+
+BATCH 19: Enterprise, gateway, seed 270019
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 20: JWST, bfs, seed 270020
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 510, fitness -0.7203398222222223
+
+BATCH 21: Enterprise, bfs, seed 270021
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 22: JWST, compression, seed 270022
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 510, fitness -0.7203398222222223
+
+BATCH 23: Enterprise, compression, seed 270023
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 24: JWST, gateway, seed 270024
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 510, fitness -0.7203398222222223
+
+BATCH 25: Enterprise, gateway, seed 270025
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 26: JWST, bfs, seed 270026
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 510, fitness -0.7203398222222223
+
+BATCH 27: Enterprise, bfs, seed 270027
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 28: JWST, compression, seed 270028
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 510, fitness -0.7203398222222223
+
+BATCH 29: Enterprise, compression, seed 270029
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 30: JWST, gateway, seed 270030
+BEST I RI JWST: 511/643, fitness -0.7222731407407408, komanda 2882
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 511, fitness -0.7222731407407408
+
+BATCH 31: Enterprise, gateway, seed 270031
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 32: JWST, bfs, seed 270032
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 511, fitness -0.7222731407407408
+
+BATCH 33: Enterprise, bfs, seed 270033
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 34: JWST, compression, seed 270034
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 511, fitness -0.7222731407407408
+
+BATCH 35: Enterprise, compression, seed 270035
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 36: JWST, gateway, seed 270036
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 511, fitness -0.7222731407407408
+
+BATCH 37: Enterprise, gateway, seed 270037
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 38: JWST, bfs, seed 270038
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 511, fitness -0.7222731407407408
+
+BATCH 39: Enterprise, bfs, seed 270039
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 40: JWST, compression, seed 270040
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 511, fitness -0.7222731407407408
+
+BATCH 41: Enterprise, compression, seed 270041
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 42: JWST, gateway, seed 270042
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 511, fitness -0.7222731407407408
+
+BATCH 43: Enterprise, gateway, seed 270043
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 44: JWST, bfs, seed 270044
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 511, fitness -0.7222731407407408
+
+BATCH 45: Enterprise, bfs, seed 270045
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 46: JWST, compression, seed 270046
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 511, fitness -0.7222731407407408
+
+BATCH 47: Enterprise, compression, seed 270047
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 48: JWST, gateway, seed 270048
+BEST I RI JWST: 512/643, fitness -0.7241683555555555, komanda 2904
+Përfundoi: Përmirësim me dy ndihmës. | Best JWST: 512, fitness -0.7241683555555555
+
+BATCH 49: Enterprise, gateway, seed 270049
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 50: JWST, bfs, seed 270050
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 512, fitness -0.7241683555555555
+
+BATCH 51: Enterprise, bfs, seed 270051
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 52: JWST, compression, seed 270052
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 512, fitness -0.7241683555555555
+
+BATCH 53: Enterprise, compression, seed 270053
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 54: JWST, gateway, seed 270054
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 512, fitness -0.7241683555555555
+
+BATCH 55: Enterprise, gateway, seed 270055
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 56: JWST, bfs, seed 270056
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 512, fitness -0.7241683555555555
+
+BATCH 57: Enterprise, bfs, seed 270057
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 58: JWST, compression, seed 270058
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 512, fitness -0.7241683555555555
+
+BATCH 59: Enterprise, compression, seed 270059
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 60: JWST, gateway, seed 270060
+BEST I RI JWST: 513/643, fitness -0.7260826222222222, komanda 2922
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 513, fitness -0.7260826222222222
+
+BATCH 61: Enterprise, gateway, seed 270061
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 72: JWST, gateway, seed 270072
+BEST I RI JWST: 518/643, fitness -0.7357587407407407, komanda 2990
+Përfundoi: Përmirësim me dy ndihmës. | Best JWST: 518, fitness -0.7357587407407407
+
+BATCH 73: Enterprise, gateway, seed 270073
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 74: JWST, bfs, seed 270074
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 518, fitness -0.7357587407407407
+
+BATCH 75: Enterprise, bfs, seed 270075
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 76: JWST, compression, seed 270076
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 518, fitness -0.7357587407407407
+
+BATCH 77: Enterprise, compression, seed 270077
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 78: JWST, gateway, seed 270078
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 518, fitness -0.7357587407407407
+
+BATCH 79: Enterprise, gateway, seed 270079
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 80: JWST, bfs, seed 270080
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 518, fitness -0.7357587407407407
+
+BATCH 81: Enterprise, bfs, seed 270081
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 82: JWST, compression, seed 270082
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 518, fitness -0.7357587407407407
+
+BATCH 83: Enterprise, compression, seed 270083
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 84: JWST, gateway, seed 270084
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 518, fitness -0.7357587407407407
+
+BATCH 85: Enterprise, gateway, seed 270085
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 86: JWST, bfs, seed 270086
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 518, fitness -0.7357587407407407
+
+BATCH 87: Enterprise, bfs, seed 270087
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 88: JWST, compression, seed 270088
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 518, fitness -0.7357587407407407
+
+BATCH 89: Enterprise, compression, seed 270089
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 90: JWST, gateway, seed 270090
+BEST I RI JWST: 519/643, fitness -0.7376110888888889, komanda 3021
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 519, fitness -0.7376110888888889
+
+BATCH 91: Enterprise, gateway, seed 270091
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 92: JWST, bfs, seed 270092
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 519, fitness -0.7376110888888889
+
+BATCH 93: Enterprise, bfs, seed 270093
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 94: JWST, compression, seed 270094
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 519, fitness -0.7376110888888889
+
+BATCH 95: Enterprise, compression, seed 270095
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 96: JWST, gateway, seed 270096
+BEST I RI JWST: 520/643, fitness -0.7394967777777778, komanda 3045
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 520, fitness -0.7394967777777778
+
+BATCH 97: Enterprise, gateway, seed 270097
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 98: JWST, bfs, seed 270098
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 520, fitness -0.7394967777777778
+
+BATCH 99: Enterprise, bfs, seed 270099
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 100: JWST, compression, seed 270100
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 520, fitness -0.7394967777777778
+
+BATCH 101: Enterprise, compression, seed 270101
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 102: JWST, gateway, seed 270102
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 520, fitness -0.7394967777777778
+
+BATCH 103: Enterprise, gateway, seed 270103
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 104: JWST, bfs, seed 270104
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 520, fitness -0.7394967777777778
+
+BATCH 105: Enterprise, bfs, seed 270105
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 106: JWST, compression, seed 270106
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 520, fitness -0.7394967777777778
+
+BATCH 107: Enterprise, compression, seed 270107
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 108: JWST, gateway, seed 270108
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 110: JWST, bfs, seed 270110
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 520, fitness -0.7394967777777778
+
+BATCH 111: Enterprise, bfs, seed 270111
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 112: JWST, compression, seed 270112
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 520, fitness -0.7394967777777778
+
+BATCH 113: Enterprise, compression, seed 270113
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 114: JWST, gateway, seed 270114
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 116: JWST, bfs, seed 270116
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 520, fitness -0.7394967777777778
+
+BATCH 117: Enterprise, bfs, seed 270117
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 118: JWST, compression, seed 270118
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 520, fitness -0.7394967777777778
+
+BATCH 119: Enterprise, compression, seed 270119
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 120: JWST, gateway, seed 270120
+BEST I RI JWST: 521/643, fitness -0.7414348592592593, komanda 3058
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 121: Enterprise, gateway, seed 270121
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 122: JWST, bfs, seed 270122
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 123: Enterprise, bfs, seed 270123
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 124: JWST, compression, seed 270124
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 125: Enterprise, compression, seed 270125
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 126: JWST, gateway, seed 270126
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 127: Enterprise, gateway, seed 270127
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 128: JWST, bfs, seed 270128
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 129: Enterprise, bfs, seed 270129
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 130: JWST, compression, seed 270130
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 131: Enterprise, compression, seed 270131
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 132: JWST, gateway, seed 270132
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 133: Enterprise, gateway, seed 270133
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 134: JWST, bfs, seed 270134
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 135: Enterprise, bfs, seed 270135
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 136: JWST, compression, seed 270136
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 137: Enterprise, compression, seed 270137
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 138: JWST, gateway, seed 270138
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 139: Enterprise, gateway, seed 270139
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 140: JWST, bfs, seed 270140
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 141: Enterprise, bfs, seed 270141
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 142: JWST, compression, seed 270142
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 143: Enterprise, compression, seed 270143
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 144: JWST, gateway, seed 270144
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 145: Enterprise, gateway, seed 270145
+Përfundoi: U arrit kufiri kohor ose i grafeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 146: JWST, bfs, seed 270146
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 147: Enterprise, bfs, seed 270147
+Përfundoi: Nuk u gjet përmirësim me rrugë direkte. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 148: JWST, compression, seed 270148
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best JWST: 521, fitness -0.7414348592592593
+
+BATCH 149: Enterprise, compression, seed 270149
+Përfundoi: Përfundoi kontrolli i të gjitha grupeve. | Best Enterprise: 1263, fitness -0.8062898591549296
+
+BATCH 150: JWST, gateway, seed 270150
+BEST I RI JWST: 522/643, fitness -0.7431062148148149, komanda 3127
+Përfundoi: Përmirësim me kthim sipas tipit. | Best JWST: 522, fitness -0.7431062148148149
+
+BATCH 151: Enterprise, gateway, seed 270151
