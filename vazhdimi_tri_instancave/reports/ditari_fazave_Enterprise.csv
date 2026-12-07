@@ -1,0 +1,1013 @@
+﻿burimi,metoda,statusi,kube_para,kube_pas,fitness_para,fitness_pas,komanda_para,komanda_pas,sekonda_muri,sekonda_cpu,vendim,logu
+Log operatori,single_bridge,completed,,1273,,-0.8148435993740221,,,213.67123980005272,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\series_Enterprise_1796485543892940200.json
+Log operatori,bfs_closure,completed,,,,,,,1.8694850999163464,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\series_Enterprise_1796485543892940200.json
+Log operatori,multi_bridge,completed,,1273,,-0.8148435993740221,,,180.08484839997254,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\series_Enterprise_1796485543892940200.json
+Log operatori,bfs_closure,completed,,,,,,,5.634280600002967,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\series_Enterprise_1796485543892940200.json
+Log operatori,diverse_gateway,completed,,,,,,,120.03047500003595,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\series_Enterprise_1796485543892940200.json
+Log operatori,intermediate_pool,completed,,,,,,,180.25072690006346,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\series_Enterprise_1796485543892940200.json
+Log operatori,single_bridge,completed,,1274,,-0.8156806885758999,,,52.06724799994845,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\series_Enterprise_1796485543892940200.json
+Log operatori,bfs_closure,completed,,,,,,,1.4522569000255316,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\series_Enterprise_1796485543892940200.json
+Log operatori,multi_bridge,completed,,1275,,-0.8165192175273865,,,180.0514229000546,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\series_Enterprise_1796485543892940200.json
+Log operatori,bfs_closure,completed,,,,,,,4.393130199983716,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\series_Enterprise_1796485543892940200.json
+Log operatori,diverse_gateway,completed,,,,,,,2888.5001202999847,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\series_Enterprise_1796485543892940200.json
+Log operatori,intermediate_pool,completed,,,,,,,6572.127681700047,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\series_Enterprise_1796485543892940200.json
+Log operatori,interleaved_actor_cycle_pruning,completed,,,,,,,63.719294199952856,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\actor_cycles_Enterprise_1796499494359757100.json
+Log operatori,wrong_type_blocker_support,completed,1426,1427,-0.9368065101721441,-0.9376162441314555,15767,15816,18.279888899996877,,Me përmirësim,logs\blocker_bridge_Enterprise_00fe6688f0c44ac89ab20b2da14e41fd.json
+Log operatori,wrong_type_blocker_support,completed,1425,1425,-0.9359233489827858,-0.9359233489827858,15769,15769,589.7181741000386,,Pa përmirësim,logs\blocker_bridge_Enterprise_049ddac69e8140b9bf16f92e7f8d4e8b.json
+Log operatori,wrong_type_blocker_support,completed,1406,1407,-0.9204160250391237,-0.9212056025039124,14923,14986,14.879989299923182,,Me përmirësim,logs\blocker_bridge_Enterprise_04f65a7ed93e441d991c70f39080617c.json
+Log operatori,wrong_type_blocker_support,completed,1417,1418,-0.9293475743348985,-0.9301889827856026,15445,15472,5.537956399959512,,Me përmirësim,logs\blocker_bridge_Enterprise_079e53ade0e0427f8056dc91976afea0.json
+Log operatori,wrong_type_blocker_support,completed,1417,1417,-0.9293475743348985,-0.9293475743348985,15445,15445,15.001883600023575,,Pa përmirësim,logs\blocker_bridge_Enterprise_0bda759b8b6b450ab6eca6ca39b4e612.json
+Log operatori,wrong_type_blocker_support,completed,1432,1433,-0.9407189984350547,-0.9415791236306729,16718,16732,12.500366299995221,,Me përmirësim,logs\blocker_bridge_Enterprise_2313e17167674faeb77951d634c8b923.json
+Log operatori,wrong_type_blocker_support,completed,1401,1402,-0.9171836932707355,-0.9180092644757434,14111,14149,9.60331719997339,,Me përmirësim,logs\blocker_bridge_Enterprise_24a9fb30eba74e738ead8edf438c0525.json
+Log operatori,wrong_type_blocker_support,completed,1432,1433,-0.9407189984350547,-0.9415258528951487,16718,16769,12.917882999987341,,Me përmirësim,logs\blocker_bridge_Enterprise_316012a22997478bb2027da1b19556f6.json
+Log operatori,wrong_type_blocker_support,completed,1429,1430,-0.9385273552425666,-0.9394018779342721,16406,16410,7.1407087000552565,,Me përmirësim,logs\blocker_bridge_Enterprise_3233e12722f7406d8f96fafc35f46175.json
+Log operatori,wrong_type_blocker_support,completed,1428,1429,-0.9378198435054772,-0.938645414710485,16286,16324,7.229215699946508,,Me përmirësim,logs\blocker_bridge_Enterprise_338423f25c1f406692678efa640791bd.json
+Log operatori,wrong_type_blocker_support,completed,1405,1406,-0.9201332394366197,-0.9209156181533645,14508,14576,9.561733499984257,,Me përmirësim,logs\blocker_bridge_Enterprise_3410942d48b34f90b8d14c5246f387cb.json
+Log operatori,wrong_type_blocker_support,completed,1438,1439,-0.9456191549295775,-0.946477840375587,16983,16998,8.291820799931884,,Me përmirësim,logs\blocker_bridge_Enterprise_49f4da43b54e4783a483648698563660.json
+Log operatori,wrong_type_blocker_support,completed,1417,1418,-0.9293922065727701,-0.9302451330203444,15414,15433,5.897453899960965,,Me përmirësim,logs\blocker_bridge_Enterprise_4bc909af65fc4d259af157618de01ae1.json
+Log operatori,wrong_type_blocker_support,completed,1399,1399,-0.915513834115806,-0.915513834115806,14048,14048,15.01241789991036,,Pa përmirësim,logs\blocker_bridge_Enterprise_5269a6c5a45c4d65a47bcef17469b5b1.json
+Log operatori,wrong_type_blocker_support,completed,1429,1430,-0.9385259154929577,-0.9393903599374022,16407,16418,8.181827599997632,,Me përmirësim,logs\blocker_bridge_Enterprise_6370c52ed5134522b018fd9ae7db36ad.json
+Log operatori,wrong_type_blocker_support,completed,1417,1418,-0.9293907668231612,-0.9302264162754305,15415,15446,7.939734400017187,,Me përmirësim,logs\blocker_bridge_Enterprise_6771bdfdb9d34dcca053ace9e0a6379d.json
+Log operatori,wrong_type_blocker_support,completed,1425,1426,-0.9358988732394368,-0.9367561189358373,15786,15802,12.692731100018136,,Me përmirësim,logs\blocker_bridge_Enterprise_6888fa8b627b40eeaf4646d7946953a7.json
+Log operatori,wrong_type_blocker_support,completed,1430,1431,-0.9394393114241001,-0.9402850391236307,16384,16408,15.228200100013055,,Me përmirësim,logs\blocker_bridge_Enterprise_6a261ca8aa0e4cfbbc82ef0728565cea.json
+Log operatori,wrong_type_blocker_support,completed,1417,1418,-0.9293461345852896,-0.9301486697965572,15446,15500,5.691829800023697,,Me përmirësim,logs\blocker_bridge_Enterprise_6ee4aae018c643b28dd41a81384d2dc5.json
+Log operatori,wrong_type_blocker_support,completed,1407,1408,-0.9215842566510172,-0.9224487010954616,14723,14734,11.17754269996658,,Me përmirësim,logs\blocker_bridge_Enterprise_804d02b7bbdc4ee199d3fe9a4c3ef4c7.json
+Log operatori,wrong_type_blocker_support,completed,1425,1426,-0.9359046322378718,-0.9367186854460096,15782,15828,18.177283399971202,,Me përmirësim,logs\blocker_bridge_Enterprise_86845627a0684c8ebfac28cefa47de21.json
+Log operatori,wrong_type_blocker_support,completed,1428,1429,-0.93784,-0.9386468544600939,16272,16323,7.483119299984537,,Me përmirësim,logs\blocker_bridge_Enterprise_8687bd9d6e7e4c06998f9d2da277ba73.json
+Log operatori,wrong_type_blocker_support,completed,1417,1418,-0.9293907668231612,-0.9302019405320814,15415,15463,7.106764399912208,,Me përmirësim,logs\blocker_bridge_Enterprise_86cae235b62f4167b241cf86c69ccddc.json
+Log operatori,wrong_type_blocker_support,completed,1417,1417,-0.9293461345852896,-0.9293461345852896,15446,15446,15.006956700002775,,Pa përmirësim,logs\blocker_bridge_Enterprise_88be1a424d52417d941994fe621d8302.json
+Log operatori,wrong_type_blocker_support,completed,1428,1429,-0.937834241001565,-0.938682848200313,16276,16298,8.106053499970585,,Me përmirësim,logs\blocker_bridge_Enterprise_8a9614dba33b411caf759a9b51549856.json
+Log operatori,wrong_type_blocker_support,completed,1418,1419,-0.9302912050078247,-0.9311225352112678,15401,15435,16.15828179998789,,Me përmirësim,logs\blocker_bridge_Enterprise_8c02b56ac1a949189f5a951e43923db2.json
+Log operatori,wrong_type_blocker_support,completed,1431,1432,-0.9403224726134585,-0.94113220657277,16382,16431,17.3924639999168,,Me përmirësim,logs\blocker_bridge_Enterprise_949fb80677ce426f863be046a0a3c5f3.json
+Log operatori,wrong_type_blocker_support,completed,1401,1402,-0.9168669483568074,-0.9176637245696401,14331,14389,10.627489499980584,,Me përmirësim,logs\blocker_bridge_Enterprise_9a9c0b2c4278405c873e90261c305be7.json
+Log operatori,wrong_type_blocker_support,completed,1416,1417,-0.9285090453834117,-0.9293346165884195,15416,15454,5.819366300012916,,Me përmirësim,logs\blocker_bridge_Enterprise_9eea119c4dad4ea3941e609d8c60f322.json
+Log operatori,wrong_type_blocker_support,completed,1416,1417,-0.9285076056338029,-0.9293605320813771,15417,15436,5.763161899987608,,Me përmirësim,logs\blocker_bridge_Enterprise_a69c3cd91f454b168704369c55abc7fa.json
+Log operatori,wrong_type_blocker_support,completed,1429,1430,-0.938524475743349,-0.939335649452269,16408,16456,7.828055800055154,,Me përmirësim,logs\blocker_bridge_Enterprise_a7644c7c8bad4f4a817c0f05dbf89fc1.json
+Log operatori,wrong_type_blocker_support,completed,1430,1431,-0.9394393114241001,-0.9402562441314554,16384,16428,17.224497899995185,,Me përmirësim,logs\blocker_bridge_Enterprise_ae0716edebc44ba49876b8f6533a07ae.json
+Log operatori,wrong_type_blocker_support,completed,1432,1433,-0.9406959624413146,-0.9415575273865414,16734,16747,10.149159500026144,,Me përmirësim,logs\blocker_bridge_Enterprise_b1dd2d2d51ef4ddca36c257e6d174ff0.json
+Log operatori,wrong_type_blocker_support,completed,1425,1426,-0.935903192488263,-0.9367676369327075,15783,15794,15.695307499961928,,Me përmirësim,logs\blocker_bridge_Enterprise_bf682380970048e68fb44651cbc57d1a.json
+Log operatori,wrong_type_blocker_support,completed,1416,1417,-0.9285090453834117,-0.9293446948356808,15416,15447,5.827056600013748,,Me përmirësim,logs\blocker_bridge_Enterprise_c25f14b144214813b9312d04b119335c.json
+Log operatori,wrong_type_blocker_support,completed,1406,1407,-0.9204160250391237,-0.9212689514866979,14923,14942,13.564966100035235,,Me përmirësim,logs\blocker_bridge_Enterprise_c6587422c1e64e229c9b6c22d8fe8b0d.json
+Log operatori,wrong_type_blocker_support,completed,1402,1403,-0.917938716744914,-0.9187455712050079,14198,14249,13.371516400016844,,Me përmirësim,logs\blocker_bridge_Enterprise_d2322efb40554c90aa2485c59ecf80db.json
+Log operatori,wrong_type_blocker_support,completed,1406,1407,-0.9204160250391237,-0.9212646322378716,14923,14945,11.303752499981783,,Me përmirësim,logs\blocker_bridge_Enterprise_d35e38d8db77447ea8a6525ebd97dde1.json
+Log operatori,wrong_type_blocker_support,completed,1408,1409,-0.922409827856025,-0.9232267605633803,14761,14805,11.392651200061664,,Me përmirësim,logs\blocker_bridge_Enterprise_d99059dab16a4e2f9d5a2053936ca03a.json
+Log operatori,wrong_type_blocker_support,completed,1438,1439,-0.9456177151799686,-0.946453364632238,16984,17015,8.240459199994802,,Me përmirësim,logs\blocker_bridge_Enterprise_db02141857904426a75fb9fae1df7db0.json
+Log operatori,wrong_type_blocker_support,completed,1404,1405,-0.9193638184663536,-0.920180751173709,14431,14475,9.195488900062628,,Me përmirësim,logs\blocker_bridge_Enterprise_df87600d045d49e19a6010209b2ea2d6.json
+Log operatori,wrong_type_blocker_support,completed,1429,1429,-0.9385273552425666,-0.9385273552425666,16406,16406,15.021747500053607,,Pa përmirësim,logs\blocker_bridge_Enterprise_e18546fd0fda4a2ea34dd1464bc7bbd5.json
+Log operatori,wrong_type_blocker_support,completed,1417,1418,-0.9293907668231612,-0.9301702660406886,15415,15485,5.7104088999331,,Me përmirësim,logs\blocker_bridge_Enterprise_e329bd7dbdf048e497bc03feb5a5bb5d.json
+Log operatori,wrong_type_blocker_support,completed,1417,1418,-0.9294526760563382,-0.9303214397496088,15372,15380,5.64478950004559,,Me përmirësim,logs\blocker_bridge_Enterprise_e5e38729e68e4cb0951ef8513c3811a4.json
+Log operatori,wrong_type_blocker_support,completed,1428,1428,-0.93784,-0.93784,16272,16272,15.015665799961425,,Pa përmirësim,logs\blocker_bridge_Enterprise_e718dadd14d2473b8c5e26b74cf324a4.json
+Log operatori,wrong_type_blocker_support,completed,1432,1433,-0.9406959624413146,-0.9415488888888889,16734,16753,14.085030099959113,,Me përmirësim,logs\blocker_bridge_Enterprise_ea714b9ed774465c97ef6218444a811a.json
+Log operatori,wrong_type_blocker_support,completed,1406,1407,-0.9204160250391237,-0.9212084820031298,14923,14984,11.161644699983299,,Me përmirësim,logs\blocker_bridge_Enterprise_ed9e556cf6c648eea2c8de9576ed286d.json
+Log operatori,wrong_type_blocker_support,completed,1399,1400,-0.915513834115806,-0.9163682003129889,14048,14066,10.162971100071445,,Me përmirësim,logs\blocker_bridge_Enterprise_ee283e440d29428e9977020ce13c495a.json
+Log operatori,wrong_type_blocker_support,completed,1405,1406,-0.919967668231612,-0.9207716431924882,14623,14676,8.821975399972871,,Me përmirësim,logs\blocker_bridge_Enterprise_ef2f9583546340928586aae2fb9263d5.json
+Log operatori,wrong_type_blocker_support,completed,1416,1417,-0.9285090453834117,-0.9293547730829421,15416,15440,15.686344799934886,,Me përmirësim,logs\blocker_bridge_Enterprise_fa2a52aac64f4439a784160007d75dba.json
+Log operatori,wrong_type_blocker_support,completed,1406,1407,-0.9204548982785603,-0.9212919874804381,14896,14926,9.2966666999273,,Me përmirësim,logs\blocker_bridge_Enterprise_faa59b327ca7489e9ff583fd6a1399e4.json
+Log operatori,recent_checkpoint_branch,completed,1347,1349,-0.8738007198748045,-0.8753813145539907,,,385.0570089999819,,Me përmirësim,logs\branch_Enterprise_1105001.json
+Log operatori,compound_bridge_bfs_gateway,completed,1345,1347,-0.8721510172143975,-0.8738007198748045,11150,11227,300.09603959997185,,Me përmirësim,logs\compound_bridge_Enterprise_1796502991287981600.json
+Log operatori,compound_bridge_bfs_gateway,completed,1349,1350,-0.8754633802816901,-0.8763177464788734,11295,11313,1180.409781800001,,Me përmirësim,logs\compound_bridge_Enterprise_1796506266911551300.json
+Log operatori,compound_bridge_bfs_gateway,completed,1368,1370,-0.8906755555555557,-0.8923194992175274,12346,12427,240.12112639995757,,Me përmirësim,logs\compound_bridge_Enterprise_1796514914463750100.json
+Log operatori,compound_bridge_bfs_gateway,completed,1388,1390,-0.9066355555555556,-0.9082017527386541,13489,13624,240.09990790009033,,Me përmirësim,logs\compound_bridge_Enterprise_1796521621938909700.json
+Log operatori,compound_bridge_bfs_gateway,completed,1411,1413,-0.9247886384976527,-0.926465696400626,14943,15001,70.13189680001233,,Me përmirësim,logs\compound_bridge_Enterprise_1796559295569479000.json
+Log operatori,compound_bridge_bfs_gateway,completed,1412,1414,-0.9254990297339593,-0.9271876056338029,15061,15111,70.10760720004328,,Me përmirësim,logs\compound_bridge_Enterprise_1796559479232403200.json
+Log operatori,compound_bridge_bfs_gateway,completed,1421,1424,-0.9327304851330203,-0.9352547104851332,15541,15622,240.12747350009158,,Me përmirësim,logs\compound_bridge_Enterprise_1796576027697973400.json
+Log operatori,compound_bridge_bfs_gateway,completed,1427,1427,-0.937673834115806,-0.937673834115806,15776,15776,240.0820631000679,,Pa përmirësim,logs\compound_bridge_Enterprise_1796581316142448400.json
+Log operatori,compound_bridge_bfs_gateway,completed,1427,1427,-0.9376162441314555,-0.9376162441314555,15816,15816,70.13678749999963,,Pa përmirësim,logs\compound_bridge_Enterprise_1796582741917948300.json
+Log operatori,compound_bridge_bfs_gateway,completed,1427,1427,-0.9376162441314555,-0.9376162441314555,15816,15816,70.14892639999744,,Pa përmirësim,logs\compound_bridge_Enterprise_1796582919770248300.json
+Log operatori,compound_bridge_bfs_gateway,completed,1427,1427,-0.9375773708920189,-0.9375773708920189,15843,15843,5.862596800085157,,Pa përmirësim,logs\compound_bridge_Enterprise_1796583035481334700.json
+Log operatori,compound_bridge_bfs_gateway,completed,1430,1430,-0.9398323630672926,-0.9398323630672926,16111,16111,240.13654339988716,,Pa përmirësim,logs\compound_bridge_Enterprise_1796584523634033500.json
+Log operatori,compound_bridge_bfs_gateway,completed,1433,1434,-0.9419347417840375,-0.9427070422535212,16485,16560,208.6080811000429,,Me përmirësim,logs\compound_bridge_Enterprise_1796587083309566500.json
+Log operatori,compound_bridge_bfs_gateway,completed,1434,1434,-0.9427401564945227,-0.9427401564945227,16537,16537,42.91431540006306,,Pa përmirësim,logs\compound_bridge_Enterprise_1796590078981889000.json
+Log operatori,compound_bridge_bfs_gateway,completed,1436,1437,-0.9442876369327073,-0.9450743348982786,16685,16750,240.09709360008128,,Me përmirësim,logs\compound_bridge_Enterprise_1796593369709933600.json
+Log operatori,compound_bridge_bfs_gateway,completed,1437,1437,-0.9450901721439751,-0.9450901721439751,16739,16739,240.0877984999679,,Pa përmirësim,logs\compound_bridge_Enterprise_1796595633215073300.json
+Log operatori,compound_bridge_bfs_gateway,completed,1436,1436,-0.9440860719874804,-0.9440860719874804,16825,16825,70.08472339995205,,Pa përmirësim,logs\compound_bridge_Enterprise_1796597277065650600.json
+Log operatori,compound_bridge_bfs_gateway,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,313.42992429994047,,Pa përmirësim,logs\compound_bridge_Enterprise_1796599065816805600.json
+Log operatori,compound_bridge_bfs_gateway,completed,1439,1440,-0.9466088575899844,-0.9474661032863849,16907,16923,240.17011730000377,,Me përmirësim,logs\compound_bridge_Enterprise_1796601761862162300.json
+Log operatori,compound_bridge_bfs_gateway,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,240.09670150000602,,Pa përmirësim,logs\compound_bridge_Enterprise_1796606652597617900.json
+Log operatori,compound_bridge_bfs_gateway,completed,1440,1441,-0.9474689827856025,-0.9482931142410016,16921,16960,240.13578389992472,,Me përmirësim,logs\compound_bridge_Enterprise_1796608835572156900.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,240.09492840000894,,Pa përmirësim,logs\compound_bridge_Enterprise_1796610756661664300.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,240.10494910005946,,Pa përmirësim,logs\compound_bridge_Enterprise_1796613726172004400.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,240.0876368000172,,Pa përmirësim,logs\compound_bridge_Enterprise_1796618129779549500.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,240.14643439999782,,Pa përmirësim,logs\compound_bridge_Enterprise_1796621065744224700.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,70.14796609990299,,Pa përmirësim,logs\compound_bridge_Enterprise_1796621697726874000.json
+Log operatori,compound_bridge_bfs_gateway,completed,1441,1441,-0.9482312050078247,-0.9482312050078247,17003,17003,70.13690959999803,,Pa përmirësim,logs\compound_bridge_Enterprise_1796621878689750900.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,240.13134309998713,,Pa përmirësim,logs\compound_bridge_Enterprise_1796623310819215300.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,240.11677959992085,,Pa përmirësim,logs\compound_bridge_Enterprise_1796625522791924100.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,70.129159300006,,Pa përmirësim,logs\compound_bridge_Enterprise_1796628386914956400.json
+Log operatori,compound_bridge_bfs_gateway,completed,1441,1441,-0.9482312050078247,-0.9482312050078247,17003,17003,70.07971339998767,,Pa përmirësim,logs\compound_bridge_Enterprise_1796628564476942200.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,240.1263732999796,,Pa përmirësim,logs\compound_bridge_Enterprise_1796630748876226900.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,240.14617349999025,,Pa përmirësim,logs\compound_bridge_Enterprise_1796632933457375300.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,70.35396229999606,,Pa përmirësim,logs\compound_bridge_Enterprise_1796634301391929600.json
+Log operatori,compound_bridge_bfs_gateway,completed,1441,1441,-0.9482312050078247,-0.9482312050078247,17003,17003,70.33284080005251,,Pa përmirësim,logs\compound_bridge_Enterprise_1796634504104359200.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,240.14848049997818,,Pa përmirësim,logs\compound_bridge_Enterprise_1796635935575715600.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,240.09801079996396,,Pa përmirësim,logs\compound_bridge_Enterprise_1796638137196651800.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,70.09383860009257,,Pa përmirësim,logs\compound_bridge_Enterprise_1796640279169187200.json
+Log operatori,compound_bridge_bfs_gateway,completed,1441,1441,-0.9482312050078247,-0.9482312050078247,17003,17003,70.07914839999285,,Pa përmirësim,logs\compound_bridge_Enterprise_1796640456711204700.json
+Log operatori,compound_bridge_bfs_gateway,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,240.1588751000818,,Pa përmirësim,logs\compound_bridge_Enterprise_1796643401867159600.json
+Log operatori,compound_bridge_bfs_gateway,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,240.11514710006304,,Pa përmirësim,logs\compound_bridge_Enterprise_1796645652730949100.json
+Log operatori,compound_bridge_bfs_gateway,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,70.10502079990692,,Pa përmirësim,logs\compound_bridge_Enterprise_1796646990604930000.json
+Log operatori,compound_bridge_bfs_gateway,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,240.36307310010307,,Pa përmirësim,logs\compound_bridge_Enterprise_1796657864266665900.json
+Log operatori,cooperative_three_cube_astar,completed,1351,1351,-0.8770713302034429,-0.8771418779342722,11401,11352,364.8438771999208,,Me përmirësim,logs\cooperative_astar_Enterprise_1796511196809984300.json
+Log operatori,cooperative_three_cube_astar,completed,1370,1370,-0.8923194992175274,-0.8923756494522692,12427,12388,300.1091365000466,,Me përmirësim,logs\cooperative_astar_Enterprise_1796515216877528900.json
+Log operatori,cooperative_four_cube_astar,completed,1383,1383,-0.9026804694835682,-0.9027524569640063,13179,13129,301.74522039992735,,Me përmirësim,logs\cooperative_astar_Enterprise_1796520294762971800.json
+Log operatori,cooperative_three_cube_astar,completed,1390,1390,-0.9082017527386541,-0.9082550234741783,13624,13587,300.0049468999496,,Me përmirësim,logs\cooperative_astar_Enterprise_1796521925001385100.json
+Log operatori,cooperative_four_cube_astar,completed,1410,1410,-0.9240480125195618,-0.9240638497652582,14846,14835,300.5064274999313,,Me përmirësim,logs\cooperative_astar_Enterprise_1796556636346311700.json
+Log operatori,cooperative_three_cube_astar,completed,1414,1414,-0.9271876056338029,-0.9272624726134586,15111,15059,300.00218379998114,,Me përmirësim,logs\cooperative_astar_Enterprise_1796559782079828300.json
+Log operatori,cooperative_four_cube_astar,completed,1419,1419,-0.9312074804381848,-0.931218998435055,15376,15368,13387.741567900055,,Me përmirësim,logs\cooperative_astar_Enterprise_1796574623299699500.json
+Log operatori,cooperative_three_cube_astar,completed,1424,1424,-0.9352547104851332,-0.9352892644757433,15622,15598,300.0217721000081,,Me përmirësim,logs\cooperative_astar_Enterprise_1796576330676501200.json
+Log operatori,cooperative_four_cube_astar,completed,1425,1425,-0.9360917996870111,-0.9361090766823162,15652,15640,254.17760620010085,,Me përmirësim,logs\cooperative_astar_Enterprise_1796578048644766400.json
+Log operatori,cooperative_three_cube_astar,completed,1427,1427,-0.937673834115806,-0.9376896713615023,15776,15765,141.50031679996755,,Me përmirësim,logs\cooperative_astar_Enterprise_1796581459883838900.json
+Log operatori,cooperative_four_cube_astar,completed,1429,1429,-0.9390039123630672,-0.9390168701095462,16075,16066,158.4277723999694,,Me përmirësim,logs\cooperative_astar_Enterprise_1796583196896451600.json
+Log operatori,cooperative_three_cube_astar,completed,1430,1430,-0.9398323630672926,-0.9398323630672926,16111,16111,49.54313450003974,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796584576331879600.json
+Log operatori,cooperative_four_cube_astar,completed,1431,1431,-0.9405672300469483,-0.940575868544601,16212,16206,131.7264621000504,,Me përmirësim,logs\cooperative_astar_Enterprise_1796586157169011900.json
+Log operatori,cooperative_three_cube_astar,completed,1434,1434,-0.9427070422535212,-0.942714241001565,16560,16555,98.50085430010222,,Me përmirësim,logs\cooperative_astar_Enterprise_1796587184959513400.json
+Log operatori,cooperative_four_cube_astar,completed,1436,1436,-0.9442602816901409,-0.9442732394366198,16704,16695,203.77875370008405,,Me përmirësim,logs\cooperative_astar_Enterprise_1796588839975175800.json
+Log operatori,cooperative_three_cube_astar,completed,1436,1436,-0.9442732394366198,-0.9442818779342722,16695,16689,163.26166499999817,,Me përmirësim,logs\cooperative_astar_Enterprise_1796590245805249700.json
+Log operatori,cooperative_four_cube_astar,completed,1436,1436,-0.9442818779342722,-0.9442876369327073,16689,16685,132.2673453000607,,Me përmirësim,logs\cooperative_astar_Enterprise_1796591561868783800.json
+Log operatori,cooperative_three_cube_astar,completed,1437,1437,-0.9450743348982786,-0.9450858528951488,16750,16742,97.5477565000765,,Me përmirësim,logs\cooperative_astar_Enterprise_1796593469994733500.json
+Log operatori,cooperative_four_cube_astar,completed,1437,1437,-0.9450858528951488,-0.9450901721439751,16742,16739,92.90623560000677,,Me përmirësim,logs\cooperative_astar_Enterprise_1796595011794129100.json
+Log operatori,cooperative_three_cube_astar,completed,1437,1437,-0.9450901721439751,-0.9451016901408451,16739,16731,182.27108269999735,,Me përmirësim,logs\cooperative_astar_Enterprise_1796595818025085800.json
+Log operatori,cooperative_four_cube_astar,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,67.59785379993264,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796597347548273700.json
+Log operatori,cooperative_three_cube_astar,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,64.90868890006095,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796599138438737800.json
+Log operatori,cooperative_four_cube_astar,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,78.73454330000095,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796599949440083200.json
+Log operatori,cooperative_three_cube_astar,completed,1440,1440,-0.9474661032863849,-0.9474689827856025,16923,16921,74.57046929991338,,Me përmirësim,logs\cooperative_astar_Enterprise_1796601841774195200.json
+Log operatori,cooperative_four_cube_astar,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,74.64871239999775,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796603367823778600.json
+Log operatori,cooperative_three_cube_astar,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,48.381389699992724,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796603789507028600.json
+Log operatori,cooperative_four_cube_astar,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,84.81494269997347,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796605326427068100.json
+Log operatori,cooperative_three_cube_astar,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,51.09687170002144,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796606706250325100.json
+Log operatori,cooperative_four_cube_astar,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,72.44812549999915,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796607509619587300.json
+Log operatori,cooperative_three_cube_astar,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,50.67906400002539,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796608888997456600.json
+Log operatori,cooperative_four_cube_astar,completed,1441,1441,-0.9482931142410016,-0.9482945539906104,16960,16959,105.62848249997478,,Me përmirësim,logs\cooperative_astar_Enterprise_1796610083738698400.json
+Log operatori,cooperative_three_cube_astar,completed,1442,1442,-0.9489703912363069,-0.9489761502347418,17101,17097,107.33970979996957,,Me përmirësim,logs\cooperative_astar_Enterprise_1796610867039975300.json
+Log operatori,cooperative_four_cube_astar,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,80.70552329998463,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796612399718394800.json
+Log operatori,cooperative_three_cube_astar,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,47.94221679994371,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796613776975397700.json
+Log operatori,cooperative_four_cube_astar,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,79.64438159996644,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796614588524070800.json
+Log operatori,cooperative_three_cube_astar,completed,1442,1442,-0.9490107042253522,-0.94903661971831,17073,17055,201.50944900000468,,Me përmirësim,logs\cooperative_astar_Enterprise_1796615991576215500.json
+Log operatori,cooperative_four_cube_astar,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,80.32574140001088,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796617521230368200.json
+Log operatori,cooperative_three_cube_astar,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,49.79852720000781,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796618182610375100.json
+Log operatori,cooperative_four_cube_astar,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,101.30461650004145,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796619737245597500.json
+Log operatori,cooperative_three_cube_astar,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,63.506041900021955,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796621133441821600.json
+Log operatori,cooperative_four_cube_astar,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,96.85166510008276,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796621979140030600.json
+Log operatori,cooperative_three_cube_astar,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,49.668446799973026,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796623363509438400.json
+Log operatori,cooperative_four_cube_astar,completed,1442,1442,-0.94903661971831,-0.9490380594679186,17055,17054,101.05719209997915,,Me përmirësim,logs\cooperative_astar_Enterprise_1796624914302712700.json
+Log operatori,cooperative_three_cube_astar,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,47.500131899956614,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796625572551301000.json
+Log operatori,cooperative_four_cube_astar,completed,1442,1442,-0.9490380594679186,-0.9490409389671363,17054,17052,95.50591409998015,,Me përmirësim,logs\cooperative_astar_Enterprise_1796627116239997200.json
+Log operatori,cooperative_three_cube_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,47.86905130010564,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796628615343498900.json
+Log operatori,cooperative_four_cube_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,75.2851784999948,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796629421897221400.json
+Log operatori,cooperative_three_cube_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,45.77380119997542,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796630797511846800.json
+Log operatori,cooperative_four_cube_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,77.8424039001111,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796632324676955500.json
+Log operatori,cooperative_three_cube_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,45.7646535000531,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796632982094819000.json
+Log operatori,cooperative_four_cube_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,92.06619079993106,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796634604007016600.json
+Log operatori,cooperative_three_cube_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,56.857581499964,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796635995781860800.json
+Log operatori,cooperative_four_cube_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,80.73312600003555,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796636810989626200.json
+Log operatori,cooperative_three_cube_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,52.94198979996145,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796638192869539900.json
+Log operatori,cooperative_four_cube_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,85.65331180009525,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796639727250330100.json
+Log operatori,cooperative_three_cube_astar,completed,1444,1444,-0.9504689201877935,-0.950477558685446,17283,17277,71.75606360007077,,Me përmirësim,logs\cooperative_astar_Enterprise_1796640531483534700.json
+Log operatori,cooperative_four_cube_astar,completed,1444,1444,-0.950477558685446,-0.9504804381846637,17277,17275,93.0890435000183,,Me përmirësim,logs\cooperative_astar_Enterprise_1796642075801954700.json
+Log operatori,cooperative_three_cube_astar,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,70.07501369994134,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796643475932664700.json
+Log operatori,cooperative_four_cube_astar,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,88.02517369994894,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796644320258157800.json
+Log operatori,cooperative_three_cube_astar,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,56.15268380008638,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796645711961324800.json
+Log operatori,cooperative_four_cube_astar,completed,1445,1445,-0.9512786541471049,-0.95128441314554,17332,17328,134.60307299997658,,Me përmirësim,logs\cooperative_astar_Enterprise_1796647128099611200.json
+Log operatori,cooperative_three_cube_astar,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,155.41670189984143,,Pa përmirësim,logs\cooperative_astar_Enterprise_1796658028996748100.json
+Log operatori,diverse_gateway,completed,,,,,,,60.03949560003821,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\diverse_gateway_Enterprise_1105001.json
+Log operatori,diverse_gateway,completed,,,,,,,90.02722649998032,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\diverse_gateway_Enterprise_984001.json
+Log operatori,dual_source_target_scaffold,completed,1350,1351,-0.8763177464788734,-0.8770713302034429,11313,11401,1530.6149539999897,,Me përmirësim,logs\dual_scaffold_Enterprise_1796508619346583800.json
+Log operatori,dual_source_target_scaffold,completed,1351,1361,-0.8771418779342722,-0.885175868544601,11352,11886,600.1573741000611,,Me përmirësim,logs\dual_scaffold_Enterprise_1796511904109233400.json
+Log operatori,dual_source_target_scaffold,completed,1361,1363,-0.885175868544601,-0.8868356494522692,11886,11956,1845.0592208000598,,Me përmirësim,logs\dual_scaffold_Enterprise_1796514302423830400.json
+Log operatori,dual_source_target_scaffold,completed,1370,1375,-0.8923756494522692,-0.8964646322378717,12388,12605,720.2773166999687,,Me përmirësim,logs\dual_scaffold_Enterprise_1796515937191297900.json
+Log operatori,dual_source_target_scaffold,completed,1383,1387,-0.9027524569640063,-0.9059813145539906,13129,13332,721.0820009000599,,Me përmirësim,logs\dual_scaffold_Enterprise_1796521015882593800.json
+Log operatori,dual_source_target_scaffold,completed,1390,1396,-0.9082550234741783,-0.9132631611893586,13587,13777,873.9754119999707,,Me përmirësim,logs\dual_scaffold_Enterprise_1796522799028309700.json
+Log operatori,dual_source_target_scaffold,completed,1399,1401,-0.9156405320813772,-0.9173132707355242,13960,14021,300.2738967000041,,Me përmirësim,logs\dual_scaffold_Enterprise_1796555005239652000.json
+Log operatori,dual_source_target_scaffold,completed,1410,1411,-0.9240638497652582,-0.9248059154929579,14835,14931,1858.503097699955,,Me përmirësim,logs\dual_scaffold_Enterprise_1796558494919666400.json
+Log operatori,dual_source_target_scaffold,completed,1414,1418,-0.9272624726134586,-0.9304754929577465,15059,15273,720.2541753998958,,Me përmirësim,logs\dual_scaffold_Enterprise_1796560502379312000.json
+Log operatori,dual_source_target_scaffold,completed,1424,1425,-0.9352892644757433,-0.9360917996870111,15598,15652,720.4396898000268,,Me përmirësim,logs\dual_scaffold_Enterprise_1796577051237482000.json
+Log operatori,dual_source_target_scaffold,completed,1425,1427,-0.9361090766823162,-0.937673834115806,15640,15776,720.0425359999062,,Me përmirësim,logs\dual_scaffold_Enterprise_1796578768723681300.json
+Log operatori,dual_source_target_scaffold,completed,1429,1430,-0.9390168701095462,-0.9398323630672926,16066,16111,720.2172500999877,,Me përmirësim,logs\dual_scaffold_Enterprise_1796583917161387000.json
+Log operatori,dual_source_target_scaffold,completed,1430,1431,-0.9398323630672926,-0.9405672300469483,16111,16212,720.2631420999533,,Me përmirësim,logs\dual_scaffold_Enterprise_1796585296644567900.json
+Log operatori,dual_source_target_scaffold,completed,1434,1435,-0.942714241001565,-0.9435124569640062,16555,16612,720.1666010000044,,Me përmirësim,logs\dual_scaffold_Enterprise_1796587905196349700.json
+Log operatori,dual_source_target_scaffold,completed,1436,1436,-0.9442732394366198,-0.9442732394366198,16695,16695,720.200707100099,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796589560264118100.json
+Log operatori,dual_source_target_scaffold,completed,1436,1436,-0.9442876369327073,-0.9442876369327073,16685,16685,968.2255219999934,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796592530138315000.json
+Log operatori,dual_source_target_scaffold,completed,1437,1437,-0.9450858528951488,-0.9450858528951488,16742,16742,720.2810062000062,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796594190330634100.json
+Log operatori,dual_source_target_scaffold,completed,1437,1437,-0.9451016901408451,-0.9451016901408451,16731,16731,720.165797600057,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796596538229981400.json
+Log operatori,dual_source_target_scaffold,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,720.2500356000382,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796598067845229500.json
+Log operatori,dual_source_target_scaffold,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,1201.4873897000216,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796601151009466000.json
+Log operatori,dual_source_target_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,720.1854106999235,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796602562013093400.json
+Log operatori,dual_source_target_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,720.2303763000527,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796604509796989500.json
+Log operatori,dual_source_target_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,720.2129495999543,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796606046689773300.json
+Log operatori,dual_source_target_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,720.1865420999238,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796608229855673300.json
+Log operatori,dual_source_target_scaffold,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,720.2143149999902,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796609609268841500.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,720.2220953999786,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796611587320692700.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,720.1473990000086,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796613119931031500.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,720.207831799984,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796615308798838500.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,720.1385979999322,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796616711771071900.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,720.1779451000039,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796618902843320500.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,720.2417841999559,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796620457571283400.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,720.1855487999273,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796622705097986500.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,720.1987963999854,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796624083765731700.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,720.0204718000023,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796626292633970300.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.1809466000414,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796627836517920300.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.2373374999734,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796630142210194400.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.2110672000563,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796631517798988600.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.586083900067,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796633702780307000.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.456603800063,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796635324562536700.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.1944808999542,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796637531277747100.json
+Log operatori,dual_source_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.2060848000692,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796638913145673100.json
+Log operatori,dual_source_target_scaffold,completed,1444,1444,-0.950477558685446,-0.950477558685446,17277,17277,720.1544169000117,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796641251734220100.json
+Log operatori,dual_source_target_scaffold,completed,1444,1445,-0.9504804381846637,-0.9512786541471049,17275,17332,720.1723784999922,,Me përmirësim,logs\dual_scaffold_Enterprise_1796642796058052400.json
+Log operatori,dual_source_target_scaffold,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,720.430506200064,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796645040830901700.json
+Log operatori,dual_source_target_scaffold,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,720.522992100101,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796646432568151700.json
+Log operatori,dual_source_target_scaffold,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,720.6158133000135,,Pa përmirësim,logs\dual_scaffold_Enterprise_1796658749822812200.json
+Log operatori,elite_alternative_state_repair,completed,1444,1444,-0.9504689201877935,-0.9504689201877935,17283,17283,361.5586634000065,,Pa përmirësim,logs\elite_repair_Enterprise_021be6ddc7a64374ba6f9ca5572de8d1.json
+Log operatori,elite_alternative_state_repair,completed,1429,1429,-0.9390039123630672,-0.9390039123630672,16075,16075,483.09059389994945,,Pa përmirësim,logs\elite_repair_Enterprise_0cfa5bdca2d34780ab62b02531d009f1.json
+Log operatori,elite_alternative_state_repair,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,0.43972659995779395,,Pa përmirësim,logs\elite_repair_Enterprise_6fb234177a3f47c2add7f59518899f44.json
+Log operatori,elite_alternative_state_repair,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,0.4192096999613568,,Pa përmirësim,logs\elite_repair_Enterprise_862c597f0aa040358f4fb4af34790dc3.json
+Log operatori,elite_alternative_state_repair,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,187.196637700079,,Pa përmirësim,logs\elite_repair_Enterprise_a3a33c17835e47659b2e5f51acf02497.json
+Log operatori,elite_alternative_state_repair,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,424.9169264000375,,Pa përmirësim,logs\elite_repair_Enterprise_a9a194508efa4f13959357dd1060cee5.json
+Log operatori,elite_alternative_state_repair,completed,1436,1436,-0.9442732394366198,-0.9442732394366198,16695,16695,152.4329802999273,,Pa përmirësim,logs\elite_repair_Enterprise_bcf88c572dd442d594b409c4787b0393.json
+Log operatori,elite_alternative_state_repair,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,373.68760309997015,,Pa përmirësim,logs\elite_repair_Enterprise_bcfd5445eab64ff5896de91746104192.json
+Log operatori,elite_alternative_state_repair,completed,1413,1414,-0.9263692331768387,-0.9271876056338029,15068,15111,367.75761700002477,,Me përmirësim,logs\elite_repair_Enterprise_c8306509adee40a28e19fc3955857671.json
+Log operatori,elite_alternative_state_repair,completed,1442,1442,-0.9489761502347418,-0.9490107042253522,17097,17073,112.13899789995048,,Me përmirësim,logs\elite_repair_Enterprise_dc95876432694fd5932dd400b5e25bf6.json
+Log operatori,elite_alternative_state_repair,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,187.14588950003963,,Pa përmirësim,logs\elite_repair_Enterprise_ee101ce874de40fa875dce9c952e080c.json
+Log operatori,elite_alternative_state_repair,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,361.70607620000374,,Pa përmirësim,logs\elite_repair_Enterprise_f2b8466fd27849f2b6ac89ee37fcf31d.json
+Log operatori,direct_bfs_closure,completed,1361,1361,-0.885175868544601,-0.885175868544601,11886,11886,2.220993999973871,,Pa përmirësim,logs\followup_bfs_Enterprise_1796512418801106500.json
+Log operatori,direct_bfs_closure,completed,1363,1363,-0.8868356494522692,-0.8868356494522692,11956,11956,6.236120700021274,,Pa përmirësim,logs\followup_bfs_Enterprise_1796514310939462500.json
+Log operatori,direct_bfs_closure,completed,1368,1368,-0.8906755555555557,-0.8906755555555557,12346,12346,2.953097999910824,,Pa përmirësim,logs\followup_bfs_Enterprise_1796514674299450200.json
+Log operatori,direct_bfs_closure,completed,1370,1370,-0.8923194992175274,-0.8923194992175274,12427,12427,2.2493002000264823,,Pa përmirësim,logs\followup_bfs_Enterprise_1796514916742849000.json
+Log operatori,direct_bfs_closure,completed,1378,1378,-0.8987728951486698,-0.8987728951486698,12836,12836,1.7429770999588072,,Pa përmirësim,logs\followup_bfs_Enterprise_1796518909564376800.json
+Log operatori,direct_bfs_closure,completed,1380,1380,-0.9002685446009391,-0.9002685446009391,13020,13020,7.27683710004203,,Pa përmirësim,logs\followup_bfs_Enterprise_1796519384079302700.json
+Log operatori,direct_bfs_closure,completed,1383,1383,-0.9026804694835682,-0.9026804694835682,13179,13179,6.281686200061813,,Pa përmirësim,logs\followup_bfs_Enterprise_1796519994302207000.json
+Log operatori,direct_bfs_closure,completed,1387,1387,-0.9059813145539906,-0.9059813145539906,13332,13332,2.717028500046581,,Pa përmirësim,logs\followup_bfs_Enterprise_1796521018637450400.json
+Log operatori,direct_bfs_closure,completed,1388,1388,-0.9066355555555556,-0.9066355555555556,13489,13489,2.9131496000336483,,Pa përmirësim,logs\followup_bfs_Enterprise_1796521381801552100.json
+Log operatori,direct_bfs_closure,completed,1390,1390,-0.9082017527386541,-0.9082017527386541,13624,13624,2.982952499995008,,Pa përmirësim,logs\followup_bfs_Enterprise_1796521624951091000.json
+Log operatori,direct_bfs_closure,completed,1396,1396,-0.9132631611893586,-0.9132631611893586,13777,13777,246.13457490003202,,Pa përmirësim,logs\followup_bfs_Enterprise_1796523045203947000.json
+Log operatori,direct_bfs_closure,completed,1399,1399,-0.9156405320813772,-0.9156405320813772,13960,13960,12.626238400000148,,Pa përmirësim,logs\followup_bfs_Enterprise_1796523427004038700.json
+Log operatori,direct_bfs_closure,completed,1410,1410,-0.9240480125195618,-0.9240480125195618,14846,14846,3.1723305999767035,,Pa përmirësim,logs\followup_bfs_Enterprise_1796556335806390100.json
+Log operatori,direct_bfs_closure,completed,1411,1411,-0.9248059154929579,-0.9248059154929579,14931,14931,167.69584719999693,,Pa përmirësim,logs\followup_bfs_Enterprise_1796558662661140500.json
+Log operatori,direct_bfs_closure,completed,1413,1413,-0.9263692331768387,-0.9263692331768387,15068,15068,2.3530740999849513,,Pa përmirësim,logs\followup_bfs_Enterprise_1796559109353186700.json
+Log operatori,direct_bfs_closure,completed,1410,1410,-0.924040813771518,-0.924040813771518,14851,14851,2.852453300030902,,Pa përmirësim,logs\followup_bfs_Enterprise_1796559124631300000.json
+Log operatori,direct_bfs_closure,completed,1410,1411,-0.9239040375586853,-0.924761283255086,14946,14962,6.751017799950205,,Me përmirësim,logs\followup_bfs_Enterprise_1796559307710496500.json
+Log operatori,direct_bfs_closure,completed,1414,1414,-0.9271876056338029,-0.9271876056338029,15111,15111,2.6659835000755265,,Pa përmirësim,logs\followup_bfs_Enterprise_1796559482023097700.json
+Log operatori,direct_bfs_closure,completed,1418,1418,-0.9304754929577465,-0.9304754929577465,15273,15273,3.4156146000605077,,Pa përmirësim,logs\followup_bfs_Enterprise_1796560505834712700.json
+Log operatori,direct_bfs_closure,completed,1419,1419,-0.9312074804381848,-0.9312074804381848,15376,15376,3.5776305999606848,,Pa përmirësim,logs\followup_bfs_Enterprise_1796560872637317500.json
+Log operatori,direct_bfs_closure,completed,1419,1419,-0.9312074804381848,-0.9312074804381848,15376,15376,2.7852081999881193,,Pa përmirësim,logs\followup_bfs_Enterprise_1796561235527269800.json
+Log operatori,direct_bfs_closure,completed,1420,1420,-0.9320575273865416,-0.9320575273865416,15397,15397,2.4558916999958456,,Pa përmirësim,logs\followup_bfs_Enterprise_1796575025665828000.json
+Log operatori,direct_bfs_closure,completed,1421,1421,-0.9327304851330203,-0.9327304851330203,15541,15541,11.143899699905887,,Pa përmirësim,logs\followup_bfs_Enterprise_1796575787499224100.json
+Log operatori,direct_bfs_closure,completed,1424,1424,-0.9352547104851332,-0.9352547104851332,15622,15622,2.82321529998444,,Pa përmirësim,logs\followup_bfs_Enterprise_1796576030596272200.json
+Log operatori,direct_bfs_closure,completed,1425,1425,-0.9360917996870111,-0.9360917996870111,15652,15652,7.329205399961211,,Pa përmirësim,logs\followup_bfs_Enterprise_1796577058652987200.json
+Log operatori,direct_bfs_closure,completed,1425,1425,-0.9360917996870111,-0.9360917996870111,15652,15652,7.486083100084215,,Pa përmirësim,logs\followup_bfs_Enterprise_1796577426813629700.json
+Log operatori,direct_bfs_closure,completed,1425,1425,-0.9360917996870111,-0.9360917996870111,15652,15652,7.240012100082822,,Pa përmirësim,logs\followup_bfs_Enterprise_1796577794365766200.json
+Log operatori,direct_bfs_closure,completed,1427,1427,-0.937673834115806,-0.937673834115806,15776,15776,2.8149527000496164,,Pa përmirësim,logs\followup_bfs_Enterprise_1796578771573802000.json
+Log operatori,direct_bfs_closure,completed,1427,1427,-0.937673834115806,-0.937673834115806,15776,15776,7.503986899973825,,Pa përmirësim,logs\followup_bfs_Enterprise_1796581075971866400.json
+Log operatori,direct_bfs_closure,completed,1427,1427,-0.937673834115806,-0.937673834115806,15776,15776,2.171072500059381,,Pa përmirësim,logs\followup_bfs_Enterprise_1796581318346815500.json
+Log operatori,direct_bfs_closure,completed,1427,1427,-0.9376896713615023,-0.9376896713615023,15765,15765,2.342331700026989,,Pa përmirësim,logs\followup_bfs_Enterprise_1796582188830423400.json
+Log operatori,direct_bfs_closure,completed,1429,1429,-0.9390039123630672,-0.9390039123630672,16075,16075,3.2225637000519782,,Pa përmirësim,logs\followup_bfs_Enterprise_1796582552391510300.json
+Log operatori,direct_bfs_closure,completed,1427,1427,-0.9376162441314555,-0.9376162441314555,15816,15816,3.164168499992229,,Pa përmirësim,logs\followup_bfs_Enterprise_1796582571227300600.json
+Log operatori,direct_bfs_closure,completed,1427,1427,-0.9376162441314555,-0.9376162441314555,15816,15816,2.7921970000024885,,Pa përmirësim,logs\followup_bfs_Enterprise_1796582749302908800.json
+Log operatori,direct_bfs_closure,completed,1427,1427,-0.9375773708920189,-0.9375773708920189,15843,15843,3.040236599976197,,Pa përmirësim,logs\followup_bfs_Enterprise_1796582928817982300.json
+Log operatori,direct_bfs_closure,completed,1429,1429,-0.9390039123630672,-0.9390039123630672,16075,16075,2.862275299965404,,Pa përmirësim,logs\followup_bfs_Enterprise_1796583038429340400.json
+Log operatori,direct_bfs_closure,completed,1430,1430,-0.9398323630672926,-0.9398323630672926,16111,16111,2.7813413999974728,,Pa përmirësim,logs\followup_bfs_Enterprise_1796583919988260200.json
+Log operatori,direct_bfs_closure,completed,1430,1430,-0.9398323630672926,-0.9398323630672926,16111,16111,3.0973030999302864,,Pa përmirësim,logs\followup_bfs_Enterprise_1796584283454213500.json
+Log operatori,direct_bfs_closure,completed,1430,1430,-0.9398323630672926,-0.9398323630672926,16111,16111,3.0645979000255466,,Pa përmirësim,logs\followup_bfs_Enterprise_1796584526748079900.json
+Log operatori,direct_bfs_closure,completed,1431,1431,-0.9405672300469483,-0.9405672300469483,16212,16212,2.645444000023417,,Pa përmirësim,logs\followup_bfs_Enterprise_1796585299331662100.json
+Log operatori,direct_bfs_closure,completed,1431,1431,-0.9405672300469483,-0.9405672300469483,16212,16212,2.7692569999489933,,Pa përmirësim,logs\followup_bfs_Enterprise_1796585662356259100.json
+Log operatori,direct_bfs_closure,completed,1431,1431,-0.9405672300469483,-0.9405672300469483,16212,16212,2.9172321000369266,,Pa përmirësim,logs\followup_bfs_Enterprise_1796586025397729400.json
+Log operatori,direct_bfs_closure,completed,1433,1433,-0.9419347417840375,-0.9419347417840375,16485,16485,2.417160699958913,,Pa përmirësim,logs\followup_bfs_Enterprise_1796586511230628700.json
+Log operatori,direct_bfs_closure,completed,1433,1433,-0.9419347417840375,-0.9419347417840375,16485,16485,3.1395224999869242,,Pa përmirësim,logs\followup_bfs_Enterprise_1796586874654003500.json
+Log operatori,direct_bfs_closure,completed,1434,1434,-0.9427070422535212,-0.9427070422535212,16560,16560,3.077972500002943,,Pa përmirësim,logs\followup_bfs_Enterprise_1796587086421478900.json
+Log operatori,direct_bfs_closure,completed,1435,1435,-0.9435124569640062,-0.9435124569640062,16612,16612,2.52480219991412,,Pa përmirësim,logs\followup_bfs_Enterprise_1796587907769260600.json
+Log operatori,direct_bfs_closure,completed,1435,1435,-0.9435124569640062,-0.9435124569640062,16612,16612,2.776012600050308,,Pa përmirësim,logs\followup_bfs_Enterprise_1796588270802927800.json
+Log operatori,direct_bfs_closure,completed,1436,1436,-0.9442602816901409,-0.9442602816901409,16704,16704,5.20665970002301,,Pa përmirësim,logs\followup_bfs_Enterprise_1796588636153359700.json
+Log operatori,direct_bfs_closure,completed,1436,1436,-0.9442732394366198,-0.9442732394366198,16695,16695,2.7746186999138445,,Pa përmirësim,logs\followup_bfs_Enterprise_1796589563088925500.json
+Log operatori,direct_bfs_closure,completed,1436,1436,-0.9442732394366198,-0.9442732394366198,16695,16695,3.1565307000419125,,Pa përmirësim,logs\followup_bfs_Enterprise_1796589926551029500.json
+Log operatori,direct_bfs_closure,completed,1433,1433,-0.9419347417840375,-0.9419347417840375,16485,16485,2.70652250002604,,Pa përmirësim,logs\followup_bfs_Enterprise_1796589935832254200.json
+Log operatori,direct_bfs_closure,completed,1436,1436,-0.9442732394366198,-0.9442732394366198,16695,16695,3.423830999992788,,Pa përmirësim,logs\followup_bfs_Enterprise_1796590082491833800.json
+Log operatori,direct_bfs_closure,completed,1436,1436,-0.9442818779342722,-0.9442818779342722,16689,16689,3.9639583999523893,,Pa përmirësim,logs\followup_bfs_Enterprise_1796590419017779400.json
+Log operatori,direct_bfs_closure,completed,1436,1436,-0.9442818779342722,-0.9442818779342722,16689,16689,2.912970600067638,,Pa përmirësim,logs\followup_bfs_Enterprise_1796590782463452500.json
+Log operatori,direct_bfs_closure,completed,1436,1436,-0.9442818779342722,-0.9442818779342722,16689,16689,7.277653300086968,,Pa përmirësim,logs\followup_bfs_Enterprise_1796591429519110300.json
+Log operatori,direct_bfs_closure,completed,1436,1436,-0.9442876369327073,-0.9442876369327073,16685,16685,6.465195200056769,,Pa përmirësim,logs\followup_bfs_Enterprise_1796592536963987600.json
+Log operatori,direct_bfs_closure,completed,1436,1436,-0.9442876369327073,-0.9442876369327073,16685,16685,7.501248499960639,,Pa përmirësim,logs\followup_bfs_Enterprise_1796593129554439400.json
+Log operatori,direct_bfs_closure,completed,1437,1437,-0.9450743348982786,-0.9450743348982786,16750,16750,2.651756800012663,,Pa përmirësim,logs\followup_bfs_Enterprise_1796593372399552700.json
+Log operatori,direct_bfs_closure,completed,1437,1437,-0.9450858528951488,-0.9450858528951488,16742,16742,3.1538710999302566,,Pa përmirësim,logs\followup_bfs_Enterprise_1796594193546380000.json
+Log operatori,direct_bfs_closure,completed,1437,1437,-0.9450858528951488,-0.9450858528951488,16742,16742,2.328940499923192,,Pa përmirësim,logs\followup_bfs_Enterprise_1796594556161761900.json
+Log operatori,direct_bfs_closure,completed,1437,1437,-0.9450858528951488,-0.9450858528951488,16742,16742,2.5812602000078186,,Pa përmirësim,logs\followup_bfs_Enterprise_1796594918854475700.json
+Log operatori,direct_bfs_closure,completed,1437,1437,-0.9450901721439751,-0.9450901721439751,16739,16739,1.7538777000736445,,Pa përmirësim,logs\followup_bfs_Enterprise_1796595015503481500.json
+Log operatori,direct_bfs_closure,completed,1437,1437,-0.9450901721439751,-0.9450901721439751,16739,16739,5.124732699943706,,Pa përmirësim,logs\followup_bfs_Enterprise_1796595393083189700.json
+Log operatori,direct_bfs_closure,completed,1437,1437,-0.9450901721439751,-0.9450901721439751,16739,16739,2.445150199928321,,Pa përmirësim,logs\followup_bfs_Enterprise_1796595635710183600.json
+Log operatori,direct_bfs_closure,completed,1437,1437,-0.9451016901408451,-0.9451016901408451,16731,16731,2.6218006999697536,,Pa përmirësim,logs\followup_bfs_Enterprise_1796596540895843800.json
+Log operatori,direct_bfs_closure,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,5.799332200083882,,Pa përmirësim,logs\followup_bfs_Enterprise_1796597089928121500.json
+Log operatori,direct_bfs_closure,completed,1436,1436,-0.9440860719874804,-0.9440860719874804,16825,16825,2.6884658000199124,,Pa përmirësim,logs\followup_bfs_Enterprise_1796597103525661800.json
+Log operatori,direct_bfs_closure,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,2.735588200041093,,Pa përmirësim,logs\followup_bfs_Enterprise_1796597279901417800.json
+Log operatori,direct_bfs_closure,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,4.743557600071654,,Pa përmirësim,logs\followup_bfs_Enterprise_1796598072642977300.json
+Log operatori,direct_bfs_closure,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,8.681169399991632,,Pa përmirësim,logs\followup_bfs_Enterprise_1796598752292708500.json
+Log operatori,direct_bfs_closure,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,6.918228700058535,,Pa përmirësim,logs\followup_bfs_Enterprise_1796599073435588500.json
+Log operatori,direct_bfs_closure,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,3.0184341999702156,,Pa përmirësim,logs\followup_bfs_Enterprise_1796599144574590600.json
+Log operatori,direct_bfs_closure,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,2.807213900028728,,Pa përmirësim,logs\followup_bfs_Enterprise_1796599507707331200.json
+Log operatori,direct_bfs_closure,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,2.82509610010311,,Pa përmirësim,logs\followup_bfs_Enterprise_1796599870662876400.json
+Log operatori,direct_bfs_closure,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,7.333600799902342,,Pa përmirësim,logs\followup_bfs_Enterprise_1796601159102205100.json
+Log operatori,direct_bfs_closure,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,2.2584405998932198,,Pa përmirësim,logs\followup_bfs_Enterprise_1796601521656102100.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474661032863849,-0.9474661032863849,16923,16923,5.21576500008814,,Pa përmirësim,logs\followup_bfs_Enterprise_1796601767140496100.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.6294716000556946,,Pa përmirësim,logs\followup_bfs_Enterprise_1796602564690272400.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,4.289497300051153,,Pa përmirësim,logs\followup_bfs_Enterprise_1796602929262994400.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,3.6508124999236315,,Pa përmirësim,logs\followup_bfs_Enterprise_1796603293103854800.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,3.1390123000601307,,Pa përmirësim,logs\followup_bfs_Enterprise_1796603374816307200.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.599359799991362,,Pa përmirësim,logs\followup_bfs_Enterprise_1796603737807766600.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.761357400100678,,Pa përmirësim,logs\followup_bfs_Enterprise_1796603741076033400.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,3.267598000005819,,Pa përmirësim,logs\followup_bfs_Enterprise_1796604513123388100.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.4397293999791145,,Pa përmirësim,logs\followup_bfs_Enterprise_1796604875912957400.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.809086999972351,,Pa përmirësim,logs\followup_bfs_Enterprise_1796605241566142700.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.6632834000047296,,Pa përmirësim,logs\followup_bfs_Enterprise_1796606049432929600.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.639962400076911,,Pa përmirësim,logs\followup_bfs_Enterprise_1796606412454246700.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.4582962000276893,,Pa përmirësim,logs\followup_bfs_Enterprise_1796606655108471200.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.2765311000403017,,Pa përmirësim,logs\followup_bfs_Enterprise_1796606711575804100.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.533298599999398,,Pa përmirësim,logs\followup_bfs_Enterprise_1796607074501779900.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.5128363999538124,,Pa përmirësim,logs\followup_bfs_Enterprise_1796607437125820800.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.8087295999284834,,Pa përmirësim,logs\followup_bfs_Enterprise_1796608232718559500.json
+Log operatori,direct_bfs_closure,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.3366378999780864,,Pa përmirësim,logs\followup_bfs_Enterprise_1796608595389539500.json
+Log operatori,direct_bfs_closure,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,2.6488165000919253,,Pa përmirësim,logs\followup_bfs_Enterprise_1796608838277355200.json
+Log operatori,direct_bfs_closure,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,2.4743015998974442,,Pa përmirësim,logs\followup_bfs_Enterprise_1796609611824463600.json
+Log operatori,direct_bfs_closure,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,2.687276399927214,,Pa përmirësim,logs\followup_bfs_Enterprise_1796609974821347000.json
+Log operatori,direct_bfs_closure,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,2.7192344999639317,,Pa përmirësim,logs\followup_bfs_Enterprise_1796609978062924700.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,2.874687399948016,,Pa përmirësim,logs\followup_bfs_Enterprise_1796610153550875400.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,2.6208613000344485,,Pa përmirësim,logs\followup_bfs_Enterprise_1796610516503007300.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,2.929907999932766,,Pa përmirësim,logs\followup_bfs_Enterprise_1796610759649777500.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.8810973999788985,,Pa përmirësim,logs\followup_bfs_Enterprise_1796611590253244900.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,3.1046332999831066,,Pa përmirësim,logs\followup_bfs_Enterprise_1796611953690384900.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.8801303000655025,,Pa përmirësim,logs\followup_bfs_Enterprise_1796612318960723100.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.726009999983944,,Pa përmirësim,logs\followup_bfs_Enterprise_1796613122718087500.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.8645871999906376,,Pa përmirësim,logs\followup_bfs_Enterprise_1796613486009000500.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.7360357000725344,,Pa përmirësim,logs\followup_bfs_Enterprise_1796613728974715600.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,3.0069039999507368,,Pa përmirësim,logs\followup_bfs_Enterprise_1796613782542543000.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.958138999994844,,Pa përmirësim,logs\followup_bfs_Enterprise_1796614145730002600.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.983465199940838,,Pa përmirësim,logs\followup_bfs_Enterprise_1796614508830167000.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.852935599978082,,Pa përmirësim,logs\followup_bfs_Enterprise_1796615311701663200.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.936899800086394,,Pa përmirësim,logs\followup_bfs_Enterprise_1796615674928712800.json
+Log operatori,direct_bfs_closure,completed,1441,1441,-0.9482312050078247,-0.9482312050078247,17003,17003,2.9727135999128222,,Pa përmirësim,logs\followup_bfs_Enterprise_1796615689083777500.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490107042253522,-0.9490107042253522,17073,17073,2.8529171000700444,,Pa përmirësim,logs\followup_bfs_Enterprise_1796615790015596300.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.022124500013888,,Pa përmirësim,logs\followup_bfs_Enterprise_1796616714851849700.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.7665818999521434,,Pa përmirësim,logs\followup_bfs_Enterprise_1796617077921042400.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.770912399981171,,Pa përmirësim,logs\followup_bfs_Enterprise_1796617440837070500.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.984218499972485,,Pa përmirësim,logs\followup_bfs_Enterprise_1796617526516200800.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.8540859000058845,,Pa përmirësim,logs\followup_bfs_Enterprise_1796617889643222200.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.9275059000356123,,Pa përmirësim,logs\followup_bfs_Enterprise_1796618132761693200.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.9607614999404177,,Pa përmirësim,logs\followup_bfs_Enterprise_1796618905873645600.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.3561011999845505,,Pa përmirësim,logs\followup_bfs_Enterprise_1796619269593946000.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.9276551000075415,,Pa përmirësim,logs\followup_bfs_Enterprise_1796619635864991800.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.4674854999175295,,Pa përmirësim,logs\followup_bfs_Enterprise_1796620461233372400.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.688565200078301,,Pa përmirësim,logs\followup_bfs_Enterprise_1796620825519285800.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,4.014159000013024,,Pa përmirësim,logs\followup_bfs_Enterprise_1796621069849901500.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.2308690000791103,,Pa përmirësim,logs\followup_bfs_Enterprise_1796621139971050200.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,4.476708000060171,,Pa përmirësim,logs\followup_bfs_Enterprise_1796621504958389300.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,3.838256199960597,,Pa përmirësim,logs\followup_bfs_Enterprise_1796621526122219300.json
+Log operatori,direct_bfs_closure,completed,1441,1441,-0.9482312050078247,-0.9482312050078247,17003,17003,3.1720034000463784,,Pa përmirësim,logs\followup_bfs_Enterprise_1796621707147864000.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.433574700029567,,Pa përmirësim,logs\followup_bfs_Enterprise_1796621882231123000.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.5253701000474393,,Pa përmirësim,logs\followup_bfs_Enterprise_1796622707680503000.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.716183100012131,,Pa përmirësim,logs\followup_bfs_Enterprise_1796623070607790200.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.9148436000104994,,Pa përmirësim,logs\followup_bfs_Enterprise_1796623313786301500.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.2754448000341654,,Pa përmirësim,logs\followup_bfs_Enterprise_1796624087099638200.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.6598112999927253,,Pa përmirësim,logs\followup_bfs_Enterprise_1796624450077111700.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.994794600061141,,Pa përmirësim,logs\followup_bfs_Enterprise_1796624813181634000.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,2.652858900022693,,Pa përmirësim,logs\followup_bfs_Enterprise_1796624919435972400.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,2.801114400033839,,Pa përmirësim,logs\followup_bfs_Enterprise_1796625282610365700.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,2.1544134999858215,,Pa përmirësim,logs\followup_bfs_Enterprise_1796625524997761900.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,2.758547500008717,,Pa përmirësim,logs\followup_bfs_Enterprise_1796626295449298400.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,1.9983378999168053,,Pa përmirësim,logs\followup_bfs_Enterprise_1796626657740852300.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,2.7646229999372736,,Pa përmirësim,logs\followup_bfs_Enterprise_1796627020678012100.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.657672700006515,,Pa përmirësim,logs\followup_bfs_Enterprise_1796627839241349400.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,3.1680446999380365,,Pa përmirësim,logs\followup_bfs_Enterprise_1796628202753803800.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,2.785533400019631,,Pa përmirësim,logs\followup_bfs_Enterprise_1796628216536199700.json
+Log operatori,direct_bfs_closure,completed,1441,1441,-0.9482312050078247,-0.9482312050078247,17003,17003,2.7512997000012547,,Pa përmirësim,logs\followup_bfs_Enterprise_1796628394108424500.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.8102484000846744,,Pa përmirësim,logs\followup_bfs_Enterprise_1796628567413362200.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.7170530000003055,,Pa përmirësim,logs\followup_bfs_Enterprise_1796628620740716700.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.4756620000116527,,Pa përmirësim,logs\followup_bfs_Enterprise_1796628983578955900.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.841076200013049,,Pa përmirësim,logs\followup_bfs_Enterprise_1796629346559347600.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.7791927000507712,,Pa përmirësim,logs\followup_bfs_Enterprise_1796630145045624000.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,3.34231760003604,,Pa përmirësim,logs\followup_bfs_Enterprise_1796630508684560500.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.748533000005409,,Pa përmirësim,logs\followup_bfs_Enterprise_1796630751688783300.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.691905300016515,,Pa përmirësim,logs\followup_bfs_Enterprise_1796631520556771100.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.6427989999065176,,Pa përmirësim,logs\followup_bfs_Enterprise_1796631883617685200.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,3.0043698000954464,,Pa përmirësim,logs\followup_bfs_Enterprise_1796632246765259300.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.7079545999877155,,Pa përmirësim,logs\followup_bfs_Enterprise_1796632330003435300.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.8575613000430167,,Pa përmirësim,logs\followup_bfs_Enterprise_1796632693219287400.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.6975657999282703,,Pa përmirësim,logs\followup_bfs_Enterprise_1796632936236480900.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,7.412401100038551,,Pa përmirësim,logs\followup_bfs_Enterprise_1796633710385508300.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,7.788678099983372,,Pa përmirësim,logs\followup_bfs_Enterprise_1796634079078208200.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,8.414938100031577,,Pa përmirësim,logs\followup_bfs_Enterprise_1796634119797994200.json
+Log operatori,direct_bfs_closure,completed,1441,1441,-0.9482312050078247,-0.9482312050078247,17003,17003,7.563434100011364,,Pa përmirësim,logs\followup_bfs_Enterprise_1796634323285639100.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,7.390565899899229,,Pa përmirësim,logs\followup_bfs_Enterprise_1796634511748008500.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,7.672292599920183,,Pa përmirësim,logs\followup_bfs_Enterprise_1796635332396479500.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.5601309000048786,,Pa përmirësim,logs\followup_bfs_Enterprise_1796635695364458200.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,3.217529100016691,,Pa përmirësim,logs\followup_bfs_Enterprise_1796635938860518300.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,3.4343111999332905,,Pa përmirësim,logs\followup_bfs_Enterprise_1796636002123524600.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.991425000014715,,Pa përmirësim,logs\followup_bfs_Enterprise_1796636365467640100.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.6190461000660434,,Pa përmirësim,logs\followup_bfs_Enterprise_1796636730198723400.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.5459914000239223,,Pa përmirësim,logs\followup_bfs_Enterprise_1796637533893117700.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.700970400008373,,Pa përmirësim,logs\followup_bfs_Enterprise_1796637897027679500.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.6117645000340417,,Pa përmirësim,logs\followup_bfs_Enterprise_1796638139870323200.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.5739815999986604,,Pa përmirësim,logs\followup_bfs_Enterprise_1796638915785912300.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.7710502999834716,,Pa përmirësim,logs\followup_bfs_Enterprise_1796639278958552400.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.420043700025417,,Pa përmirësim,logs\followup_bfs_Enterprise_1796639641531271600.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.5553290999960154,,Pa përmirësim,logs\followup_bfs_Enterprise_1796639732015885400.json
+Log operatori,direct_bfs_closure,completed,1444,1444,-0.9504689201877935,-0.9504689201877935,17283,17283,2.76470669999253,,Pa përmirësim,logs\followup_bfs_Enterprise_1796640095103060200.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,2.794145799940452,,Pa përmirësim,logs\followup_bfs_Enterprise_1796640108815264300.json
+Log operatori,direct_bfs_closure,completed,1441,1441,-0.9482312050078247,-0.9482312050078247,17003,17003,2.6229659999953583,,Pa përmirësim,logs\followup_bfs_Enterprise_1796640286636834600.json
+Log operatori,direct_bfs_closure,completed,1444,1444,-0.9504689201877935,-0.9504689201877935,17283,17283,2.8596899000694975,,Pa përmirësim,logs\followup_bfs_Enterprise_1796640459659355300.json
+Log operatori,direct_bfs_closure,completed,1444,1444,-0.950477558685446,-0.950477558685446,17277,17277,3.652473900001496,,Pa përmirësim,logs\followup_bfs_Enterprise_1796641255455621300.json
+Log operatori,direct_bfs_closure,completed,1444,1444,-0.950477558685446,-0.950477558685446,17277,17277,2.8682819000678137,,Pa përmirësim,logs\followup_bfs_Enterprise_1796641618716596800.json
+Log operatori,direct_bfs_closure,completed,1444,1444,-0.950477558685446,-0.950477558685446,17277,17277,2.853996599907987,,Pa përmirësim,logs\followup_bfs_Enterprise_1796641982651835100.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,2.731102899997495,,Pa përmirësim,logs\followup_bfs_Enterprise_1796642798854648400.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,2.4355507001746446,,Pa përmirësim,logs\followup_bfs_Enterprise_1796643161640073400.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,3.8164525001775473,,Pa përmirësim,logs\followup_bfs_Enterprise_1796643405768129000.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,3.0119529999792576,,Pa përmirësim,logs\followup_bfs_Enterprise_1796643481883527100.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,3.7223391998559237,,Pa përmirësim,logs\followup_bfs_Enterprise_1796643846054764400.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,7.819992099888623,,Pa përmirësim,logs\followup_bfs_Enterprise_1796644232014467300.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,5.133797800168395,,Pa përmirësim,logs\followup_bfs_Enterprise_1796645046130302600.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,5.756601299857721,,Pa përmirësim,logs\followup_bfs_Enterprise_1796645412509318000.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,2.9150090001057833,,Pa përmirësim,logs\followup_bfs_Enterprise_1796645655725459600.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,6.997701100073755,,Pa përmirësim,logs\followup_bfs_Enterprise_1796646439815962900.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,3.0102171001490206,,Pa përmirësim,logs\followup_bfs_Enterprise_1796646803379797200.json
+Log operatori,direct_bfs_closure,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,2.875862800050527,,Pa përmirësim,logs\followup_bfs_Enterprise_1796646820075781700.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,2.7336643000598997,,Pa përmirësim,logs\followup_bfs_Enterprise_1796646993431636200.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,2.934212200110778,,Pa përmirësim,logs\followup_bfs_Enterprise_1796647133646341600.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,3.5589659998659045,,Pa përmirësim,logs\followup_bfs_Enterprise_1796657623815703600.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,8.937131499871612,,Pa përmirësim,logs\followup_bfs_Enterprise_1796657873408819100.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,8.862446899991482,,Pa përmirësim,logs\followup_bfs_Enterprise_1796658758923918300.json
+Log operatori,direct_bfs_closure,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,8.64881749986671,,Pa përmirësim,logs\followup_bfs_Enterprise_1796659128541347300.json
+Log operatori,further_frontier_series,completed,,,,,,,723.4912436001468,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\frontier_Enterprise_984000.json
+Log operatori,articulation_multi_bridge,completed,,1322,,-0.8541246322378717,,,300.15014369995333,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796499279218814600.json
+Log operatori,articulation_multi_bridge,completed,,1336,,-0.8649094835680753,,,240.08599620009772,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796500895392451700.json
+Log operatori,articulation_multi_bridge,completed,,1343,,-0.8706697652582159,,,180.32502770004794,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796501685640872500.json
+Log operatori,articulation_multi_bridge,completed,,1344,,-0.8713283255086072,,,300.0178981999634,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796502078791814300.json
+Log operatori,articulation_multi_bridge,completed,,1348,,-0.8745557433489829,,,120.15768239996396,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796503422814217500.json
+Log operatori,articulation_multi_bridge,completed,,1351,,-0.8770713302034429,,,1966.084838300012,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796510633067837600.json
+Log operatori,articulation_multi_bridge,completed,,1368,,-0.8906755555555557,,,360.31527110002935,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796514671305378200.json
+Log operatori,articulation_multi_bridge,completed,,1380,,-0.9002685446009391,,,467.11766029999126,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796519376709885000.json
+Log operatori,articulation_multi_bridge,completed,,1388,,-0.9066355555555556,,,360.17857250000816,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796521378850209500.json
+Log operatori,articulation_multi_bridge,completed,,1399,,-0.9156405320813772,,,369.09547820000444,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796523414323073300.json
+Log operatori,articulation_multi_bridge,completed,,1413,,-0.9263692331768387,,,440.3988985000178,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796559103103308000.json
+Log operatori,articulation_multi_bridge,completed,,1411,,-0.9247886384976527,,,95.14760239992756,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796559222716985100.json
+Log operatori,articulation_multi_bridge,completed,,1412,,-0.9254990297339593,,,95.59360160003416,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796559405419192100.json
+Log operatori,articulation_multi_bridge,completed,,1419,,-0.9312074804381848,,,363.1390596999554,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796560869019280700.json
+Log operatori,articulation_multi_bridge,completed,,1421,,-0.9327304851330203,,,750.2742525999201,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796575776016580300.json
+Log operatori,articulation_multi_bridge,completed,,1425,,-0.9360917996870111,,,360.4723277000012,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796577419222195000.json
+Log operatori,articulation_multi_bridge,completed,,1427,,-0.937673834115806,,,2296.2142968999688,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796581067822781700.json
+Log operatori,articulation_multi_bridge,completed,,1429,,-0.9390039123630672,,,360.2539365000557,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796582549127449300.json
+Log operatori,articulation_multi_bridge,completed,,1427,,-0.9376162441314555,,,95.20269159995951,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796582668916289200.json
+Log operatori,articulation_multi_bridge,completed,,1427,,-0.9376162441314555,,,95.16068520001136,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796582847460511600.json
+Log operatori,articulation_multi_bridge,completed,,1427,,-0.9375773708920189,,,95.24442300002556,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796583026581722100.json
+Log operatori,articulation_multi_bridge,completed,,1430,,-0.9398323630672926,,,360.27446940005757,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796584280308315200.json
+Log operatori,articulation_multi_bridge,completed,,1431,,-0.9405672300469483,,,360.1729962999234,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796585659544726900.json
+Log operatori,articulation_multi_bridge,completed,,1433,,-0.9419347417840375,,,360.1571332999738,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796586871430988800.json
+Log operatori,articulation_multi_bridge,completed,,1435,,-0.9435124569640062,,,360.17806359997485,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796588267986473100.json
+Log operatori,articulation_multi_bridge,completed,,1436,,-0.9442732394366198,,,360.22858540003654,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796589923349869500.json
+Log operatori,articulation_multi_bridge,completed,,1434,,-0.9427401564945227,,,95.23954199999571,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796590033197412500.json
+Log operatori,articulation_multi_bridge,completed,,1436,,-0.9442818779342722,,,360.4011160999071,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796590779480873200.json
+Log operatori,articulation_multi_bridge,completed,,1436,,-0.9442876369327073,,,584.760713799973,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796593121769315900.json
+Log operatori,articulation_multi_bridge,completed,,1437,,-0.9450858528951488,,,360.1756168999709,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796594553759018100.json
+Log operatori,articulation_multi_bridge,completed,,1437,,-0.9450901721439751,,,372.3299583999906,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796595387869003600.json
+Log operatori,articulation_multi_bridge,completed,,1438,,-0.9459215023474179,,,543.0171936000697,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796597083955393300.json
+Log operatori,articulation_multi_bridge,completed,,1436,,-0.9440860719874804,,,95.26616949995514,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796597204047098800.json
+Log operatori,articulation_multi_bridge,completed,,1438,,-0.9459215023474179,,,670.4220320000313,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796598743115821000.json
+Log operatori,articulation_multi_bridge,completed,,1439,,-0.9466088575899844,,,360.16060289996676,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796599504818373800.json
+Log operatori,articulation_multi_bridge,completed,,1439,,-0.9466088575899844,,,360.1775693000527,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796601519342633200.json
+Log operatori,articulation_multi_bridge,completed,,1440,,-0.9474689827856025,,,360.17935490002856,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796602924916659900.json
+Log operatori,articulation_multi_bridge,completed,,1440,,-0.9474689827856025,,,360.26245290006045,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796603735157003400.json
+Log operatori,articulation_multi_bridge,completed,,1440,,-0.9474689827856025,,,360.2313894999679,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796604873406260900.json
+Log operatori,articulation_multi_bridge,completed,,1440,,-0.9474689827856025,,,360.2728313000407,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796606409761890700.json
+Log operatori,articulation_multi_bridge,completed,,1440,,-0.9474689827856025,,,360.2949221000308,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796607071923522400.json
+Log operatori,articulation_multi_bridge,completed,,1440,,-0.9474689827856025,,,360.23192839999683,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796608593004033200.json
+Log operatori,articulation_multi_bridge,completed,,1441,,-0.9482931142410016,,,360.2064488999313,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796609972084517700.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9489703912363069,,,360.22573239996564,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796610513826074700.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9489761502347418,,,360.2139428999508,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796611950517699000.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9489761502347418,,,360.3173738999758,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796613483090807100.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9489761502347418,,,360.0998663000064,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796614142702657400.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9489761502347418,,,360.1765292000491,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796615671926704000.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9490107042253522,,,95.25782669999171,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796615787089993600.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.94903661971831,,,360.2017775999848,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796617075105701800.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.94903661971831,,,360.1526190000586,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796617886740297900.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.94903661971831,,,360.2448464999907,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796619266170620100.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.94903661971831,,,360.32076490006875,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796620821758816700.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.94903661971831,,,360.3260600999929,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796621500369983200.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9489703912363069,,,95.23756830010097,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796621624453983800.json
+Log operatori,articulation_multi_bridge,completed,,1441,,-0.9482312050078247,,,95.23342330008745,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796621805442942900.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.94903661971831,,,360.07383849995676,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796623067827808400.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.94903661971831,,,360.20189880009275,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796624447359172900.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9490380594679186,,,360.247671399964,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796625279740244500.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9490380594679186,,,360.1773036000086,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796626655681743500.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9490409389671363,,,360.2116589000216,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796628199509886100.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9489703912363069,,,95.1435542999534,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796628314144180400.json
+Log operatori,articulation_multi_bridge,completed,,1441,,-0.9482312050078247,,,95.28479239996523,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796628491786959300.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9490409389671363,,,360.2129144000355,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796628981014838400.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9490409389671363,,,360.1814874999691,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796630505284201400.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9490409389671363,,,360.2553152999608,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796631880883845700.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9490409389671363,,,360.1951743999962,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796632690256928200.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9490409389671363,,,360.50433490006253,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796634071075119600.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9489703912363069,,,95.22341560001951,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796634223368217300.json
+Log operatori,articulation_multi_bridge,completed,,1441,,-0.9482312050078247,,,95.8294106000103,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796634426158909400.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9490409389671363,,,360.145465800073,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796635692738389700.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9490409389671363,,,360.21512479998637,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796636362406181400.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9490409389671363,,,360.2919838000089,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796637894245268400.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9490409389671363,,,360.27031020005234,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796639276116402500.json
+Log operatori,articulation_multi_bridge,completed,,1444,,-0.9504689201877935,,,360.1966555999825,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796640092270804100.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9489703912363069,,,95.22231740003917,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796640206547527800.json
+Log operatori,articulation_multi_bridge,completed,,1441,,-0.9482312050078247,,,95.21816689998377,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796640383910233100.json
+Log operatori,articulation_multi_bridge,completed,,1444,,-0.950477558685446,,,360.2288753000321,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796641615764926000.json
+Log operatori,articulation_multi_bridge,completed,,1445,,-0.9512786541471049,,,360.21897339995485,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796643159137792200.json
+Log operatori,articulation_multi_bridge,completed,,1445,,-0.9512786541471049,,,360.22534070000984,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796643842185145600.json
+Log operatori,articulation_multi_bridge,completed,,1445,,-0.9512786541471049,,,360.34964630007744,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796645406627904900.json
+Log operatori,articulation_multi_bridge,completed,,1445,,-0.9512786541471049,,,360.30639209994115,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796646800257773500.json
+Log operatori,articulation_multi_bridge,completed,,1442,,-0.9489703912363069,,,95.16842159978114,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796646917856748400.json
+Log operatori,articulation_multi_bridge,completed,,1445,,-0.95128441314554,,,360.5234901998192,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\multi_bridge_Enterprise_1796659119668961600.json
+Log operatori,multi_source_target_scaffold,completed,1375,1378,-0.8964646322378717,-0.8987728951486698,12605,12836,1414.2667505000718,,Me përmirësim,logs\multi_target_Enterprise_04ad99d16b13496e81df7148f2441a19.json
+Log operatori,multi_source_target_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,360.0331062999321,,Pa përmirësim,logs\multi_target_Enterprise_099c8178fd7346fdb8ff69b5373d730f.json
+Log operatori,multi_source_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.03217150003184,,Pa përmirësim,logs\multi_target_Enterprise_09fa86ddfe58431f99c0319bbadaffb7.json
+Log operatori,multi_source_target_scaffold,completed,1436,1436,-0.9442818779342722,-0.9442818779342722,16689,16689,639.6872309000464,,Pa përmirësim,logs\multi_target_Enterprise_138291ee178a4e1dad752b59dcc7eaaf.json
+Log operatori,multi_source_target_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,360.0012281999225,,Pa përmirësim,logs\multi_target_Enterprise_222091f9c5134e21a247c7141319fc96.json
+Log operatori,multi_source_target_scaffold,completed,1431,1431,-0.9405672300469483,-0.9405672300469483,16212,16212,360.027910899953,,Pa përmirësim,logs\multi_target_Enterprise_23ba3ec0d30f48e2b378c64ddca86ac5.json
+Log operatori,multi_source_target_scaffold,completed,1425,1425,-0.9360917996870111,-0.9360917996870111,15652,15652,360.154544500052,,Pa përmirësim,logs\multi_target_Enterprise_25d3782ebcd248e68c06bedd291f41bc.json
+Log operatori,multi_source_target_scaffold,completed,1437,1437,-0.9450858528951488,-0.9450858528951488,16742,16742,360.02747169998474,,Pa përmirësim,logs\multi_target_Enterprise_2c4b950348824921b18aa4a50ff7a466.json
+Log operatori,multi_source_target_scaffold,completed,1380,1383,-0.9002685446009391,-0.9026804694835682,13020,13179,603.8616343999747,,Me përmirësim,logs\multi_target_Enterprise_2d32d1b332464d43b30a866c745df7b8.json
+Log operatori,multi_source_target_scaffold,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,360.0183668000391,,Pa përmirësim,logs\multi_target_Enterprise_2f987909317e4ce7b0dcfaec9f4b7818.json
+Log operatori,multi_source_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.02865740004927,,Pa përmirësim,logs\multi_target_Enterprise_37642b187c2a44ea8763abe58595be78.json
+Log operatori,multi_source_target_scaffold,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,360.0262314999709,,Pa përmirësim,logs\multi_target_Enterprise_3eafd629d842453697a6c761771c35b0.json
+Log operatori,multi_source_target_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,362.18929140002,,Pa përmirësim,logs\multi_target_Enterprise_60d1c211052e4085bc8c0c0c7e8b8b20.json
+Log operatori,multi_source_target_scaffold,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,368.77903830003925,,Pa përmirësim,logs\multi_target_Enterprise_6e24b011427c4d5fb1e2f22027efbcbd.json
+Log operatori,multi_source_target_scaffold,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,360.0012616000604,,Pa përmirësim,logs\multi_target_Enterprise_7cc631e8ceaa475eb4f0de69c80e61f7.json
+Log operatori,multi_source_target_scaffold,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,362.29410389997065,,Pa përmirësim,logs\multi_target_Enterprise_7ed80f98479c498e9ac81c4762217532.json
+Log operatori,multi_source_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,361.9907200000016,,Pa përmirësim,logs\multi_target_Enterprise_966acb5feeed4b4ca527065ca9079fa9.json
+Log operatori,multi_source_target_scaffold,completed,1419,1419,-0.9312074804381848,-0.9312074804381848,15376,15376,360.02863650000654,,Pa përmirësim,logs\multi_target_Enterprise_a613f4b6229b43f1a386dea1050ac73d.json
+Log operatori,multi_source_target_scaffold,running,1399,,-0.9156405320813772,,13960,,0.0,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\multi_target_Enterprise_bd9a1f745e3349ef9fba0fdf10d8f288.json
+Log operatori,multi_source_target_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,360.02516520000063,,Pa përmirësim,logs\multi_target_Enterprise_cc3a33d9b0ac425383f4ff941278132f.json
+Log operatori,multi_source_target_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,360.040024899994,,Pa përmirësim,logs\multi_target_Enterprise_cc7062d13a614271a632c08c6041dd2b.json
+Log operatori,multi_source_target_scaffold,completed,1444,1444,-0.950477558685446,-0.950477558685446,17277,17277,360.94722720002756,,Pa përmirësim,logs\multi_target_Enterprise_d2179520b7b94e0aa84a779aff5c3e48.json
+Log operatori,multi_source_target_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,362.7380555999698,,Pa përmirësim,logs\multi_target_Enterprise_d7af1ea2e26248ee81d288fb8f08ca79.json
+Log operatori,multi_source_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.0288518000161,,Pa përmirësim,logs\multi_target_Enterprise_da9c1c89442f48689153852bcce17188.json
+Log operatori,multi_source_target_scaffold,completed,1435,1436,-0.9435124569640062,-0.9442602816901409,16612,16704,360.05742259998806,,Me përmirësim,logs\multi_target_Enterprise_dab545ce7b824432b8e7cd3216250d23.json
+Log operatori,multi_source_target_scaffold,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,377.8920865000691,,Pa përmirësim,logs\multi_target_Enterprise_f78c5b6121064b76911ff461c7697aec.json
+Log operatori,paid_bridge_with_typed_repair,completed,,1293,,-0.831126103286385,,,244.47746249998454,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\paid_bridge_Enterprise_1796498399571695400.json
+Log operatori,paid_bridge_with_typed_repair,completed,,1316,,-0.8495009076682316,,,480.0752439000644,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\paid_bridge_Enterprise_1796498946924838500.json
+Log operatori,paid_bridge_with_typed_repair,completed,,1330,,-0.8603822222222224,,,240.17073330003768,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\paid_bridge_Enterprise_1796500269064602700.json
+Log operatori,paid_bridge_with_typed_repair,completed,,1336,,-0.8649094835680753,,,448.1329298999626,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\paid_bridge_Enterprise_1796501410281954700.json
+Log operatori,paid_bridge_with_typed_repair,completed,,1347,,-0.8738151173708921,,,108.08162650000304,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\paid_bridge_Enterprise_1796503302625260400.json
+Log operatori,joint_pair_astar_route_rewrite,completed,1349,1349,-0.8753813145539907,-0.8754633802816901,11352,11295,858.578943499946,,Me përmirësim,logs\pair_astar_Enterprise_1796505032612557800.json
+Log operatori,final_polish,completed,,,,,,,196.3627932999516,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\polish_Enterprise_1796499618731519600.json
+Log operatori,typed_fitness_block_pruning,completed,,,,,,,61.4339279999258,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\pruning_Enterprise_1192.json
+Log operatori,relay_bridge_before_actor,completed,,1345,,-0.8721510172143975,,,180.0418398999609,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\relay_bridge_Enterprise_1796502308524549500.json
+Log operatori,relay_bridge_before_actor,completed,,1345,,-0.8721510172143975,,,90.33507210004609,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\relay_bridge_Enterprise_1796502601243979300.json
+Log operatori,relay_bridge_before_actor,completed,,1349,,-0.8753813145539907,,,90.09642949991394,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\relay_bridge_Enterprise_1796503512945918200.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,1410,,-0.9240480125195618,,,600.4046052999329,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_Enterprise_1796556293831001600.json
+Log operatori,articulation_single_bridge,completed,,1270,,-0.8122905790297341,,,1149.939768500044,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\scaffold_Enterprise_51001.json
+Log operatori,cached_suffix_pruning,completed,,,,,,,59.825894100009464,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\suffix_Enterprise_1796500404418800100.json
+Log operatori,targeted_blocker_peeling,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,3.703177599934861,,Pa përmirësim,logs\targeted_peeling_Enterprise_07db83da4c6a47aba9d704ef7f7b969d.json
+Log operatori,targeted_blocker_peeling,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.7584082999965176,,Pa përmirësim,logs\targeted_peeling_Enterprise_27b52580b6f9439089ca5a11475ef37e.json
+Log operatori,targeted_blocker_peeling,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.490084799937904,,Pa përmirësim,logs\targeted_peeling_Enterprise_30ece96a11f1476fa90d499f5cf89b31.json
+Log operatori,targeted_blocker_peeling,completed,1437,1437,-0.9450901721439751,-0.9450901721439751,16739,16739,1.8813644000329077,,Pa përmirësim,logs\targeted_peeling_Enterprise_39fe1feccdf84c20918c7ed2ed78806d.json
+Log operatori,targeted_blocker_peeling,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,2.4484548999462277,,Pa përmirësim,logs\targeted_peeling_Enterprise_58f20b278ea0406b8f51c5b8e17c99ce.json
+Log operatori,targeted_blocker_peeling,completed,1436,1436,-0.9442818779342722,-0.9442818779342722,16689,16689,169.10581109998748,,Pa përmirësim,logs\targeted_peeling_Enterprise_66b04be01cf3446f8f52c49e4d6c6dfc.json
+Log operatori,targeted_blocker_peeling,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.14603669999633,,Pa përmirësim,logs\targeted_peeling_Enterprise_68c0c7dbf9c74d01abe42257da336ba5.json
+Log operatori,targeted_blocker_peeling,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.957526999991387,,Pa përmirësim,logs\targeted_peeling_Enterprise_718284c752c84da995e27cbb6bb9b6e0.json
+Log operatori,targeted_blocker_peeling,completed,1427,1427,-0.9376896713615023,-0.9376896713615023,15765,15765,726.5193571000127,,Pa përmirësim,logs\targeted_peeling_Enterprise_764b12c5c1d341a8a5bb08f46bcb0669.json
+Log operatori,targeted_blocker_peeling,completed,1431,1433,-0.940575868544601,-0.9419347417840375,16206,16485,351.5558923999779,,Me përmirësim,logs\targeted_peeling_Enterprise_77486d5a740c4f4297e7568acee485e3.json
+Log operatori,targeted_blocker_peeling,completed,1401,1410,-0.9173132707355242,-0.924040813771518,14021,14851,602.7226892999606,,Me përmirësim,logs\targeted_peeling_Enterprise_8bc028b867fb42b2a0e8003b9e23b046.json
+Log operatori,targeted_blocker_peeling,completed,1441,1442,-0.9482945539906104,-0.9489703912363069,16959,17101,66.80147900001612,,Me përmirësim,logs\targeted_peeling_Enterprise_adafe81f0dfa4a93b943f0cee1f08723.json
+Log operatori,targeted_blocker_peeling,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,2.3522116999374703,,Pa përmirësim,logs\targeted_peeling_Enterprise_b2b3b3aa975f49848ce1b9dec9fc79bf.json
+Log operatori,targeted_blocker_peeling,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.0596506000729278,,Pa përmirësim,logs\targeted_peeling_Enterprise_beafab72818c4ae8aae71bcc7db959be.json
+Log operatori,targeted_blocker_peeling,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.506123899947852,,Pa përmirësim,logs\targeted_peeling_Enterprise_cf8c719aaa2d4492ac7da49b4655e0c3.json
+Log operatori,targeted_blocker_peeling,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,2.952438100008294,,Pa përmirësim,logs\targeted_peeling_Enterprise_d675a2eb40884be88f7cda0d825efcd5.json
+Log operatori,targeted_blocker_peeling,completed,1419,1420,-0.931218998435055,-0.9320575273865416,15368,15397,399.81097240000963,,Me përmirësim,logs\targeted_peeling_Enterprise_e22928d1a85e495d8a1b80c1cad2fe6b.json
+Log operatori,targeted_blocker_peeling,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,2.7675913001876324,,Pa përmirësim,logs\targeted_peeling_Enterprise_f15a6d78814448ae85ec7f55a971c0de.json
+Log operatori,targeted_blocker_peeling,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.452690599951893,,Pa përmirësim,logs\targeted_peeling_Enterprise_f4992753ddfb4488af479a45d7002611.json
+Log operatori,targeted_blocker_peeling,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.1752321999520063,,Pa përmirësim,logs\targeted_peeling_Enterprise_f96176053dde40bb9dc853c3cf0f7029.json
+Log operatori,target_support_scaffold,completed,1349,1349,-0.8753813145539907,-0.8753813145539907,11352,11352,300.0070030000061,,Pa përmirësim,logs\target_scaffold_Enterprise_1796504038237117900.json
+Log operatori,typed_exchange_cycle_pruning,completed,1347,1347,-0.8738007198748045,-0.8738007198748045,11227,11227,45.86230710009113,,Pa përmirësim,logs\typed_cycles_Enterprise_1796503071516259100.json
+"Kontrolluesi, hapi 0",dual_scaffold,completed,1361,1363,-0.885175868544601,-0.8868356494522692,11886,11956,1845.1066342999693,,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 1",direct_bfs,completed,1363,1363,-0.8868356494522692,-0.8868356494522692,11956,11956,6.253720299922861,,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 2",multi_bridge_gateway,completed,1363,1368,-0.8868356494522692,-0.8906755555555557,11956,12346,360.3334688000614,,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 3",direct_bfs,completed,1368,1368,-0.8906755555555557,-0.8906755555555557,12346,12346,2.9696314999600872,,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 4",compound_bridge,completed,1368,1370,-0.8906755555555557,-0.8923194992175274,12346,12427,240.1338631999679,,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 5",direct_bfs,completed,1370,1370,-0.8923194992175274,-0.8923194992175274,12427,12427,2.260099699953571,,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 6",cooperative_astar,completed,1370,1370,-0.8923194992175274,-0.8923756494522692,12427,12388,300.1304864999838,,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 7",dual_scaffold,completed,1370,1375,-0.8923756494522692,-0.8964646322378717,12388,12605,720.2953905999893,,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 8",direct_bfs,completed,1378,1378,-0.8987728951486698,-0.8987728951486698,12836,12836,1.755045700003393,1.765625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 9",multi_bridge_gateway,completed,1378,1380,-0.8987728951486698,-0.9002685446009391,12836,13020,467.1625221000286,187.78125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 10",direct_bfs,completed,1380,1380,-0.9002685446009391,-0.9002685446009391,13020,13020,7.29560259997379,5.09375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 11",multi_target_scaffold,completed,1380,1383,-0.9002685446009391,-0.9026804694835682,13020,13179,603.8749344999669,311.515625,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 12",direct_bfs,completed,1383,1383,-0.9026804694835682,-0.9026804694835682,13179,13179,6.294501300086267,4.453125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 13",cooperative_astar,completed,1383,1383,-0.9026804694835682,-0.9027524569640063,13179,13129,301.7627756999573,296.171875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 14",dual_scaffold,completed,1383,1387,-0.9027524569640063,-0.9059813145539906,13129,13332,721.0949528000783,551.6875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 15",direct_bfs,completed,1387,1387,-0.9059813145539906,-0.9059813145539906,13332,13332,2.7333678000140935,2.71875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 16",multi_bridge_gateway,completed,1387,1388,-0.9059813145539906,-0.9066355555555556,13332,13489,360.1929798000492,354.9375,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 17",direct_bfs,completed,1388,1388,-0.9066355555555556,-0.9066355555555556,13489,13489,2.9247154999757186,2.828125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 18",compound_bridge,completed,1388,1390,-0.9066355555555556,-0.9082017527386541,13489,13624,240.11138649994973,192.609375,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 19",direct_bfs,completed,1390,1390,-0.9082017527386541,-0.9082017527386541,13624,13624,3.004375300020911,2.875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 20",cooperative_astar,completed,1390,1390,-0.9082017527386541,-0.9082550234741783,13624,13587,300.0276803000597,260.84375,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 21",dual_scaffold,completed,1390,1396,-0.9082550234741783,-0.9132631611893586,13587,13777,873.9937023000093,709.015625,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 22",direct_bfs,completed,1396,1396,-0.9132631611893586,-0.9132631611893586,13777,13777,246.14283979998436,5.609375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 23",multi_bridge_gateway,completed,1396,1399,-0.9132631611893586,-0.9156405320813772,13777,13960,369.11531569994986,317.578125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 24",direct_bfs,completed,1399,1399,-0.9156405320813772,-0.9156405320813772,13960,13960,12.638293600059114,6.296875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 25",multi_target_scaffold,interrupted_before_resume,1399,,-0.9156405320813772,,13960,,,,Fazë e ndërprerë ose pa rezultat të plotë,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 26",direct_bfs,completed,1410,1410,-0.9240480125195618,-0.9240480125195618,14846,14846,3.189068999956362,3.1875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 27",cooperative_astar,completed,1410,1410,-0.9240480125195618,-0.9240638497652582,14846,14835,300.5407840999542,126.71875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 28",dual_scaffold,completed,1410,1411,-0.9240638497652582,-0.9248059154929579,14835,14931,1858.5219769999385,554.734375,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 29",direct_bfs,completed,1411,1411,-0.9248059154929579,-0.9248059154929579,14931,14931,167.71024970000144,5.125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 30",multi_bridge_gateway,completed,1411,1413,-0.9248059154929579,-0.9263692331768387,14931,15068,441.4634329000255,323.765625,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 31",direct_bfs,completed,1413,1413,-0.9263692331768387,-0.9263692331768387,15068,15068,4.285275900037959,1.71875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 32",elite_alternative_state_repair,completed,1413,1414,-0.9263692331768387,-0.9271876056338029,15068,15111,367.776561900042,362.390625,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 33",direct_bfs,completed,1414,1414,-0.9271876056338029,-0.9271876056338029,15111,15111,2.6830400000326335,2.65625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 34",cooperative_astar,completed,1414,1414,-0.9271876056338029,-0.9272624726134586,15111,15059,300.0244844999397,297.421875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 35",dual_scaffold,completed,1414,1418,-0.9272624726134586,-0.9304754929577465,15059,15273,720.2718843000475,714.796875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 36",direct_bfs,completed,1418,1418,-0.9304754929577465,-0.9304754929577465,15273,15273,3.4305533999577165,3.421875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 37",multi_bridge_gateway,completed,1418,1419,-0.9304754929577465,-0.9312074804381848,15273,15376,363.1504216999747,361.0,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 38",direct_bfs,completed,1419,1419,-0.9312074804381848,-0.9312074804381848,15376,15376,3.595919799990952,3.5625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 39",multi_target_scaffold,completed,1419,1419,-0.9312074804381848,-0.9312074804381848,15376,15376,360.0396220999537,354.65625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 40",direct_bfs,completed,1419,1419,-0.9312074804381848,-0.9312074804381848,15376,15376,2.7970349000534043,2.734375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 41",cooperative_astar,completed,1419,1419,-0.9312074804381848,-0.931218998435055,15376,15368,13387.770390299964,62.609375,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 42",targeted_blocker_peeling,completed,1419,1420,-0.931218998435055,-0.9320575273865416,15368,15397,399.82401829992887,385.1875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 43",direct_bfs,completed,1420,1420,-0.9320575273865416,-0.9320575273865416,15397,15397,2.506053199991584,2.46875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 44",multi_bridge_gateway,completed,1420,1421,-0.9320575273865416,-0.9327304851330203,15397,15541,750.5114109000424,108.953125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 45",direct_bfs,completed,1421,1421,-0.9327304851330203,-0.9327304851330203,15541,15541,11.164313200046308,7.953125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 46",compound_bridge,completed,1421,1424,-0.9327304851330203,-0.9352547104851332,15541,15622,240.1749081000453,234.078125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 47",direct_bfs,completed,1424,1424,-0.9352547104851332,-0.9352547104851332,15622,15622,2.849535399931483,2.8125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 48",cooperative_astar,completed,1424,1424,-0.9352547104851332,-0.9352892644757433,15622,15598,300.0968081000028,291.578125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 49",dual_scaffold,completed,1424,1425,-0.9352892644757433,-0.9360917996870111,15598,15652,720.4841331000207,708.328125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 50",direct_bfs,completed,1425,1425,-0.9360917996870111,-0.9360917996870111,15652,15652,7.3845812999643385,7.265625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 51",multi_bridge_gateway,completed,1425,1425,-0.9360917996870111,-0.9360917996870111,15652,15652,360.53007400000934,355.515625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 52",direct_bfs,completed,1425,1425,-0.9360917996870111,-0.9360917996870111,15652,15652,7.539852799964137,7.34375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 53",multi_target_scaffold,completed,1425,1425,-0.9360917996870111,-0.9360917996870111,15652,15652,360.1751710999524,354.015625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 54",direct_bfs,completed,1425,1425,-0.9360917996870111,-0.9360917996870111,15652,15652,7.294385000015609,7.21875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 55",cooperative_astar,completed,1425,1425,-0.9360917996870111,-0.9361090766823162,15652,15640,254.19349460001104,249.09375,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 56",dual_scaffold,completed,1425,1427,-0.9361090766823162,-0.937673834115806,15640,15776,720.054829300032,716.421875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 57",direct_bfs,completed,1427,1427,-0.937673834115806,-0.937673834115806,15776,15776,2.8260100000770763,2.796875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 58",multi_bridge_gateway,completed,1427,1427,-0.937673834115806,-0.937673834115806,15776,15776,2296.331688700011,234.828125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 59",direct_bfs,completed,1427,1427,-0.937673834115806,-0.937673834115806,15776,15776,7.521792600047775,5.109375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 60",compound_bridge,completed,1427,1427,-0.937673834115806,-0.937673834115806,15776,15776,240.093418299919,238.3125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 61",direct_bfs,completed,1427,1427,-0.937673834115806,-0.937673834115806,15776,15776,2.186415100004524,2.15625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 62",cooperative_astar,completed,1427,1427,-0.937673834115806,-0.9376896713615023,15776,15765,141.52127899997868,139.53125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 63",targeted_blocker_peeling,completed,1427,1427,-0.9376896713615023,-0.9376896713615023,15765,15765,726.5314651000081,146.921875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 64",direct_bfs,completed,1427,1427,-0.9376896713615023,-0.9376896713615023,15765,15765,2.3589194000232965,2.34375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 65",multi_bridge_gateway,completed,1427,1429,-0.9376896713615023,-0.9390039123630672,15765,16075,360.2636070000008,358.390625,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 66",direct_bfs,completed,1429,1429,-0.9390039123630672,-0.9390039123630672,16075,16075,3.2384545999811962,3.203125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 67",elite_alternative_state_repair,completed,1429,1429,-0.9390039123630672,-0.9390039123630672,16075,16075,483.1023406999884,477.390625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 68",direct_bfs,completed,1429,1429,-0.9390039123630672,-0.9390039123630672,16075,16075,2.8780135000124574,2.859375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 69",cooperative_astar,completed,1429,1429,-0.9390039123630672,-0.9390168701095462,16075,16066,158.44845100003295,157.078125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 70",dual_scaffold,completed,1429,1430,-0.9390168701095462,-0.9398323630672926,16066,16111,720.2320855999133,715.5625,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 71",direct_bfs,completed,1430,1430,-0.9398323630672926,-0.9398323630672926,16111,16111,2.7977243999484926,2.78125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 72",multi_bridge_gateway,completed,1430,1430,-0.9398323630672926,-0.9398323630672926,16111,16111,360.28608880005777,358.25,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 73",direct_bfs,completed,1430,1430,-0.9398323630672926,-0.9398323630672926,16111,16111,3.114138099947013,3.09375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 74",compound_bridge,completed,1430,1430,-0.9398323630672926,-0.9398323630672926,16111,16111,240.15106810000725,238.921875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 75",direct_bfs,completed,1430,1430,-0.9398323630672926,-0.9398323630672926,16111,16111,3.0804909999715164,2.984375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 76",cooperative_astar,completed,1430,1430,-0.9398323630672926,-0.9398323630672926,16111,16111,49.56249439995736,49.15625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 77",dual_scaffold,completed,1430,1431,-0.9398323630672926,-0.9405672300469483,16111,16212,720.2775100000435,716.609375,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 78",direct_bfs,completed,1431,1431,-0.9405672300469483,-0.9405672300469483,16212,16212,2.660326699959114,2.640625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 79",multi_bridge_gateway,completed,1431,1431,-0.9405672300469483,-0.9405672300469483,16212,16212,360.1860472999979,358.515625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 80",direct_bfs,completed,1431,1431,-0.9405672300469483,-0.9405672300469483,16212,16212,2.785622700001113,2.765625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 81",multi_target_scaffold,completed,1431,1431,-0.9405672300469483,-0.9405672300469483,16212,16212,360.04787949996535,357.140625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 82",direct_bfs,completed,1431,1431,-0.9405672300469483,-0.9405672300469483,16212,16212,2.93358770001214,2.890625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 83",cooperative_astar,completed,1431,1431,-0.9405672300469483,-0.940575868544601,16212,16206,131.75050409999676,130.78125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 84",targeted_blocker_peeling,completed,1431,1433,-0.940575868544601,-0.9419347417840375,16206,16485,351.56972280004993,348.59375,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 85",direct_bfs,completed,1433,1433,-0.9419347417840375,-0.9419347417840375,16485,16485,2.432984899962321,2.421875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 86",multi_bridge_gateway,completed,1433,1433,-0.9419347417840375,-0.9419347417840375,16485,16485,360.2060296999989,357.953125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 87",direct_bfs,completed,1433,1433,-0.9419347417840375,-0.9419347417840375,16485,16485,3.1550898000132293,3.125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 88",compound_bridge,completed,1433,1434,-0.9419347417840375,-0.9427070422535212,16485,16560,208.61927559995092,207.015625,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 89",direct_bfs,completed,1434,1434,-0.9427070422535212,-0.9427070422535212,16560,16560,3.0925004000309855,3.078125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 90",cooperative_astar,completed,1434,1434,-0.9427070422535212,-0.942714241001565,16560,16555,98.52016559999902,98.0,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 91",dual_scaffold,completed,1434,1435,-0.942714241001565,-0.9435124569640062,16555,16612,720.1812994999345,703.578125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 92",direct_bfs,completed,1435,1435,-0.9435124569640062,-0.9435124569640062,16612,16612,2.540073200012557,2.515625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 93",multi_bridge_gateway,completed,1435,1435,-0.9435124569640062,-0.9435124569640062,16612,16612,360.1880068000173,358.15625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 94",direct_bfs,completed,1435,1435,-0.9435124569640062,-0.9435124569640062,16612,16612,2.7874203000683337,2.765625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 95",multi_target_scaffold,completed,1435,1436,-0.9435124569640062,-0.9442602816901409,16612,16704,360.07277800003067,354.84375,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 96",direct_bfs,completed,1436,1436,-0.9442602816901409,-0.9442602816901409,16704,16704,5.220594800077379,4.984375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 97",cooperative_astar,completed,1436,1436,-0.9442602816901409,-0.9442732394366198,16704,16695,203.80198699992616,198.1875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 98",dual_scaffold,completed,1436,1436,-0.9442732394366198,-0.9442732394366198,16695,16695,720.2158137999941,702.453125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 99",direct_bfs,completed,1436,1436,-0.9442732394366198,-0.9442732394366198,16695,16695,2.7840372000355273,2.75,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 100",multi_bridge_gateway,completed,1436,1436,-0.9442732394366198,-0.9442732394366198,16695,16695,360.24508919997606,354.375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 101",direct_bfs,completed,1436,1436,-0.9442732394366198,-0.9442732394366198,16695,16695,3.1727180999005213,3.125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 102",elite_alternative_state_repair,completed,1436,1436,-0.9442732394366198,-0.9442732394366198,16695,16695,152.44273779995274,150.6875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 103",direct_bfs,completed,1436,1436,-0.9442732394366198,-0.9442732394366198,16695,16695,3.439318099990487,3.34375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 104",cooperative_astar,completed,1436,1436,-0.9442732394366198,-0.9442818779342722,16695,16689,163.28992830007337,159.578125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 105",targeted_blocker_peeling,completed,1436,1436,-0.9442818779342722,-0.9442818779342722,16689,16689,169.12560389994178,165.015625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 106",direct_bfs,completed,1436,1436,-0.9442818779342722,-0.9442818779342722,16689,16689,3.9813259999500588,3.921875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 107",multi_bridge_gateway,completed,1436,1436,-0.9442818779342722,-0.9442818779342722,16689,16689,360.4187854001066,353.21875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 108",direct_bfs,completed,1436,1436,-0.9442818779342722,-0.9442818779342722,16689,16689,2.922909799963236,2.921875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 109",multi_target_scaffold,completed,1436,1436,-0.9442818779342722,-0.9442818779342722,16689,16689,639.7014919999056,206.40625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 110",direct_bfs,completed,1436,1436,-0.9442818779342722,-0.9442818779342722,16689,16689,7.305814699968323,5.21875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 111",cooperative_astar,completed,1436,1436,-0.9442818779342722,-0.9442876369327073,16689,16685,132.28449589991942,129.3125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 112",dual_scaffold,completed,1436,1436,-0.9442876369327073,-0.9442876369327073,16685,16685,968.2883742999984,252.515625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 113",direct_bfs,completed,1436,1436,-0.9442876369327073,-0.9442876369327073,16685,16685,6.477021100115962,4.875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 114",multi_bridge_gateway,completed,1436,1436,-0.9442876369327073,-0.9442876369327073,16685,16685,584.8152187999804,309.40625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 115",direct_bfs,completed,1436,1436,-0.9442876369327073,-0.9442876369327073,16685,16685,7.517360500060022,5.140625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 116",compound_bridge,completed,1436,1437,-0.9442876369327073,-0.9450743348982786,16685,16750,240.11060280003585,237.09375,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 117",direct_bfs,completed,1437,1437,-0.9450743348982786,-0.9450743348982786,16750,16750,2.666188200004399,2.65625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 118",cooperative_astar,completed,1437,1437,-0.9450743348982786,-0.9450858528951488,16750,16742,97.56956329999957,96.328125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 119",dual_scaffold,completed,1437,1437,-0.9450858528951488,-0.9450858528951488,16742,16742,720.2948826999636,558.578125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 120",direct_bfs,completed,1437,1437,-0.9450858528951488,-0.9450858528951488,16742,16742,3.1636735999491066,3.078125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 121",multi_bridge_gateway,completed,1437,1437,-0.9450858528951488,-0.9450858528951488,16742,16742,360.2234729999909,358.125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 122",direct_bfs,completed,1437,1437,-0.9450858528951488,-0.9450858528951488,16742,16742,2.345039000036195,2.3125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 123",multi_target_scaffold,completed,1437,1437,-0.9450858528951488,-0.9450858528951488,16742,16742,360.03834570001345,35.984375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 124",direct_bfs,completed,1437,1437,-0.9450858528951488,-0.9450858528951488,16742,16742,2.5912561001023278,2.59375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 125",cooperative_astar,completed,1437,1437,-0.9450858528951488,-0.9450901721439751,16742,16739,92.92388070002198,91.84375,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 126",targeted_blocker_peeling,completed,1437,1437,-0.9450901721439751,-0.9450901721439751,16739,16739,1.8926518000662327,1.890625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 127",direct_bfs,completed,1437,1437,-0.9450901721439751,-0.9450901721439751,16739,16739,1.7679332999978215,1.75,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 128",multi_bridge_gateway,completed,1437,1437,-0.9450901721439751,-0.9450901721439751,16739,16739,372.3528715999564,350.65625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 129",direct_bfs,completed,1437,1437,-0.9450901721439751,-0.9450901721439751,16739,16739,5.1365947999292985,4.375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 130",compound_bridge,completed,1437,1437,-0.9450901721439751,-0.9450901721439751,16739,16739,240.10354919999372,239.21875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 131",direct_bfs,completed,1437,1437,-0.9450901721439751,-0.9450901721439751,16739,16739,2.456288199988194,2.4375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 132",cooperative_astar,completed,1437,1437,-0.9450901721439751,-0.9451016901408451,16739,16731,182.2854960000841,90.765625,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 133",dual_scaffold,completed,1437,1437,-0.9451016901408451,-0.9451016901408451,16731,16731,720.1767796999775,398.46875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 134",direct_bfs,completed,1437,1437,-0.9451016901408451,-0.9451016901408451,16731,16731,2.632599200005643,2.609375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 135",multi_bridge_gateway,completed,1437,1438,-0.9451016901408451,-0.9459215023474179,16731,16773,543.104518600041,292.828125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 136",direct_bfs,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,5.810210200026631,4.21875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 137",elite_alternative_state_repair,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,187.15459100005683,180.71875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 138",direct_bfs,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,2.7463270000880584,2.703125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 139",cooperative_astar,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,67.61519549996592,66.515625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 140",dual_scaffold,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,720.2604805999435,379.1875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 141",direct_bfs,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,4.75606779998634,4.53125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 142",multi_bridge_gateway,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,670.6668889999855,296.9375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 143",direct_bfs,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,8.698905400000513,7.34375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 144",compound_bridge,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,313.5934438999975,200.28125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 145",direct_bfs,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,6.972666800022125,5.0,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 146",cooperative_astar,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,64.96319399995264,62.875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 147",targeted_blocker_peeling,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,2.998359400080517,2.890625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 148",direct_bfs,completed,1438,1438,-0.9459215023474179,-0.9459215023474179,16773,16773,3.0661306000547484,3.015625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 149",multi_bridge_gateway,completed,1438,1439,-0.9459215023474179,-0.9466088575899844,16773,16907,360.20713150000665,352.796875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 150",direct_bfs,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,2.8178199999965727,2.8125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 151",multi_target_scaffold,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,360.04733490000945,330.109375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 152",direct_bfs,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,2.834530799998902,2.765625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 153",cooperative_astar,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,78.78777259995695,78.203125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 154",dual_scaffold,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,1201.5042024999857,321.5625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 155",direct_bfs,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,7.345944999950007,5.625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 156",multi_bridge_gateway,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,360.1944776000455,329.734375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 157",direct_bfs,completed,1439,1439,-0.9466088575899844,-0.9466088575899844,16907,16907,2.268366700038314,2.265625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 158",compound_bridge,completed,1439,1440,-0.9466088575899844,-0.9474661032863849,16907,16923,240.18520730000455,233.5625,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 159",direct_bfs,completed,1440,1440,-0.9474661032863849,-0.9474661032863849,16923,16923,5.229834800004028,4.921875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 160",cooperative_astar,completed,1440,1440,-0.9474661032863849,-0.9474689827856025,16923,16921,74.59082139993552,73.921875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 161",dual_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,720.1963213999989,650.40625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 162",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.644330900046043,2.625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 163",multi_bridge_gateway,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,360.19437060004566,353.25,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 164",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,4.301136099966243,3.984375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 165",multi_target_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,360.0598408000078,352.0,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 166",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,3.6664437000872567,3.65625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 167",cooperative_astar,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,74.66755590005778,73.875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 168",targeted_blocker_peeling,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,3.749232600093819,3.734375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 169",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,3.1861480999505147,3.125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 170",multi_bridge_gateway,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,360.277255199966,358.390625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 171",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.6165825000498444,2.609375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 172",elite_alternative_state_repair,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,0.42623310000635684,0.25,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 173",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.7774015999166295,2.765625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 174",cooperative_astar,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,48.39974889997393,48.203125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 175",dual_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,720.2447627999354,717.390625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 176",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,3.2835171999176964,3.265625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 177",multi_bridge_gateway,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,360.2492204000009,357.453125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 178",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.451943999971263,2.421875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 179",multi_target_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,362.74989709991496,359.359375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 180",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.8251201999373734,2.796875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 181",cooperative_astar,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,84.83208600000944,84.5,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 182",dual_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,720.2617511000717,717.40625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 183",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.6774232999887317,2.671875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 184",multi_bridge_gateway,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,360.28818889998365,358.796875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 185",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.6570627000182867,2.640625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 186",compound_bridge,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,240.11160329997074,239.40625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 187",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.473872800008394,2.453125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 188",cooperative_astar,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,51.11380339995958,50.859375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 189",targeted_blocker_peeling,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.9672871999209747,2.9375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 190",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.292229300015606,2.25,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 191",multi_bridge_gateway,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,360.31106259999797,359.0625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 192",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.542409499990754,2.546875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 193",multi_target_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,360.0358182999771,358.625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 194",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.5253585999598727,2.5,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 195",cooperative_astar,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,72.466760899988,72.09375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 196",dual_scaffold,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,720.2007311000489,717.734375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 197",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.825852599926293,2.796875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 198",multi_bridge_gateway,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,360.2411534000421,358.734375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 199",direct_bfs,completed,1440,1440,-0.9474689827856025,-0.9474689827856025,16921,16921,2.3515805000206456,2.328125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 200",compound_bridge,completed,1440,1441,-0.9474689827856025,-0.9482931142410016,16921,16960,240.1504965000786,238.171875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 201",direct_bfs,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,2.6576837999746203,2.65625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 202",cooperative_astar,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,50.697686999919824,50.53125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 203",dual_scaffold,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,720.2650852000806,717.703125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 204",direct_bfs,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,2.4911523000337183,2.46875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 205",multi_bridge_gateway,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,360.22062639996875,358.921875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 206",direct_bfs,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,2.7004216000204906,2.6875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 207",elite_alternative_state_repair,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,0.44835179997608066,0.234375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 208",direct_bfs,completed,1441,1441,-0.9482931142410016,-0.9482931142410016,16960,16960,2.735419000033289,2.6875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 209",cooperative_astar,completed,1441,1441,-0.9482931142410016,-0.9482945539906104,16960,16959,105.6817216000054,104.546875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 210",targeted_blocker_peeling,completed,1441,1442,-0.9482945539906104,-0.9489703912363069,16959,17101,66.81579729996156,66.328125,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 211",direct_bfs,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,2.88902850006707,2.859375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 212",multi_bridge_gateway,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,360.24129709997214,358.828125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 213",direct_bfs,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,2.635979500017129,2.59375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 214",compound_bridge,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,240.10793659999035,239.421875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 215",direct_bfs,completed,1442,1442,-0.9489703912363069,-0.9489703912363069,17101,17101,2.946460999897681,2.953125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 216",cooperative_astar,completed,1442,1442,-0.9489703912363069,-0.9489761502347418,17101,17097,107.35653979994822,106.890625,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 217",dual_scaffold,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,720.2367522999411,717.484375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 218",direct_bfs,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.8972999999532476,2.859375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 219",multi_bridge_gateway,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,360.22624650003854,358.734375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 220",direct_bfs,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,3.115443899994716,3.09375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 221",multi_target_scaffold,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,362.30557510000654,360.421875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 222",direct_bfs,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.8973296000622213,2.890625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 223",cooperative_astar,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,80.7269717999734,80.390625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 224",dual_scaffold,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,720.1626444999129,717.21875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 225",direct_bfs,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.740889700013213,2.71875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 226",multi_bridge_gateway,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,360.3328617999796,359.140625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 227",direct_bfs,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.8805688000284135,2.875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 228",compound_bridge,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,240.11836930003483,239.1875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 229",direct_bfs,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.7514342999784276,2.71875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 230",cooperative_astar,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,47.96109210001305,47.8125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 231",targeted_blocker_peeling,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.4648543000221252,2.453125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 232",direct_bfs,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,3.0228303000330925,3.03125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 233",multi_bridge_gateway,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,360.11815009999555,358.65625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 234",direct_bfs,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.9686606000177562,2.953125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 235",multi_target_scaffold,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,360.03681199997663,357.25,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 236",direct_bfs,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.999406399903819,2.96875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 237",cooperative_astar,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,79.6622231999645,79.34375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 238",dual_scaffold,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,720.2233515999978,716.984375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 239",direct_bfs,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.8633408999303356,2.859375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 240",multi_bridge_gateway,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,360.1917523999,358.390625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 241",direct_bfs,completed,1442,1442,-0.9489761502347418,-0.9489761502347418,17097,17097,2.953336299979128,2.9375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 242",elite_alternative_state_repair,completed,1442,1442,-0.9489761502347418,-0.9490107042253522,17097,17073,112.14674809994176,111.21875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 243",direct_bfs,completed,1442,1442,-0.9490107042253522,-0.9490107042253522,17073,17073,2.8621667999541387,2.8125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 244",cooperative_astar,completed,1442,1442,-0.9490107042253522,-0.94903661971831,17073,17055,201.5290750999702,200.5625,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 245",dual_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,720.1534497000976,717.140625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 246",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.0379734999733046,3.03125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 247",multi_bridge_gateway,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,360.2121511999285,358.53125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 248",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.7776259999955073,2.78125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 249",multi_target_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,360.0450067999773,358.0625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 250",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.786327400011942,2.78125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 251",cooperative_astar,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,80.34589450003114,80.03125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 252",targeted_blocker_peeling,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.186605600058101,2.171875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 253",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.999463300104253,2.96875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 254",multi_bridge_gateway,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,360.16291850002017,358.4375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 255",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.8690763999475166,2.828125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 256",compound_bridge,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,240.10116369999014,239.078125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 257",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.943277999991551,2.921875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 258",cooperative_astar,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,49.81584340007976,49.625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 259",dual_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,720.1885443999199,717.21875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 260",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.9758699000813067,2.96875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 261",multi_bridge_gateway,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,360.25640929990914,359.109375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 262",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.368660199921578,3.359375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 263",multi_target_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,362.20148609997705,358.09375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 264",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.9412785000167787,3.921875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 265",cooperative_astar,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,101.32280540000647,100.515625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 266",dual_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,720.2751276000636,715.375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 267",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.494106600061059,3.4375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 268",multi_bridge_gateway,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,360.33531510003377,357.8125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 269",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.7037667999975383,3.6875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 270",compound_bridge,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,240.16739809990395,238.09375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 271",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,4.037475000019185,3.984375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 272",cooperative_astar,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,63.529856899986044,63.21875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 273",targeted_blocker_peeling,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.158874599961564,3.125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 274",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.2448967000236735,3.1875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 275",multi_bridge_gateway,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,360.3419890999794,357.1875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 276",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,4.498202799935825,4.40625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 277",elite_alternative_state_repair,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,373.6989083000226,366.828125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 278",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.4485502000898123,3.4375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 279",cooperative_astar,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,102.49644989997614,96.203125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 280",dual_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,720.2000782999676,717.1875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 281",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.5388326999964193,2.53125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 282",multi_bridge_gateway,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,360.09246399998665,358.890625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 283",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.744527200004086,2.703125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 284",compound_bridge,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,240.14473940001335,239.3125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 285",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.9269383000209928,2.890625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 286",cooperative_astar,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,49.68596700008493,49.515625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 287",dual_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,720.210043799947,717.59375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 288",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.291296200011857,3.265625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 289",multi_bridge_gateway,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,360.2188597000204,358.4375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 290",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,2.675354699953459,2.65625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 291",multi_target_scaffold,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,360.0102697000839,358.5625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 292",direct_bfs,completed,1442,1442,-0.94903661971831,-0.94903661971831,17055,17055,3.011056000017561,3.015625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 293",cooperative_astar,completed,1442,1442,-0.94903661971831,-0.9490380594679186,17055,17054,101.07681100000627,100.4375,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 294",targeted_blocker_peeling,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,2.365974900079891,2.34375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 295",direct_bfs,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,2.668940999894403,2.65625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 296",multi_bridge_gateway,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,360.263998700073,358.8125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 297",direct_bfs,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,2.816986700054258,2.796875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 298",compound_bridge,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,240.1306075999746,239.46875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 299",direct_bfs,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,2.1699343000072986,2.15625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 300",cooperative_astar,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,47.51512180001009,47.265625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 301",dual_scaffold,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,720.035561800003,717.09375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 302",direct_bfs,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,2.7735302000073716,2.765625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 303",multi_bridge_gateway,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,360.19029880000744,358.828125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 304",direct_bfs,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,2.0141749000176787,2.0,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 305",multi_target_scaffold,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,360.0660846999381,358.296875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 306",direct_bfs,completed,1442,1442,-0.9490380594679186,-0.9490380594679186,17054,17054,2.7807883999776095,2.734375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 307",cooperative_astar,completed,1442,1442,-0.9490380594679186,-0.9490409389671363,17054,17052,95.56095940002706,95.140625,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 308",dual_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.1965573000489,717.671875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 309",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.672565900022164,2.640625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 310",multi_bridge_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.2275720000034,358.859375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 311",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,3.218181399977766,3.171875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 312",elite_alternative_state_repair,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,361.7137604999589,360.15625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 313",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.8258848999394104,2.796875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 314",cooperative_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,47.888052400085144,47.71875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 315",targeted_blocker_peeling,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.535411400021985,2.5,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 316",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.7334368000738323,2.703125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 317",multi_bridge_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.25870759994723,358.25,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 318",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.4913131000939757,2.4375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 319",multi_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.0421952001052,358.046875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 320",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.8561233000364155,2.84375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 321",cooperative_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,75.30269309994765,75.078125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 322",dual_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.250263499911,717.4375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 323",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.7953345000278205,2.765625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 324",multi_bridge_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.19665900000837,358.96875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 325",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,3.3583532000193372,3.328125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 326",compound_bridge,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,240.13847400003579,239.234375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 327",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.759213500074111,2.765625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 328",cooperative_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,45.791022500023246,45.671875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 329",dual_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.2246652999893,716.875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 330",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.70852530002594,2.71875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 331",multi_bridge_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.3027960000327,358.90625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 332",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.6593786999583244,2.609375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 333",multi_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.0390048000263,357.953125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 334",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,3.0198786000255495,2.984375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 335",cooperative_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,77.86068090004846,77.515625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 336",targeted_blocker_peeling,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.5020014999900013,2.5,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 337",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.722908499999903,2.703125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 338",multi_bridge_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.25789180002175,355.921875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 339",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.904659099993296,2.859375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 340",compound_bridge,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,240.1588652000064,238.6875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 341",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.747171299997717,2.640625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 342",cooperative_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,45.81717330007814,45.53125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 343",dual_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.6420066999272,712.421875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 344",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,7.463621400063857,7.390625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 345",multi_bridge_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.5584730999544,356.703125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 346",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,7.843257199972868,7.6875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 347",elite_alternative_state_repair,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,424.9312965000281,418.59375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 348",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,7.444677900057286,7.3125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 349",cooperative_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,92.118376599974,89.375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 350",dual_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.4898716999451,715.65625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 351",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,7.7262171999318525,7.59375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 352",multi_bridge_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.1616979999235,356.421875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 353",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.576410199981183,2.5,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 354",compound_bridge,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,240.15927649999503,238.609375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 355",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,3.231639300007373,3.203125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 356",cooperative_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,56.87876300001517,56.546875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 357",targeted_blocker_peeling,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.771295899990946,2.765625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 358",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,3.4472811999730766,3.4375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 359",multi_bridge_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.2301278000232,358.609375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 360",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,3.0061184000223875,2.984375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 361",multi_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,362.0013961000368,359.90625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 362",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.6347603000467643,2.640625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 363",cooperative_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,80.75048339995556,80.40625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 364",dual_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.2081229999894,717.265625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 365",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.5607090999837965,2.53125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 366",multi_bridge_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.3081223999616,359.078125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 367",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.7176135999616235,2.71875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 368",compound_bridge,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,240.10865840001497,239.28125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 369",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.6271824000868946,2.640625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 370",cooperative_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,52.96095149999019,52.703125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 371",dual_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,720.2170438000467,712.546875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 372",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.588887800113298,2.5625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 373",multi_bridge_gateway,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.28509949997533,355.875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 374",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.787205999949947,2.734375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 375",multi_target_scaffold,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,360.0396552999737,358.671875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 376",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.4361006000544876,2.40625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 377",cooperative_astar,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,85.67285279999487,85.3125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 378",targeted_blocker_peeling,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.068255399935879,2.0625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 379",direct_bfs,completed,1442,1442,-0.9490409389671363,-0.9490409389671363,17052,17052,2.570786500000395,2.5625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 380",multi_bridge_gateway,completed,1442,1444,-0.9490409389671363,-0.9504689201877935,17052,17283,360.2127933000447,358.796875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 381",direct_bfs,completed,1444,1444,-0.9504689201877935,-0.9504689201877935,17283,17283,2.7756118000252172,2.765625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 382",elite_alternative_state_repair,completed,1444,1444,-0.9504689201877935,-0.9504689201877935,17283,17283,361.5659594000317,359.890625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 383",direct_bfs,completed,1444,1444,-0.9504689201877935,-0.9504689201877935,17283,17283,2.875168600003235,2.859375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 384",cooperative_astar,completed,1444,1444,-0.9504689201877935,-0.950477558685446,17283,17277,71.77463120000903,71.546875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 385",dual_scaffold,completed,1444,1444,-0.950477558685446,-0.950477558685446,17277,17277,720.1658489999827,717.1875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 386",direct_bfs,completed,1444,1444,-0.950477558685446,-0.950477558685446,17277,17277,3.663919199956581,3.640625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 387",multi_bridge_gateway,completed,1444,1444,-0.950477558685446,-0.950477558685446,17277,17277,360.238514100085,358.5625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 388",direct_bfs,completed,1444,1444,-0.950477558685446,-0.950477558685446,17277,17277,2.8849336999701336,2.859375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 389",multi_target_scaffold,completed,1444,1444,-0.950477558685446,-0.950477558685446,17277,17277,360.95879039994907,359.078125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 390",direct_bfs,completed,1444,1444,-0.950477558685446,-0.950477558685446,17277,17277,2.8689831000519916,2.875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 391",cooperative_astar,completed,1444,1444,-0.950477558685446,-0.9504804381846637,17277,17275,93.11038379999809,92.609375,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 392",dual_scaffold,completed,1444,1445,-0.9504804381846637,-0.9512786541471049,17275,17332,720.1820146999089,713.875,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 393",direct_bfs,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,2.741322699934244,2.71875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 394",multi_bridge_gateway,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,360.23389129992574,357.265625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 395",direct_bfs,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,2.45076290005818,2.4375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 396",compound_bridge,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,240.1763532999903,235.109375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 397",direct_bfs,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,3.8361249999143183,3.6875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 398",cooperative_astar,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,70.09948970004916,66.875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 399",targeted_blocker_peeling,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,2.7784935999661684,2.734375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 400",direct_bfs,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,3.0269914001692086,2.984375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 401",multi_bridge_gateway,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,360.27786890021525,355.078125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 402",direct_bfs,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,3.7369341000448912,3.6875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 403",multi_target_scaffold,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,377.9122079999652,368.296875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 404",direct_bfs,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,7.874696800019592,7.734375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 405",cooperative_astar,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,88.0857551000081,85.6875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 406",dual_scaffold,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,720.4602316999808,708.78125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 407",direct_bfs,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,5.193738999776542,4.953125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 408",multi_bridge_gateway,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,360.36831000004895,351.390625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 409",direct_bfs,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,5.773176799993962,5.421875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 410",compound_bridge,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,240.1307164998725,233.046875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 411",direct_bfs,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,2.9340992998331785,2.875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 412",cooperative_astar,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,56.17260510008782,55.328125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 413",dual_scaffold,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,720.5596775999293,708.734375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 414",direct_bfs,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,7.016968799987808,6.421875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 415",multi_bridge_gateway,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,360.354021999985,352.703125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 416",direct_bfs,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,3.02441109996289,3.0,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 417",elite_alternative_state_repair,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,187.20410930016078,181.125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 418",direct_bfs,completed,1445,1445,-0.9512786541471049,-0.9512786541471049,17332,17332,2.7437975998036563,2.6875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 419",cooperative_astar,completed,1445,1445,-0.9512786541471049,-0.95128441314554,17332,17328,134.62463650014251,134.140625,Me përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 420",targeted_blocker_peeling,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,2.4629693999886513,2.40625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 421",direct_bfs,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,2.9500828001182526,2.90625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 422",multi_bridge_gateway,interrupted_before_resume,1445,,-0.95128441314554,,17328,,,,Fazë e ndërprerë ose pa rezultat të plotë,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 423",direct_bfs,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,3.5796266000252217,3.484375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 424",compound_bridge,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,240.38362430012785,233.90625,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 425",direct_bfs,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,8.956153099890798,8.84375,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 426",cooperative_astar,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,155.44964829995297,153.328125,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 427",dual_scaffold,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,720.6706253001466,710.296875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 428",direct_bfs,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,8.882641199976206,8.671875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 429",multi_bridge_gateway,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,360.5797793001402,356.046875,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 430",direct_bfs,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,8.667297499952838,8.5,Pa përmirësim,continuation/state_Enterprise.json
+"Kontrolluesi, hapi 431",multi_target_scaffold,completed,1445,1445,-0.95128441314554,-0.95128441314554,17328,17328,368.7971351998858,362.546875,Pa përmirësim,continuation/state_Enterprise.json

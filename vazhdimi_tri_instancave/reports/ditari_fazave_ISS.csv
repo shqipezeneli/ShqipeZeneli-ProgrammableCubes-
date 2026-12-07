@@ -1,0 +1,372 @@
+﻿burimi,metoda,statusi,kube_para,kube_pas,fitness_para,fitness_pas,komanda_para,komanda_pas,sekonda_muri,sekonda_cpu,vendim,logu
+Log operatori,interleaved_actor_cycle_pruning,completed,,,,,,,180.04326569999103,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\actor_cycles_ISS_1796485729527001200.json
+Log operatori,interleaved_actor_cycle_pruning,completed,,,,,,,17.538387099979445,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\actor_cycles_ISS_1796486074476852800.json
+Log operatori,interleaved_actor_cycle_pruning,completed,,,,,,,11.354523399961181,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\actor_cycles_ISS_1796498312744968100.json
+Log operatori,interleaved_actor_cycle_pruning,completed,,,,,,,12.470591300050728,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\actor_cycles_ISS_1796498860980504000.json
+Log operatori,interleaved_actor_cycle_pruning,completed,,,,,,,13.304646800039336,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\actor_cycles_ISS_1796503080146245900.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9858177542621989,-0.9858177542621989,652,652,690.5516948000295,,Pa përmirësim,logs\cooperative_astar_ISS_1796505032609034100.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9860352733686067,-0.9864268077601411,642,624,1334.944395300001,,Me përmirësim,logs\cooperative_astar_ISS_1796508620121643800.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9864268077601411,-0.9865355673133451,624,619,295.48190969997086,,Me përmirësim,logs\cooperative_astar_ISS_1796508960706693800.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9865355673133451,-0.9865355673133451,619,619,72.15106669999659,,Pa përmirësim,logs\cooperative_astar_ISS_1796510901803333300.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9865355673133451,-0.9867530864197531,619,609,420.0023290999234,,Me përmirësim,logs\cooperative_astar_ISS_1796511787433474300.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9867530864197531,-0.9867530864197531,609,609,1985.6855530000757,,Pa përmirësim,logs\cooperative_astar_ISS_1796514302239707900.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9867530864197531,-0.9868400940623163,609,605,420.0008880000096,,Me përmirësim,logs\cooperative_astar_ISS_1796514724767902600.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9869488536155203,-0.9869923574368019,600,598,360.00090069998987,,Me përmirësim,logs\cooperative_astar_ISS_1796515127991165100.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,420.0015806000447,,Pa përmirësim,logs\cooperative_astar_ISS_1796515548743855400.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,160.50040889997035,,Pa përmirësim,logs\cooperative_astar_ISS_1796515743702071500.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,410.16611460002605,,Pa përmirësim,logs\cooperative_astar_ISS_1796516154052781400.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9869923574368019,-0.9870358612580835,598,596,1102.1206720999908,,Me përmirësim,logs\cooperative_astar_ISS_1796517285500231700.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.9870358612580835,-0.987079365079365,596,594,600.0027876000386,,Me përmirësim,logs\cooperative_astar_ISS_1796519547425863400.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.987079365079365,-0.987079365079365,594,594,420.00067520001903,,Pa përmirësim,logs\cooperative_astar_ISS_1796520970763034800.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.987079365079365,-0.987079365079365,594,594,287.51794279995374,,Pa përmirësim,logs\cooperative_astar_ISS_1796521289207614600.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9872098765432098,-0.9872098765432098,588,588,420.0010927999392,,Pa përmirësim,logs\cooperative_astar_ISS_1796522048488272800.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,157.3023270999547,,Pa përmirësim,logs\cooperative_astar_ISS_1796522246266130900.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,552.3164307000116,,Pa përmirësim,logs\cooperative_astar_ISS_1796522798770908200.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,281.4328948999755,,Pa përmirësim,logs\cooperative_astar_ISS_1796523345287678900.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,180.00051599997096,,Pa përmirësim,logs\cooperative_astar_ISS_1796554881477019900.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,337.4697713999776,,Pa përmirësim,logs\cooperative_astar_ISS_1796555336242114500.json
+Log operatori,cooperative_six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,600.0061336000217,,Pa përmirësim,logs\cooperative_astar_ISS_1796555974239186400.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,496.41866020008456,,Pa përmirësim,logs\cooperative_astar_ISS_1796556510631297800.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,162.59701659996063,,Pa përmirësim,logs\cooperative_astar_ISS_1796556714754158900.json
+Log operatori,cooperative_six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.00107019999996,,Pa përmirësim,logs\cooperative_astar_ISS_1796557135118154100.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,1322.3928326999303,,Pa përmirësim,logs\cooperative_astar_ISS_1796558494726552400.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,447.7294400000246,,Pa përmirësim,logs\cooperative_astar_ISS_1796559102889779700.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,281.6457115999656,,Pa përmirësim,logs\cooperative_astar_ISS_1796559429324219200.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.00214029999916,,Pa përmirësim,logs\cooperative_astar_ISS_1796559849534078900.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,165.63493129995186,,Pa përmirësim,logs\cooperative_astar_ISS_1796560057488068400.json
+Log operatori,cooperative_six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.01311209995765,,Pa përmirësim,logs\cooperative_astar_ISS_1796560477779659800.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,360.00288799998816,,Pa përmirësim,logs\cooperative_astar_ISS_1796560883868611500.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,13723.686668800074,,Pa përmirësim,logs\cooperative_astar_ISS_1796574607835433800.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,246.80382529995404,,Pa përmirësim,logs\cooperative_astar_ISS_1796574922761384300.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,853.0736056999303,,Pa përmirësim,logs\cooperative_astar_ISS_1796575776002847100.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,162.23057989997324,,Pa përmirësim,logs\cooperative_astar_ISS_1796575993953066700.json
+Log operatori,cooperative_six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.00589000002947,,Pa përmirësim,logs\cooperative_astar_ISS_1796576414236788800.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,360.0030276000034,,Pa përmirësim,logs\cooperative_astar_ISS_1796576833055030200.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0060830999864,,Pa përmirësim,logs\cooperative_astar_ISS_1796577253576709200.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,360.00636919995304,,Pa përmirësim,logs\cooperative_astar_ISS_1796577714666299600.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0021908999188,,Pa përmirësim,logs\cooperative_astar_ISS_1796578135237696200.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,162.83655779995024,,Pa përmirësim,logs\cooperative_astar_ISS_1796578334258824400.json
+Log operatori,cooperative_six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.00034450006206,,Pa përmirësim,logs\cooperative_astar_ISS_1796578754477417100.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,2275.331917100004,,Pa përmirësim,logs\cooperative_astar_ISS_1796581067727664000.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.00284430000465,,Pa përmirësim,logs\cooperative_astar_ISS_1796581489559089500.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,280.67585639993194,,Pa përmirësim,logs\cooperative_astar_ISS_1796582366670569200.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0037760999985,,Pa përmirësim,logs\cooperative_astar_ISS_1796582786963028000.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,161.20093500008807,,Pa përmirësim,logs\cooperative_astar_ISS_1796582985022980200.json
+Log operatori,cooperative_six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.00115690007806,,Pa përmirësim,logs\cooperative_astar_ISS_1796583405250026900.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,332.6880932999775,,Pa përmirësim,logs\cooperative_astar_ISS_1796583775608023600.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0022751999786,,Pa përmirësim,logs\cooperative_astar_ISS_1796584195845180300.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,279.75509940006305,,Pa përmirësim,logs\cooperative_astar_ISS_1796584511294004700.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.004106999957,,Pa përmirësim,logs\cooperative_astar_ISS_1796584931493096900.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,162.40257569996174,,Pa përmirësim,logs\cooperative_astar_ISS_1796585129804582000.json
+Log operatori,cooperative_six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0048164000036,,Pa përmirësim,logs\cooperative_astar_ISS_1796585550018124700.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,331.05064349994063,,Pa përmirësim,logs\cooperative_astar_ISS_1796585916136110500.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.00422739994247,,Pa përmirësim,logs\cooperative_astar_ISS_1796586336343582500.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,290.60551619995385,,Pa përmirësim,logs\cooperative_astar_ISS_1796586662922014200.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.00180699990597,,Pa përmirësim,logs\cooperative_astar_ISS_1796587083133928700.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,162.9454962000018,,Pa përmirësim,logs\cooperative_astar_ISS_1796587282861705000.json
+Log operatori,cooperative_six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0041538999649,,Pa përmirësim,logs\cooperative_astar_ISS_1796587703057221500.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,323.9880079999566,,Pa përmirësim,logs\cooperative_astar_ISS_1796588061832429600.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0009293999756,,Pa përmirësim,logs\cooperative_astar_ISS_1796588482019373100.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,293.0825090999715,,Pa përmirësim,logs\cooperative_astar_ISS_1796588812323129400.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0014643999748,,Pa përmirësim,logs\cooperative_astar_ISS_1796589232815881800.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,162.21842940000352,,Pa përmirësim,logs\cooperative_astar_ISS_1796589422115844800.json
+Log operatori,cooperative_six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0049404000165,,Pa përmirësim,logs\cooperative_astar_ISS_1796589842409727100.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,329.1625786999939,,Pa përmirësim,logs\cooperative_astar_ISS_1796590207508616900.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0007224000292,,Pa përmirësim,logs\cooperative_astar_ISS_1796590627857257100.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,292.5825854999712,,Pa përmirësim,logs\cooperative_astar_ISS_1796590961408192500.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,460.3810628000647,,Pa përmirësim,logs\cooperative_astar_ISS_1796591421990149300.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,158.0428945000749,,Pa përmirësim,logs\cooperative_astar_ISS_1796591624678671700.json
+Log operatori,cooperative_six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,905.063020600006,,Pa përmirësim,logs\cooperative_astar_ISS_1796592529910156900.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,552.6008150000125,,Pa përmirësim,logs\cooperative_astar_ISS_1796593121459831900.json
+Log operatori,cooperative_four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,508.7610790999606,,Pa përmirësim,logs\cooperative_astar_ISS_1796593631392072700.json
+Log operatori,cooperative_three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,262.4135990999639,,Pa përmirësim,logs\cooperative_astar_ISS_1796593927327876700.json
+Log operatori,cooperative_five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0026572999777,,Pa përmirësim,logs\cooperative_astar_ISS_1796594347566851600.json
+Log operatori,large_neighborhood_destroy_repair,completed,148,148,-0.9870358612580835,-0.9870358612580835,596,596,1252.228434800054,,Pa përmirësim,logs\destroy_repair_ISS_4d77b654939c41be84d2354c32c7c655.json
+Log operatori,large_neighborhood_destroy_repair,completed,148,148,-0.9870358612580835,-0.9870358612580835,596,596,112.66387369995937,,Pa përmirësim,logs\destroy_repair_ISS_b6c6c2bb332b4b9a8aa2b4d911894555.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9854914756025868,-0.9858177542621989,667,652,240.0018588999519,,Me përmirësim,logs\pair_astar_ISS_1796504331324467400.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9858177542621989,-0.9860352733686067,652,642,1004.8031409999821,,Me përmirësim,logs\pair_astar_ISS_1796506266813090500.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9865355673133451,-0.9865355673133451,619,619,26.570126999984495,,Pa përmirësim,logs\pair_astar_ISS_1796511213679165900.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9868400940623163,-0.9868400940623163,605,605,12.955269799917005,,Pa përmirësim,logs\pair_astar_ISS_1796514737882658500.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,13.429737300029956,,Pa përmirësim,logs\pair_astar_ISS_1796515562317473100.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,11.983575400081463,,Pa përmirësim,logs\pair_astar_ISS_1796516166221856900.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.987079365079365,-0.987079365079365,594,594,12.260120599996299,,Pa përmirësim,logs\pair_astar_ISS_1796520983303423700.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872098765432098,-0.9872316284538508,588,587,20.442326799966395,,Me përmirësim,logs\pair_astar_ISS_1796522069145856700.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,240.00897789990995,,Pa përmirësim,logs\pair_astar_ISS_1796523039145314600.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,17.09008689993061,,Pa përmirësim,logs\pair_astar_ISS_1796554965720037300.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,14.959748600027524,,Pa përmirësim,logs\pair_astar_ISS_1796556526431580900.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,14.273065999965183,,Pa përmirësim,logs\pair_astar_ISS_1796557149589157600.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,13.096955499961041,,Pa përmirësim,logs\pair_astar_ISS_1796559124485133800.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,14.368026200099848,,Pa përmirësim,logs\pair_astar_ISS_1796559864164490600.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,15.891152399941348,,Pa përmirësim,logs\pair_astar_ISS_1796560493906533000.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,33.0901673999615,,Pa përmirësim,logs\pair_astar_ISS_1796574643203286400.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,31.43723369995132,,Pa përmirësim,logs\pair_astar_ISS_1796575809547367200.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,18.4823898000177,,Pa përmirësim,logs\pair_astar_ISS_1796576432966141700.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,34.49241399997845,,Pa përmirësim,logs\pair_astar_ISS_1796577288555752200.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.66808850003872,,Pa përmirësim,logs\pair_astar_ISS_1796578148143185100.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.56497649999801,,Pa përmirësim,logs\pair_astar_ISS_1796578767298538800.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,11.859111899975687,,Pa përmirësim,logs\pair_astar_ISS_1796581501814821500.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,13.282610700000077,,Pa përmirësim,logs\pair_astar_ISS_1796582800470831700.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.659791900077835,,Pa përmirësim,logs\pair_astar_ISS_1796583418102369500.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.312650299980305,,Pa përmirësim,logs\pair_astar_ISS_1796584208344308600.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.02446390001569,,Pa përmirësim,logs\pair_astar_ISS_1796584943704113700.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.518589899991639,,Pa përmirësim,logs\pair_astar_ISS_1796585562752137600.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.80146450002212,,Pa përmirësim,logs\pair_astar_ISS_1796586349328377300.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.933530099922791,,Pa përmirësim,logs\pair_astar_ISS_1796587096245033900.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,11.918115500011481,,Pa përmirësim,logs\pair_astar_ISS_1796587715208249200.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,10.899101899936795,,Pa përmirësim,logs\pair_astar_ISS_1796588493133901900.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,9.320379699929617,,Pa përmirësim,logs\pair_astar_ISS_1796589242279054200.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.814862100058235,,Pa përmirësim,logs\pair_astar_ISS_1796589855438602900.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,14.608530599973164,,Pa përmirësim,logs\pair_astar_ISS_1796590642644784100.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,19.02926620002836,,Pa përmirësim,logs\pair_astar_ISS_1796591443851317200.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,13.659012700081803,,Pa përmirësim,logs\pair_astar_ISS_1796592544755751700.json
+Log operatori,joint_pair_astar_route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,11.823721499997191,,Pa përmirësim,logs\pair_astar_ISS_1796593644293630500.json
+Log operatori,final_polish,completed,,,,,,,44.590602200012654,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\polish_ISS_1796498892900903000.json
+Log operatori,final_polish,completed,,,,,,,105.22906699997839,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\polish_ISS_1796503171888595600.json
+Log operatori,typed_fitness_block_pruning,completed,,,,,,,120.16687840002123,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\pruning_ISS_101.json
+Log operatori,typed_fitness_block_pruning,completed,,,,,,,90.04399450006895,,Përfundimi numerik nuk është shënuar në këtë përmbledhje; shih logun,logs\pruning_ISS_1192.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9852957084068196,,,159.3411331999814,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796485980725654500.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9854044679600236,,,94.93416140007321,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796486410044659100.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9869488536155203,,,29.47827020008117,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796514767811424800.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9869923574368019,,,20.25651730003301,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796515583084159900.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9869923574368019,,,16.649296199902892,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796516183264397100.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.987079365079365,,,17.608860999927856,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796521001503734300.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872098765432098,,,100.90222000004724,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796521477026388500.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,19.099240699899383,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796522088832011000.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,21.579000400030054,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796523063711328700.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,32.10105410008691,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796554998542074100.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,24.894290899974294,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796556551889637600.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,22.01046179991681,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796557172135184300.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,22.344276200048625,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796559147493358900.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,26.754818399902433,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796559891610565000.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,28.7379051001044,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796560523632227500.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,30.95111710007768,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796574675792675400.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,21.399087900063023,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796575831501324100.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,38.748840800020844,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796576472473736000.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,63.897049400024116,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796577354081360400.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,22.47315799992066,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796578171232273800.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,24.309481199947186,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796578792243852400.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,581.8138008000096,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796582084215110200.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,22.55854839994572,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796582823605077200.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,23.790278999949805,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796583442501663500.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,22.37533299997449,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796584231377109400.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,22.796828699996695,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796584967135013300.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,21.497861200012267,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796585584837089500.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,22.133634599973448,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796586372100369700.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,22.777966000023298,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796587119694457300.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,21.602213000063784,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796587737650445600.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,25.384750599972904,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796588519079739100.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,16.988253299961798,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796589259718511500.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,22.204547100001946,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796589878180070900.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,25.09769329999108,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796590668528294400.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,21.65464740002062,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796591466449756000.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,23.28344690008089,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796592568726621400.json
+Log operatori,interleaved_bfs_route_rewrite,completed,,148,,-0.9872316284538508,,,19.97828879998997,,Rezultat i ruajtur; nisja nuk është shënuar këtu,logs\rewrite_ISS_1796593664757742700.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9854044679600236,-0.9854914756025868,671,667,0.4784316000295803,,Me përmirësim,logs\typed_cycles_ISS_1796502995017706200.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9868400940623163,-0.9868400940623163,605,605,0.18317099998239428,,Pa përmirësim,logs\typed_cycles_ISS_1796514738208925900.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,0.20130249997600913,,Pa përmirësim,logs\typed_cycles_ISS_1796515562694540200.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,0.191532599972561,,Pa përmirësim,logs\typed_cycles_ISS_1796516166507610500.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.987079365079365,-0.987079365079365,594,594,0.19733680004719645,,Pa përmirësim,logs\typed_cycles_ISS_1796520983704976500.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.14618329994846135,,Pa përmirësim,logs\typed_cycles_ISS_1796522069474713800.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,1.6956989000318572,,Pa përmirësim,logs\typed_cycles_ISS_1796523041489994800.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.21613449999131262,,Pa përmirësim,logs\typed_cycles_ISS_1796554966188277400.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.1563636000500992,,Pa përmirësim,logs\typed_cycles_ISS_1796556526806288400.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.19471499999053776,,Pa përmirësim,logs\typed_cycles_ISS_1796557149962129300.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.29176050005480647,,Pa përmirësim,logs\typed_cycles_ISS_1796559124964208400.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.262769200024195,,Pa përmirësim,logs\typed_cycles_ISS_1796559864622412400.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.40076039999257773,,Pa përmirësim,logs\typed_cycles_ISS_1796560494626516500.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.6787610000465065,,Pa përmirësim,logs\typed_cycles_ISS_1796574644236107000.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.21890700003132224,,Pa përmirësim,logs\typed_cycles_ISS_1796575809931498500.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.2364106000168249,,Pa përmirësim,logs\typed_cycles_ISS_1796576433454782500.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.6553662000223994,,Pa përmirësim,logs\typed_cycles_ISS_1796577289683980900.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.2658821999793872,,Pa përmirësim,logs\typed_cycles_ISS_1796578148583714500.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.22193670005071908,,Pa përmirësim,logs\typed_cycles_ISS_1796578767748144200.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.2233983000041917,,Pa përmirësim,logs\typed_cycles_ISS_1796581502207345200.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.21654499997384846,,Pa përmirësim,logs\typed_cycles_ISS_1796582800844370300.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.24081310001201928,,Pa përmirësim,logs\typed_cycles_ISS_1796583418494552400.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.2544517000205815,,Pa përmirësim,logs\typed_cycles_ISS_1796584208807472600.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.21446749998722225,,Pa përmirësim,logs\typed_cycles_ISS_1796584944130214700.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.1807861999841407,,Pa përmirësim,logs\typed_cycles_ISS_1796585563154001700.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.256492399959825,,Pa përmirësim,logs\typed_cycles_ISS_1796586349791167200.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.2278336000163108,,Pa përmirësim,logs\typed_cycles_ISS_1796587096719720600.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.4196523999562487,,Pa përmirësim,logs\typed_cycles_ISS_1796587715883620500.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.19509229995310307,,Pa përmirësim,logs\typed_cycles_ISS_1796588493512541900.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.1582567000295967,,Pa përmirësim,logs\typed_cycles_ISS_1796589242581281300.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.20424150000326335,,Pa përmirësim,logs\typed_cycles_ISS_1796589855810626900.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.2707356000319123,,Pa përmirësim,logs\typed_cycles_ISS_1796590643215979900.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.292838399996981,,Pa përmirësim,logs\typed_cycles_ISS_1796591444433731700.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.27002930000890046,,Pa përmirësim,logs\typed_cycles_ISS_1796592545169849700.json
+Log operatori,typed_exchange_cycle_pruning,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.1527508000144735,,Pa përmirësim,logs\typed_cycles_ISS_1796593644586370700.json
+Log operatori,typed_subset_cycle_pruning,completed,148,148,-0.9854914756025868,-0.9854914756025868,667,667,0.8564471999416128,,Pa përmirësim,logs\typed_multi_cycles_ISS_1796503222333729100.json
+Log operatori,typed_subset_cycle_pruning,completed,148,148,-0.9854914756025868,-0.9854914756025868,667,667,15.021545300027356,,Pa përmirësim,logs\typed_multi_cycles_ISS_1796503692216724300.json
+"Kontrolluesi, hapi 0",three_cube_astar,completed,148,148,-0.9867530864197531,-0.9867530864197531,609,609,1985.88221969991,,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 1",four_cube_astar,completed,148,148,-0.9867530864197531,-0.9868400940623163,609,605,420.01354780001566,,Me përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 2",pair_astar,completed,148,148,-0.9868400940623163,-0.9868400940623163,605,605,12.970765899983235,,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 3",typed_cycles,completed,148,148,-0.9868400940623163,-0.9868400940623163,605,605,0.19405799999367446,,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 4",route_rewrite,completed,148,148,-0.9868400940623163,-0.9869488536155203,605,600,29.496495599974878,,Me përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 5",three_cube_astar,completed,148,148,-0.9869488536155203,-0.9869923574368019,600,598,360.03415540000424,,Me përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 6",four_cube_astar,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,420.01209869992454,,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 7",pair_astar,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,13.440804800018668,,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 8",typed_cycles,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,0.21404230000916868,,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 9",route_rewrite,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,20.26667079993058,,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 10",three_cube_astar,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,160.51558120001573,,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 11",four_cube_astar,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,410.18056390003767,,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 12",pair_astar,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,11.99189699999988,,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 13",typed_cycles,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,0.20000179996713996,,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 14",route_rewrite,completed,148,148,-0.9869923574368019,-0.9869923574368019,598,598,16.662036000052467,,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 15",three_cube_astar,completed,148,148,-0.9869923574368019,-0.9870358612580835,598,596,1102.3046973000746,,Me përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 16",five_cube_astar,completed,148,148,-0.987079365079365,-0.987079365079365,594,594,420.01551179995295,254.296875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 17",pair_astar,completed,148,148,-0.987079365079365,-0.987079365079365,594,594,12.307294600061141,12.203125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 18",typed_cycles,completed,148,148,-0.987079365079365,-0.987079365079365,594,594,0.20977610000409186,0.203125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 19",route_rewrite,completed,148,148,-0.987079365079365,-0.987079365079365,594,594,17.623882799991407,17.4375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 20",three_cube_astar,completed,148,148,-0.987079365079365,-0.987079365079365,594,594,287.5257546999492,282.921875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 21",four_cube_astar,completed,148,148,-0.9872098765432098,-0.9872098765432098,588,588,420.01258199999575,379.859375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 22",pair_astar,completed,148,148,-0.9872098765432098,-0.9872316284538508,588,587,20.454108400037512,20.328125,Me përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 23",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.1578082999913022,0.15625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 24",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,19.11519469995983,19.0,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 25",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,157.31389390002005,155.78125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 26",five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,552.3346502999775,391.421875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 27",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,240.0430275000399,1.015625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 28",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,1.7541782999178395,0.65625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 29",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,21.589111200068146,20.84375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 30",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,281.4439728000434,279.171875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 31",four_cube_astar,interrupted_before_resume,148,,-0.9872316284538508,,587,,,,Fazë e ndërprerë ose pa rezultat të plotë,continuation/state_ISS.json
+"Kontrolluesi, hapi 32",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,17.102137599955313,16.625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 33",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.22820869996212423,0.21875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 34",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,32.1168037999887,31.15625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 35",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,337.5094022999983,320.203125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 36",five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,496.4581444999203,318.140625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 37",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,14.969538799952716,13.5,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 38",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.16919200005941093,0.171875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 39",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,24.90841520007234,24.3125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 40",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,162.6132567001041,157.828125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 41",six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0117537000915,414.671875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 42",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,14.282690400024876,14.0625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 43",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.20648060005623847,0.203125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 44",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,22.022283700061962,21.921875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 45",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,1322.4058057999937,28.9375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 46",four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,447.9870002999669,328.796875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 47",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,13.106872800039127,12.6875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 48",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.3015536000020802,0.28125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 49",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,22.35534549993463,22.03125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 50",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,281.65675470000133,277.84375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 51",five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0129045000067,415.609375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 52",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,14.381784799974412,14.28125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 53",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.27411770005710423,0.265625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 54",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,26.769332799944095,26.640625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 55",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,165.65075289993547,164.71875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 56",six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.02702739997767,417.734375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 57",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,15.909890300012194,15.75,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 58",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.41661040007602423,0.421875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 59",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,28.750408499967307,28.53125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 60",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,360.0150610000128,357.78125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 61",four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,13724.008267699974,399.65625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 62",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,33.1029128000373,23.53125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 63",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.7033139999257401,0.5625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 64",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,30.964830499957316,29.140625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 65",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,246.8170398999937,245.5,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 66",five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,853.3240949000465,208.078125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 67",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,31.446866500074975,29.0,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 68",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.22973679995629936,0.21875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 69",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,21.412805799976923,21.203125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 70",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,162.27948330005165,157.84375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 71",six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0516615000088,409.78125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 72",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,18.529069100040942,17.421875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 73",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.28676230006385595,0.234375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 74",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,38.80446310003754,37.78125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 75",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,360.05668220005464,354.71875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 76",four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.02143279998563,413.421875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 77",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,34.54394670005422,34.078125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 78",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.7125355999451131,0.65625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 79",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,63.95198200002778,62.734375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 80",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,360.05955479992554,355.4375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 81",five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.04887980001513,413.6875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 82",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.680376899894327,12.578125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 83",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.27603790001012385,0.25,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 84",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,22.488886500010267,22.40625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 85",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,162.84958829998504,162.15625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 86",six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0124817000469,418.171875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 87",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.577408200013451,12.515625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 88",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.23541600001044571,0.234375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 89",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,24.325601399992593,24.109375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 90",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,2275.534818300046,213.90625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 91",four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.01445489993785,414.921875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 92",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,11.871254199999385,11.84375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 93",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.23887740005739033,0.21875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 94",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,581.98008020001,5.234375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 95",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,280.7261048000073,277.8125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 96",five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.013377700001,416.140625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 97",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,13.293183799949475,13.125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 98",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.22689479996915907,0.234375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 99",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,22.574430499924347,22.453125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 100",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,161.21224290004466,160.140625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 101",six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.01184669998474,417.5,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 102",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.673498700023629,12.59375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 103",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.256421500002034,0.265625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 104",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,23.813916000071913,23.71875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 105",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,332.70154969999567,329.40625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 106",four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0140245000366,417.96875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 107",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.324468199978583,12.25,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 108",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.2642246999312192,0.25,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 109",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,22.39031549997162,22.265625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 110",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,279.7657250999473,278.234375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 111",five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0129868000513,418.140625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 112",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.036785700009204,12.0,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 113",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.22981089993845671,0.21875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 114",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,22.812933100038208,22.640625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 115",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,162.41544210002758,161.40625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 116",six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.01729470002465,417.921875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 117",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.530189600074664,12.421875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 118",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.19057870004326105,0.1875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 119",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,21.547667399980128,21.421875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 120",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,331.06296610005666,329.375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 121",four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.01749260001816,417.765625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 122",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.814143699943088,12.703125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 123",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.26980060001369566,0.265625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 124",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,22.15058259991929,22.0,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 125",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,290.61686090007424,289.03125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 126",five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0162050999934,417.0,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 127",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.981995900045149,12.875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 128",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.23782300006132573,0.25,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 129",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,22.78794830001425,22.59375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 130",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,162.95486379996873,162.125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 131",six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.01568019995466,405.8125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 132",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,11.928641099948436,11.90625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 133",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.42929180001374334,0.421875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 134",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,21.61518750002142,21.5625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 135",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,324.0007700000424,321.75,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 136",four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.010376399965,418.015625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 137",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,10.909470700076781,10.71875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 138",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.20418240001890808,0.203125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 139",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,25.399858899996616,24.359375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 140",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,293.1132723999908,284.96875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 141",five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0103485999862,409.03125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 142",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,9.331328900065273,9.125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 143",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.16778919997159392,0.15625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 144",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,16.998706000042148,17.0,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 145",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,162.23211719992105,158.78125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 146",six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.01834329997655,412.578125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 147",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,12.826921500032768,12.578125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 148",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.21394600009080023,0.203125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 149",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,22.216389399953187,22.015625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 150",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,329.178813100094,323.90625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 151",four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0084201999707,411.703125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 152",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,14.625724100042135,14.3125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 153",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.2847481000935659,0.296875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 154",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,25.112332899938338,24.453125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 155",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,292.59361590002663,287.25,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 156",five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,460.58640700008254,31.375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 157",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,19.038532600039616,17.0,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 158",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.3100043999729678,0.3125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 159",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,21.670604099985212,20.90625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 160",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,158.05359820008744,154.984375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 161",six_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,905.1378908999031,191.109375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 162",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,13.666177700040862,11.78125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 163",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.2917898999294266,0.28125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 164",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,23.295062899938785,22.578125,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 165",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,552.7761677000672,278.421875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 166",four_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,508.96549249999225,371.234375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 167",pair_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,11.834234099951573,10.625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 168",typed_cycles,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,0.16266060003545135,0.15625,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 169",route_rewrite,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,19.993138899910264,19.71875,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 170",three_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,262.42611949995626,260.109375,Pa përmirësim,continuation/state_ISS.json
+"Kontrolluesi, hapi 171",five_cube_astar,completed,148,148,-0.9872316284538508,-0.9872316284538508,587,587,420.0118563999422,391.921875,Pa përmirësim,continuation/state_ISS.json
