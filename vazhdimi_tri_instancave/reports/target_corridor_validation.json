@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "tests": 2,
+  "cases": [
+    {
+      "actor": 0,
+      "goal": [
+        0,
+        2,
+        0
+      ],
+      "commands": 2,
+      "target_helpers": [
+        22
+      ],
+      "passed": true
+    },
+    {
+      "actor": 0,
+      "goal": [
+        0,
+        2,
+        0
+      ],
+      "commands": 2,
+      "target_helpers": [
+        22
+      ],
+      "passed": true
+    }
+  ],
+  "scope": "Synthetic goal derived from an official legal move, followed by independent replay of generated support plans. No optimization score or global improvement is claimed."
+}

@@ -1,0 +1,19 @@
+{
+  "instanca": "ISS",
+  "kube_sakte": 148,
+  "kube_gjithsej": 148,
+  "fitness_zyrtar": -0.9872316284538508,
+  "komanda": 587,
+  "chromosome_sha256": "c661d5ac032254d1355a2caa61308d0faeae36708072bdc133b2c16a365224f2",
+  "verifikuar_me_simulatorin_zyrtar": true,
+  "optimaliteti_global_i_provuar": false,
+  "koha_utc": "2026-12-07T16:31:31.663296+00:00",
+  "baseline_e_arkivit": {
+    "instanca": "ISS",
+    "fitness_zyrtar": -0.9837513227513228,
+    "kube_sakte": 148,
+    "komanda": 747,
+    "chromosome_sha256": "e48c9359918ad062584576981c3d334cb9acbba26b5c716980cc10e7f811fc9a",
+    "source": "source\\kerkimi_nates_20261203_234605_e4e267\\experiments\\ISS\\continuous_pruning_blloqe_286b1fdd93144398b731c2f700100fbe\\chromosome.npy"
+  }
+}

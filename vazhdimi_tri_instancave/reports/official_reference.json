@@ -1,0 +1,138 @@
+[
+  {
+    "path": "Challenge 3 Programmable Cubes/CubeMoveset.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "054ef1559f405b584da59afa20b8e9cb9be81289",
+    "size": 4414,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/054ef1559f405b584da59afa20b8e9cb9be81289"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/data/Enterprise/Initial_Config.npy",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "6614940b09100c6bfecaa900fd298ba4bed14081",
+    "size": 35456,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/6614940b09100c6bfecaa900fd298ba4bed14081"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/data/Enterprise/Initial_Cube_Types.npy",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "e0dfce23f28a53b9f03c23ab900e04debd853619",
+    "size": 11904,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/e0dfce23f28a53b9f03c23ab900e04debd853619"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/data/Enterprise/Target_Config.npy",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "9a5f1186e00d8229424ea2aa6f39215345b516e0",
+    "size": 35456,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/9a5f1186e00d8229424ea2aa6f39215345b516e0"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/data/Enterprise/Target_Cube_Types.npy",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "6b9047dc970c91f6e94a0c30c8e3927ef575b682",
+    "size": 11904,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/6b9047dc970c91f6e94a0c30c8e3927ef575b682"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/data/ISS/Initial_Config.npy",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "b67f211b49b9cafa0253acd3917472ea2d9707a9",
+    "size": 3680,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/b67f211b49b9cafa0253acd3917472ea2d9707a9"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/data/ISS/Initial_Cube_Types.npy",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "d6a2ae459d6d69ad632626d81ea75618ab69dfdb",
+    "size": 1312,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/d6a2ae459d6d69ad632626d81ea75618ab69dfdb"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/data/ISS/Target_Config.npy",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "5791f39cc1679b514006871a50668bd7fbc9c818",
+    "size": 3680,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/5791f39cc1679b514006871a50668bd7fbc9c818"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/data/ISS/Target_Cube_Types.npy",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "5e15effd77db85b9b953dd2d00fd18d3f1119d02",
+    "size": 1312,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/5e15effd77db85b9b953dd2d00fd18d3f1119d02"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/data/JWST/Initial_Config.npy",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "668f20193ed0f90109c335c484096ec7fd9ca833",
+    "size": 15560,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/668f20193ed0f90109c335c484096ec7fd9ca833"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/data/JWST/Initial_Cube_Types.npy",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "006c9c770248c8c9200d3b2a7642bd485bbf393e",
+    "size": 5272,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/006c9c770248c8c9200d3b2a7642bd485bbf393e"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/data/JWST/Target_Config.npy",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "9a5ef65b4eb74624fdca694ad3832bf935c72d50",
+    "size": 15560,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/9a5ef65b4eb74624fdca694ad3832bf935c72d50"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/data/JWST/Target_Cube_Types.npy",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "61e83f9e8096e46170b96c1411a6fdebb3827213",
+    "size": 5272,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/61e83f9e8096e46170b96c1411a6fdebb3827213"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/problems/Enterprise.json",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "b64c2af35694140353d5dfcbbfb1238a7bf05266",
+    "size": 377,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/b64c2af35694140353d5dfcbbfb1238a7bf05266"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/problems/ISS.json",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "3f648ecbb92727cb350119a4987ec525317467f7",
+    "size": 184,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/3f648ecbb92727cb350119a4987ec525317467f7"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/problems/JWST.json",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "8ea5e4bb67604f15e744f0770e9cc5b4aaa0f3ec",
+    "size": 266,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/8ea5e4bb67604f15e744f0770e9cc5b4aaa0f3ec"
+  },
+  {
+    "path": "Challenge 3 Programmable Cubes/programmable_cubes_UDP.py",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "785c14bd44b320a43e4187a2185f78d82bba6ca9",
+    "size": 25949,
+    "url": "https://api.github.com/repos/esa/SpOC3/git/blobs/785c14bd44b320a43e4187a2185f78d82bba6ca9"
+  }
+]

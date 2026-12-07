@@ -1,0 +1,19 @@
+{
+  "instanca": "JWST",
+  "kube_sakte": 627,
+  "kube_gjithsej": 643,
+  "fitness_zyrtar": -0.9334875703703704,
+  "komanda": 7246,
+  "chromosome_sha256": "08568a1158a8f07f775415076a8dd4aaaf84c8a8b2ae66a5adb352e2651bcaf5",
+  "verifikuar_me_simulatorin_zyrtar": true,
+  "optimaliteti_global_i_provuar": false,
+  "koha_utc": "2026-12-07T16:31:43.141576+00:00",
+  "baseline_e_arkivit": {
+    "instanca": "JWST",
+    "fitness_zyrtar": -0.7638964222222222,
+    "kube_sakte": 533,
+    "komanda": 3381,
+    "chromosome_sha256": "36b85a17df948ffc31f4b4e2390b91f6f11746d1b72c15c707359c61cadeaa6e",
+    "source": "source\\kerkimi_nates_20261203_234605_e4e267\\experiments\\JWST\\continuous_perturbim_bfs_checkpoint_ef54ab138f8441e1b495e5a36648854e\\chromosome.npy"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "browser_batches": 2,
+  "files_preserved": 113,
+  "archive_entries_preserved": 28,
+  "independent_zip_parts": 10,
+  "original_archive_unchanged": true,
+  "all_round_trip_bytes_identical": true
+}

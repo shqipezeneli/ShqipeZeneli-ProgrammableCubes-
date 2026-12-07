@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "original_inputs_unchanged": true,
+  "original_cells_preserved": 177,
+  "final_notebook_cells": 237,
+  "added_cells": 60,
+  "image_references_checked": 11,
+  "official_files_unchanged": 17,
+  "full_historical_notebook_run": false,
+  "scope": "All newly added code cells executed in fresh Python; historical cells preserved, not rerun."
+}

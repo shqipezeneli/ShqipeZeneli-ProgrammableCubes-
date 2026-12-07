@@ -1,0 +1,19 @@
+{
+  "instanca": "Enterprise",
+  "kube_sakte": 1445,
+  "kube_gjithsej": 1472,
+  "fitness_zyrtar": -0.95128441314554,
+  "komanda": 17328,
+  "chromosome_sha256": "cba744307970dee985000bf68bf5526d99d693b5a4ad472a08125577bb014b14",
+  "verifikuar_me_simulatorin_zyrtar": true,
+  "optimaliteti_global_i_provuar": false,
+  "koha_utc": "2026-12-07T16:31:58.824922+00:00",
+  "baseline_e_arkivit": {
+    "instanca": "Enterprise",
+    "fitness_zyrtar": -0.8062898591549296,
+    "kube_sakte": 1263,
+    "komanda": 6759,
+    "chromosome_sha256": "0d11a25479d9fcb541789f0dbf841d0d4b099abdac1e7058b625d3dd6136f3e2",
+    "source": "source\\kerkimi_nates_20261203_234605_e4e267\\champions\\Enterprise\\20261121_204339_280f52\\best.npy"
+  }
+}

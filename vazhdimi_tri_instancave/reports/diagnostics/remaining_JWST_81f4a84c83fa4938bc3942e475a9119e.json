@@ -1,0 +1,390 @@
+{
+  "instanca": "JWST",
+  "correct": 602,
+  "fitness": -0.8904700740740741,
+  "commands": 5780,
+  "chromosome": "results/JWST/20261206_121334_7a17cbe1/chromosome.npy",
+  "wrong": 41,
+  "movable_wrong": 18,
+  "articulation_wrong": 23,
+  "articulation_with_single_bridge": 14,
+  "free_missing_targets": 38,
+  "wrong_type_occupied_targets": 3,
+  "blockers": [
+    {
+      "cube": 488,
+      "position": [
+        10,
+        13,
+        2
+      ],
+      "actual_type": 2,
+      "requested_type": 1,
+      "movable": true
+    },
+    {
+      "cube": 263,
+      "position": [
+        12,
+        8,
+        3
+      ],
+      "actual_type": 4,
+      "requested_type": 1,
+      "movable": true
+    },
+    {
+      "cube": 502,
+      "position": [
+        12,
+        9,
+        3
+      ],
+      "actual_type": 0,
+      "requested_type": 1,
+      "movable": true
+    }
+  ],
+  "articulation_cubes": [
+    {
+      "cube": 118,
+      "type": 1,
+      "position": [
+        13,
+        14,
+        -1
+      ],
+      "single_bridge_cells": [
+        [
+          12,
+          14,
+          -2
+        ]
+      ]
+    },
+    {
+      "cube": 120,
+      "type": 1,
+      "position": [
+        9,
+        14,
+        9
+      ],
+      "single_bridge_cells": [
+        [
+          10,
+          15,
+          9
+        ]
+      ]
+    },
+    {
+      "cube": 122,
+      "type": 3,
+      "position": [
+        12,
+        19,
+        0
+      ],
+      "single_bridge_cells": [
+        [
+          13,
+          18,
+          0
+        ]
+      ]
+    },
+    {
+      "cube": 127,
+      "type": 3,
+      "position": [
+        6,
+        3,
+        4
+      ],
+      "single_bridge_cells": []
+    },
+    {
+      "cube": 136,
+      "type": 1,
+      "position": [
+        8,
+        16,
+        2
+      ],
+      "single_bridge_cells": [
+        [
+          7,
+          15,
+          2
+        ],
+        [
+          7,
+          16,
+          3
+        ]
+      ]
+    },
+    {
+      "cube": 143,
+      "type": 1,
+      "position": [
+        12,
+        21,
+        4
+      ],
+      "single_bridge_cells": [
+        [
+          11,
+          21,
+          5
+        ],
+        [
+          12,
+          20,
+          5
+        ],
+        [
+          12,
+          22,
+          5
+        ]
+      ]
+    },
+    {
+      "cube": 175,
+      "type": 1,
+      "position": [
+        13,
+        19,
+        0
+      ],
+      "single_bridge_cells": []
+    },
+    {
+      "cube": 248,
+      "type": 1,
+      "position": [
+        12,
+        18,
+        0
+      ],
+      "single_bridge_cells": [
+        [
+          12,
+          19,
+          1
+        ],
+        [
+          13,
+          18,
+          1
+        ]
+      ]
+    },
+    {
+      "cube": 254,
+      "type": 1,
+      "position": [
+        6,
+        4,
+        3
+      ],
+      "single_bridge_cells": [
+        [
+          7,
+          3,
+          3
+        ],
+        [
+          7,
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "cube": 316,
+      "type": 1,
+      "position": [
+        13,
+        14,
+        -2
+      ],
+      "single_bridge_cells": [
+        [
+          14,
+          14,
+          -1
+        ]
+      ]
+    },
+    {
+      "cube": 322,
+      "type": 1,
+      "position": [
+        12,
+        23,
+        4
+      ],
+      "single_bridge_cells": [
+        [
+          12,
+          22,
+          5
+        ]
+      ]
+    },
+    {
+      "cube": 337,
+      "type": 1,
+      "position": [
+        12,
+        14,
+        0
+      ],
+      "single_bridge_cells": []
+    },
+    {
+      "cube": 346,
+      "type": 1,
+      "position": [
+        12,
+        18,
+        2
+      ],
+      "single_bridge_cells": [
+        [
+          12,
+          17,
+          1
+        ]
+      ]
+    },
+    {
+      "cube": 349,
+      "type": 1,
+      "position": [
+        12,
+        18,
+        1
+      ],
+      "single_bridge_cells": []
+    },
+    {
+      "cube": 381,
+      "type": 1,
+      "position": [
+        14,
+        14,
+        -2
+      ],
+      "single_bridge_cells": [
+        [
+          13,
+          13,
+          -2
+        ]
+      ]
+    },
+    {
+      "cube": 448,
+      "type": 1,
+      "position": [
+        10,
+        12,
+        9
+      ],
+      "single_bridge_cells": []
+    },
+    {
+      "cube": 454,
+      "type": 1,
+      "position": [
+        10,
+        14,
+        9
+      ],
+      "single_bridge_cells": [
+        [
+          9,
+          13,
+          9
+        ]
+      ]
+    },
+    {
+      "cube": 456,
+      "type": 1,
+      "position": [
+        12,
+        14,
+        -1
+      ],
+      "single_bridge_cells": []
+    },
+    {
+      "cube": 464,
+      "type": 1,
+      "position": [
+        9,
+        15,
+        9
+      ],
+      "single_bridge_cells": []
+    },
+    {
+      "cube": 531,
+      "type": 1,
+      "position": [
+        14,
+        19,
+        0
+      ],
+      "single_bridge_cells": [
+        [
+          13,
+          20,
+          0
+        ]
+      ]
+    },
+    {
+      "cube": 559,
+      "type": 1,
+      "position": [
+        10,
+        13,
+        9
+      ],
+      "single_bridge_cells": []
+    },
+    {
+      "cube": 586,
+      "type": 1,
+      "position": [
+        14,
+        20,
+        0
+      ],
+      "single_bridge_cells": []
+    },
+    {
+      "cube": 612,
+      "type": 1,
+      "position": [
+        12,
+        22,
+        4
+      ],
+      "single_bridge_cells": [
+        [
+          12,
+          23,
+          3
+        ]
+      ]
+    }
+  ],
+  "diagnostic_seconds": 0.24239539995323867
+}

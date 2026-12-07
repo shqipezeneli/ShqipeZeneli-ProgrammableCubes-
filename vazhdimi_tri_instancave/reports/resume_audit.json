@@ -1,0 +1,10 @@
+{
+  "input_controller_state": {
+    "next_batch": 392,
+    "last_batch": 391,
+    "status": "reserved_before_search",
+    "recovery": "Reverify saved best; discard interrupted frontiers and proceed to the next batch."
+  },
+  "last_completed_batch_with_result": 390,
+  "notes": "Saved incumbent recovered; interrupted internal BFS frontier was not reconstructed. New method phases have separate logs."
+}

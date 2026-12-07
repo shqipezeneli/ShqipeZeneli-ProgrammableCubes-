@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "name": "ISS",
+      "case": "append_0",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "ISS",
+      "case": "append_1",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "ISS",
+      "case": "append_2",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "ISS",
+      "case": "delete_0_1",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "ISS",
+      "case": "delete_5_3",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "JWST",
+      "case": "append_0",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "JWST",
+      "case": "append_1",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "JWST",
+      "case": "append_2",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "JWST",
+      "case": "delete_0_1",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "JWST",
+      "case": "delete_5_3",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "Enterprise",
+      "case": "append_0",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "Enterprise",
+      "case": "append_1",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "Enterprise",
+      "case": "append_2",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "Enterprise",
+      "case": "delete_0_1",
+      "fitness_matches": true,
+      "positions_match": true
+    },
+    {
+      "name": "Enterprise",
+      "case": "delete_5_3",
+      "fitness_matches": true,
+      "positions_match": true
+    }
+  ],
+  "count": 15
+}

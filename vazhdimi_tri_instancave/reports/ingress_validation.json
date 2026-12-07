@@ -1,0 +1,338 @@
+{
+  "status": "passed",
+  "known_official_moves_checked": 30,
+  "empty_board_checked": true,
+  "cases": [
+    {
+      "actor": 0,
+      "move": 0,
+      "goal": [
+        0,
+        2,
+        0
+      ],
+      "incoming_count": 6,
+      "passed": true
+    },
+    {
+      "actor": 0,
+      "move": 1,
+      "goal": [
+        0,
+        4,
+        0
+      ],
+      "incoming_count": 3,
+      "passed": true
+    },
+    {
+      "actor": 0,
+      "move": 4,
+      "goal": [
+        0,
+        3,
+        -1
+      ],
+      "incoming_count": 6,
+      "passed": true
+    },
+    {
+      "actor": 1,
+      "move": 0,
+      "goal": [
+        8,
+        3,
+        5
+      ],
+      "incoming_count": 2,
+      "passed": true
+    },
+    {
+      "actor": 1,
+      "move": 1,
+      "goal": [
+        6,
+        2,
+        5
+      ],
+      "incoming_count": 5,
+      "passed": true
+    },
+    {
+      "actor": 1,
+      "move": 3,
+      "goal": [
+        7,
+        3,
+        6
+      ],
+      "incoming_count": 4,
+      "passed": true
+    },
+    {
+      "actor": 3,
+      "move": 0,
+      "goal": [
+        2,
+        3,
+        6
+      ],
+      "incoming_count": 6,
+      "passed": true
+    },
+    {
+      "actor": 3,
+      "move": 1,
+      "goal": [
+        2,
+        5,
+        6
+      ],
+      "incoming_count": 5,
+      "passed": true
+    },
+    {
+      "actor": 3,
+      "move": 2,
+      "goal": [
+        1,
+        3,
+        6
+      ],
+      "incoming_count": 4,
+      "passed": true
+    },
+    {
+      "actor": 3,
+      "move": 4,
+      "goal": [
+        0,
+        4,
+        6
+      ],
+      "incoming_count": 3,
+      "passed": true
+    },
+    {
+      "actor": 3,
+      "move": 5,
+      "goal": [
+        2,
+        4,
+        7
+      ],
+      "incoming_count": 4,
+      "passed": true
+    },
+    {
+      "actor": 6,
+      "move": 1,
+      "goal": [
+        5,
+        6,
+        5
+      ],
+      "incoming_count": 3,
+      "passed": true
+    },
+    {
+      "actor": 6,
+      "move": 2,
+      "goal": [
+        4,
+        5,
+        6
+      ],
+      "incoming_count": 2,
+      "passed": true
+    },
+    {
+      "actor": 6,
+      "move": 3,
+      "goal": [
+        4,
+        6,
+        4
+      ],
+      "incoming_count": 3,
+      "passed": true
+    },
+    {
+      "actor": 7,
+      "move": 0,
+      "goal": [
+        4,
+        4,
+        5
+      ],
+      "incoming_count": 4,
+      "passed": true
+    },
+    {
+      "actor": 7,
+      "move": 1,
+      "goal": [
+        3,
+        3,
+        5
+      ],
+      "incoming_count": 4,
+      "passed": true
+    },
+    {
+      "actor": 7,
+      "move": 2,
+      "goal": [
+        3,
+        4,
+        4
+      ],
+      "incoming_count": 5,
+      "passed": true
+    },
+    {
+      "actor": 7,
+      "move": 3,
+      "goal": [
+        3,
+        4,
+        6
+      ],
+      "incoming_count": 4,
+      "passed": true
+    },
+    {
+      "actor": 7,
+      "move": 4,
+      "goal": [
+        3,
+        4,
+        6
+      ],
+      "incoming_count": 4,
+      "passed": true
+    },
+    {
+      "actor": 7,
+      "move": 5,
+      "goal": [
+        3,
+        4,
+        4
+      ],
+      "incoming_count": 5,
+      "passed": true
+    },
+    {
+      "actor": 10,
+      "move": 2,
+      "goal": [
+        7,
+        -3,
+        -2
+      ],
+      "incoming_count": 4,
+      "passed": true
+    },
+    {
+      "actor": 10,
+      "move": 3,
+      "goal": [
+        7,
+        -1,
+        -1
+      ],
+      "incoming_count": 4,
+      "passed": true
+    },
+    {
+      "actor": 10,
+      "move": 4,
+      "goal": [
+        6,
+        -2,
+        -2
+      ],
+      "incoming_count": 4,
+      "passed": true
+    },
+    {
+      "actor": 10,
+      "move": 5,
+      "goal": [
+        8,
+        -2,
+        -2
+      ],
+      "incoming_count": 6,
+      "passed": true
+    },
+    {
+      "actor": 14,
+      "move": 0,
+      "goal": [
+        3,
+        3,
+        5
+      ],
+      "incoming_count": 3,
+      "passed": true
+    },
+    {
+      "actor": 14,
+      "move": 1,
+      "goal": [
+        2,
+        2,
+        5
+      ],
+      "incoming_count": 4,
+      "passed": true
+    },
+    {
+      "actor": 14,
+      "move": 2,
+      "goal": [
+        2,
+        3,
+        4
+      ],
+      "incoming_count": 4,
+      "passed": true
+    },
+    {
+      "actor": 14,
+      "move": 3,
+      "goal": [
+        2,
+        3,
+        6
+      ],
+      "incoming_count": 4,
+      "passed": true
+    },
+    {
+      "actor": 14,
+      "move": 4,
+      "goal": [
+        1,
+        3,
+        6
+      ],
+      "incoming_count": 6,
+      "passed": true
+    },
+    {
+      "actor": 14,
+      "move": 5,
+      "goal": [
+        1,
+        3,
+        4
+      ],
+      "incoming_count": 4,
+      "passed": true
+    }
+  ],
+  "scope": "Local kinematic heuristic only; does not assert that a full route exists or that the structure remains connected."
+}

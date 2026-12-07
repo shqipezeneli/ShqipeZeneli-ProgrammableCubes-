@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "orphan_checkpoint_recovered": true,
+  "pointer_not_mutated_during_read": true,
+  "independent_full_replay_retained": true,
+  "cache_isolated_from_returned_array": true,
+  "invalid_dtype_rejected": true,
+  "fixture_directory": "validation_fixtures\\77de208038d840669c91b94307cf47e0",
+  "scope": "Validation fixtures only; global experiment bests were not changed."
+}

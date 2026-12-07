@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "checks": 63888,
+  "max_l1": 2,
+  "max_coordinate": 1,
+  "scope": "Consistency checks of the distance relaxation for official displacements over the tested coordinate range."
+}

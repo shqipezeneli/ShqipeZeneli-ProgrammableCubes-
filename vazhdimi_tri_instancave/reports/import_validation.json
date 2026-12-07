@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checks": [
+    "official replay before import",
+    "new directories only",
+    "better incumbent not downgraded",
+    "inferior incumbent updated",
+    "imported chromosome checksums match",
+    "three recoverable import records",
+    "bounded discovery at Kaggle-style nested dataset path"
+  ],
+  "working_test_directory": "C:\\Users\\DELL\\Desktop\\ESA-Programmable-Cubes\\codex_experiments\\optimization_20261205_v1\\integration_tests\\1796661782528113100"
+}

@@ -1,0 +1,4 @@
+Burimi: https://github.com/esa/SpOC3/tree/main/Challenge%203%20Programmable%20Cubes
+Simulatori dhe datasetet janë nga ESA; nuk janë krijuar si pjesë e këtij optimizimi.
+Të 17 skedarët u krahasuan me hash-et Git të burimit zyrtar. Shih reports/official_source_integrity.json.
+Licenca e burimit: GPL-3.0.

@@ -1,0 +1,70 @@
+[
+  {
+    "file": "CubeMoveset.py",
+    "matches_official": true
+  },
+  {
+    "file": "data/Enterprise/Initial_Config.npy",
+    "matches_official": true
+  },
+  {
+    "file": "data/Enterprise/Initial_Cube_Types.npy",
+    "matches_official": true
+  },
+  {
+    "file": "data/Enterprise/Target_Config.npy",
+    "matches_official": true
+  },
+  {
+    "file": "data/Enterprise/Target_Cube_Types.npy",
+    "matches_official": true
+  },
+  {
+    "file": "data/ISS/Initial_Config.npy",
+    "matches_official": true
+  },
+  {
+    "file": "data/ISS/Initial_Cube_Types.npy",
+    "matches_official": true
+  },
+  {
+    "file": "data/ISS/Target_Config.npy",
+    "matches_official": true
+  },
+  {
+    "file": "data/ISS/Target_Cube_Types.npy",
+    "matches_official": true
+  },
+  {
+    "file": "data/JWST/Initial_Config.npy",
+    "matches_official": true
+  },
+  {
+    "file": "data/JWST/Initial_Cube_Types.npy",
+    "matches_official": true
+  },
+  {
+    "file": "data/JWST/Target_Config.npy",
+    "matches_official": true
+  },
+  {
+    "file": "data/JWST/Target_Cube_Types.npy",
+    "matches_official": true
+  },
+  {
+    "file": "problems/Enterprise.json",
+    "matches_official": true
+  },
+  {
+    "file": "problems/ISS.json",
+    "matches_official": true
+  },
+  {
+    "file": "problems/JWST.json",
+    "matches_official": true
+  },
+  {
+    "file": "programmable_cubes_UDP.py",
+    "matches_official": true
+  }
+]
