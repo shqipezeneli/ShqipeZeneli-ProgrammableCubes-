@@ -1,0 +1,65 @@
+{
+  "format": "ESA_SpOC3_verified_bundle_v1",
+  "created_utc": "2026-12-07T16:41:58.269158+00:00",
+  "preserved_original_cells": 177,
+  "appended_cells": 60,
+  "results": [
+    {
+      "instanca": "ISS",
+      "kube_sakte": 148,
+      "kube_gjithsej": 148,
+      "fitness_zyrtar": -0.9872316284538508,
+      "komanda": 587,
+      "chromosome_sha256": "c661d5ac032254d1355a2caa61308d0faeae36708072bdc133b2c16a365224f2",
+      "verifikuar_me_simulatorin_zyrtar": true,
+      "optimaliteti_global_i_provuar": false,
+      "koha_utc": "2026-12-07T16:31:31.663296+00:00",
+      "baseline_e_arkivit": {
+        "instanca": "ISS",
+        "fitness_zyrtar": -0.9837513227513228,
+        "kube_sakte": 148,
+        "komanda": 747,
+        "chromosome_sha256": "e48c9359918ad062584576981c3d334cb9acbba26b5c716980cc10e7f811fc9a",
+        "source": "source\\kerkimi_nates_20261203_234605_e4e267\\experiments\\ISS\\continuous_pruning_blloqe_286b1fdd93144398b731c2f700100fbe\\chromosome.npy"
+      }
+    },
+    {
+      "instanca": "JWST",
+      "kube_sakte": 627,
+      "kube_gjithsej": 643,
+      "fitness_zyrtar": -0.9334875703703704,
+      "komanda": 7246,
+      "chromosome_sha256": "08568a1158a8f07f775415076a8dd4aaaf84c8a8b2ae66a5adb352e2651bcaf5",
+      "verifikuar_me_simulatorin_zyrtar": true,
+      "optimaliteti_global_i_provuar": false,
+      "koha_utc": "2026-12-07T16:31:43.141576+00:00",
+      "baseline_e_arkivit": {
+        "instanca": "JWST",
+        "fitness_zyrtar": -0.7638964222222222,
+        "kube_sakte": 533,
+        "komanda": 3381,
+        "chromosome_sha256": "36b85a17df948ffc31f4b4e2390b91f6f11746d1b72c15c707359c61cadeaa6e",
+        "source": "source\\kerkimi_nates_20261203_234605_e4e267\\experiments\\JWST\\continuous_perturbim_bfs_checkpoint_ef54ab138f8441e1b495e5a36648854e\\chromosome.npy"
+      }
+    },
+    {
+      "instanca": "Enterprise",
+      "kube_sakte": 1445,
+      "kube_gjithsej": 1472,
+      "fitness_zyrtar": -0.95128441314554,
+      "komanda": 17328,
+      "chromosome_sha256": "cba744307970dee985000bf68bf5526d99d693b5a4ad472a08125577bb014b14",
+      "verifikuar_me_simulatorin_zyrtar": true,
+      "optimaliteti_global_i_provuar": false,
+      "koha_utc": "2026-12-07T16:31:58.824922+00:00",
+      "baseline_e_arkivit": {
+        "instanca": "Enterprise",
+        "fitness_zyrtar": -0.8062898591549296,
+        "kube_sakte": 1263,
+        "komanda": 6759,
+        "chromosome_sha256": "0d11a25479d9fcb541789f0dbf841d0d4b099abdac1e7058b625d3dd6136f3e2",
+        "source": "source\\kerkimi_nates_20261203_234605_e4e267\\champions\\Enterprise\\20261121_204339_280f52\\best.npy"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "instanca": "ISS",
+      "fitness_zyrtar": -0.9837513227513228,
+      "kube_sakte": 148,
+      "komanda": 747,
+      "chromosome_sha256": "e48c9359918ad062584576981c3d334cb9acbba26b5c716980cc10e7f811fc9a",
+      "source": "source\\kerkimi_nates_20261203_234605_e4e267\\experiments\\ISS\\continuous_pruning_blloqe_286b1fdd93144398b731c2f700100fbe\\chromosome.npy"
+    },
+    {
+      "instanca": "JWST",
+      "fitness_zyrtar": -0.7638964222222222,
+      "kube_sakte": 533,
+      "komanda": 3381,
+      "chromosome_sha256": "36b85a17df948ffc31f4b4e2390b91f6f11746d1b72c15c707359c61cadeaa6e",
+      "source": "source\\kerkimi_nates_20261203_234605_e4e267\\experiments\\JWST\\continuous_perturbim_bfs_checkpoint_ef54ab138f8441e1b495e5a36648854e\\chromosome.npy"
+    },
+    {
+      "instanca": "Enterprise",
+      "fitness_zyrtar": -0.8062898591549296,
+      "kube_sakte": 1263,
+      "komanda": 6759,
+      "chromosome_sha256": "0d11a25479d9fcb541789f0dbf841d0d4b099abdac1e7058b625d3dd6136f3e2",
+      "source": "source\\kerkimi_nates_20261203_234605_e4e267\\champions\\Enterprise\\20261121_204339_280f52\\best.npy"
+    }
+  ],
+  "versions": {
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "numba": "0.68.1",
+    "matplotlib": "3.11.2"
+  }
+}

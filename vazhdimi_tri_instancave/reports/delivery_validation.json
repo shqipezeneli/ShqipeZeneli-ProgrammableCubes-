@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "original_cells_preserved": 177,
+  "code_files_syntax_checked": 61,
+  "added_verification_cells_executed": 28,
+  "full_historical_notebook_run": false,
+  "elapsed_seconds": 48.537248300155625,
+  "final_results": [
+    {
+      "instanca": "ISS",
+      "kube_sakte": 148,
+      "kube_gjithsej": 148,
+      "komanda": 587,
+      "fitness_zyrtar": -0.9872316284538508,
+      "perqindja": 100.0,
+      "chromosome_sha256": "c661d5ac032254d1355a2caa61308d0faeae36708072bdc133b2c16a365224f2"
+    },
+    {
+      "instanca": "JWST",
+      "kube_sakte": 627,
+      "kube_gjithsej": 643,
+      "komanda": 7246,
+      "fitness_zyrtar": -0.9334875703703704,
+      "perqindja": 97.51166407465007,
+      "chromosome_sha256": "08568a1158a8f07f775415076a8dd4aaaf84c8a8b2ae66a5adb352e2651bcaf5"
+    },
+    {
+      "instanca": "Enterprise",
+      "kube_sakte": 1445,
+      "kube_gjithsej": 1472,
+      "komanda": 17328,
+      "fitness_zyrtar": -0.95128441314554,
+      "perqindja": 98.16576086956522,
+      "chromosome_sha256": "cba744307970dee985000bf68bf5526d99d693b5a4ad472a08125577bb014b14"
+    }
+  ]
+}

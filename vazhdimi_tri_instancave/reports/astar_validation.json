@@ -1,0 +1,1479 @@
+{
+  "status": "passed",
+  "seed": 1215001,
+  "reference": "Official ESA simulator transitions from the saved ISS sequence",
+  "tests": 84,
+  "cases": [
+    {
+      "prefix_commands": 0,
+      "actors": [
+        0,
+        108
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 0,
+      "actors": [
+        0,
+        108,
+        2
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 0,
+      "actors": [
+        0,
+        108,
+        2,
+        98
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 0,
+      "actors": [
+        0,
+        108,
+        2,
+        98,
+        47
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 29,
+      "actors": [
+        126,
+        12
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          126,
+          1
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 29,
+      "actors": [
+        126,
+        12,
+        1
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          126,
+          1
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 29,
+      "actors": [
+        126,
+        12,
+        1,
+        105
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          126,
+          1
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 29,
+      "actors": [
+        126,
+        12,
+        1,
+        105,
+        64
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          126,
+          1
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 58,
+      "actors": [
+        146,
+        64
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          146,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 58,
+      "actors": [
+        146,
+        64,
+        30
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          146,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 58,
+      "actors": [
+        146,
+        64,
+        30,
+        122
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          146,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 58,
+      "actors": [
+        146,
+        64,
+        30,
+        122,
+        41
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          146,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 87,
+      "actors": [
+        129,
+        120
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          129,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 87,
+      "actors": [
+        129,
+        120,
+        2
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          129,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 87,
+      "actors": [
+        129,
+        120,
+        2,
+        88
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          129,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 87,
+      "actors": [
+        129,
+        120,
+        2,
+        88,
+        86
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          129,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 116,
+      "actors": [
+        42,
+        62
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          42,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 116,
+      "actors": [
+        42,
+        62,
+        19
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          42,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 116,
+      "actors": [
+        42,
+        62,
+        19,
+        44
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          42,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 116,
+      "actors": [
+        42,
+        62,
+        19,
+        44,
+        124
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          42,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 145,
+      "actors": [
+        147,
+        68
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          147,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 145,
+      "actors": [
+        147,
+        68,
+        14
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          147,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 145,
+      "actors": [
+        147,
+        68,
+        14,
+        130
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          147,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 145,
+      "actors": [
+        147,
+        68,
+        14,
+        130,
+        96
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          147,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 174,
+      "actors": [
+        86,
+        68
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          86,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 174,
+      "actors": [
+        86,
+        68,
+        77
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          86,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 174,
+      "actors": [
+        86,
+        68,
+        77,
+        29
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          86,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 174,
+      "actors": [
+        86,
+        68,
+        77,
+        29,
+        138
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          86,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 203,
+      "actors": [
+        104,
+        72
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          104,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 203,
+      "actors": [
+        104,
+        72,
+        14
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          104,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 203,
+      "actors": [
+        104,
+        72,
+        14,
+        139
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          104,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 203,
+      "actors": [
+        104,
+        72,
+        14,
+        139,
+        138
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          104,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 232,
+      "actors": [
+        29,
+        84
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          29,
+          1
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 232,
+      "actors": [
+        29,
+        84,
+        64
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          29,
+          1
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 232,
+      "actors": [
+        29,
+        84,
+        64,
+        69
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          29,
+          1
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 232,
+      "actors": [
+        29,
+        84,
+        64,
+        69,
+        145
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          29,
+          1
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 261,
+      "actors": [
+        66,
+        139
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          66,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 261,
+      "actors": [
+        66,
+        139,
+        24
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          66,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 261,
+      "actors": [
+        66,
+        139,
+        24,
+        107
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          66,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 261,
+      "actors": [
+        66,
+        139,
+        24,
+        107,
+        54
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          66,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 290,
+      "actors": [
+        31,
+        75
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          31,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 290,
+      "actors": [
+        31,
+        75,
+        65
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          31,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 290,
+      "actors": [
+        31,
+        75,
+        65,
+        109
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          31,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 290,
+      "actors": [
+        31,
+        75,
+        65,
+        109,
+        37
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          31,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 319,
+      "actors": [
+        98,
+        93
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          98,
+          4
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 319,
+      "actors": [
+        98,
+        93,
+        20
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          98,
+          4
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 319,
+      "actors": [
+        98,
+        93,
+        20,
+        64
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          98,
+          4
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 319,
+      "actors": [
+        98,
+        93,
+        20,
+        64,
+        77
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          98,
+          4
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 348,
+      "actors": [
+        47,
+        142
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          47,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 348,
+      "actors": [
+        47,
+        142,
+        48
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          47,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 348,
+      "actors": [
+        47,
+        142,
+        48,
+        82
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          47,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 348,
+      "actors": [
+        47,
+        142,
+        48,
+        82,
+        62
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          47,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 377,
+      "actors": [
+        106,
+        54
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          106,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 377,
+      "actors": [
+        106,
+        54,
+        15
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          106,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 377,
+      "actors": [
+        106,
+        54,
+        15,
+        3
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          106,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 377,
+      "actors": [
+        106,
+        54,
+        15,
+        3,
+        38
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          106,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 406,
+      "actors": [
+        105,
+        68
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          105,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 406,
+      "actors": [
+        105,
+        68,
+        100
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          105,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 406,
+      "actors": [
+        105,
+        68,
+        100,
+        85
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          105,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 406,
+      "actors": [
+        105,
+        68,
+        100,
+        85,
+        37
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          105,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 435,
+      "actors": [
+        50,
+        116
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          50,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 435,
+      "actors": [
+        50,
+        116,
+        19
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          50,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 435,
+      "actors": [
+        50,
+        116,
+        19,
+        29
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          50,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 435,
+      "actors": [
+        50,
+        116,
+        19,
+        29,
+        121
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          50,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 464,
+      "actors": [
+        44,
+        66
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          44,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 464,
+      "actors": [
+        44,
+        66,
+        117
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          44,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 464,
+      "actors": [
+        44,
+        66,
+        117,
+        15
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          44,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 464,
+      "actors": [
+        44,
+        66,
+        117,
+        15,
+        83
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          44,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 493,
+      "actors": [
+        111,
+        120
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          111,
+          4
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 493,
+      "actors": [
+        111,
+        120,
+        55
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          111,
+          4
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 493,
+      "actors": [
+        111,
+        120,
+        55,
+        25
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          111,
+          4
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 493,
+      "actors": [
+        111,
+        120,
+        55,
+        25,
+        3
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          111,
+          4
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 522,
+      "actors": [
+        77,
+        15
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          77,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 522,
+      "actors": [
+        77,
+        15,
+        58
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          77,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 522,
+      "actors": [
+        77,
+        15,
+        58,
+        28
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          77,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 522,
+      "actors": [
+        77,
+        15,
+        58,
+        28,
+        3
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          77,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 551,
+      "actors": [
+        2,
+        72
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          2,
+          2
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 551,
+      "actors": [
+        2,
+        72,
+        119
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          2,
+          2
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 551,
+      "actors": [
+        2,
+        72,
+        119,
+        112
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          2,
+          2
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 551,
+      "actors": [
+        2,
+        72,
+        119,
+        112,
+        117
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          2,
+          2
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 580,
+      "actors": [
+        52,
+        117
+      ],
+      "group_size": 2,
+      "route": [
+        [
+          52,
+          1
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 580,
+      "actors": [
+        52,
+        117,
+        122
+      ],
+      "group_size": 3,
+      "route": [
+        [
+          52,
+          1
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 580,
+      "actors": [
+        52,
+        117,
+        122,
+        49
+      ],
+      "group_size": 4,
+      "route": [
+        [
+          52,
+          1
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 580,
+      "actors": [
+        52,
+        117,
+        122,
+        49,
+        71
+      ],
+      "group_size": 5,
+      "route": [
+        [
+          52,
+          1
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    }
+  ],
+  "scope": "Checks exact one-step routing with independently simulated endpoints; does not prove search completeness or global optimality."
+}

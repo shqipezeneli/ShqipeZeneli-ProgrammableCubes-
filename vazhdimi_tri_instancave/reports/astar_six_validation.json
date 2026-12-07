@@ -1,0 +1,348 @@
+{
+  "status": "passed",
+  "tests": 17,
+  "cases": [
+    {
+      "prefix_commands": 0,
+      "actors": [
+        0,
+        54,
+        34,
+        27,
+        25,
+        42
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          0,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 36,
+      "actors": [
+        40,
+        125,
+        9,
+        23,
+        122,
+        118
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          40,
+          2
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 72,
+      "actors": [
+        90,
+        118,
+        41,
+        124,
+        42,
+        61
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          90,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 108,
+      "actors": [
+        27,
+        59,
+        32,
+        70,
+        36,
+        43
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          27,
+          4
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 144,
+      "actors": [
+        147,
+        117,
+        125,
+        71,
+        77,
+        54
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          147,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 180,
+      "actors": [
+        93,
+        16,
+        2,
+        57,
+        145,
+        83
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          93,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 216,
+      "actors": [
+        144,
+        19,
+        109,
+        21,
+        0,
+        140
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          144,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 252,
+      "actors": [
+        40,
+        14,
+        41,
+        30,
+        15,
+        141
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          40,
+          4
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 288,
+      "actors": [
+        33,
+        7,
+        23,
+        130,
+        105,
+        72
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          33,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 324,
+      "actors": [
+        11,
+        60,
+        64,
+        136,
+        20,
+        24
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          11,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 360,
+      "actors": [
+        91,
+        117,
+        19,
+        62,
+        45,
+        107
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          91,
+          5
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 396,
+      "actors": [
+        95,
+        40,
+        115,
+        146,
+        135,
+        30
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          95,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 432,
+      "actors": [
+        50,
+        19,
+        130,
+        20,
+        12,
+        89
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          50,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 468,
+      "actors": [
+        134,
+        43,
+        31,
+        121,
+        65,
+        137
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          134,
+          4
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 504,
+      "actors": [
+        39,
+        57,
+        30,
+        141,
+        42,
+        43
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          39,
+          3
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 540,
+      "actors": [
+        146,
+        125,
+        54,
+        14,
+        22,
+        69
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          146,
+          4
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    },
+    {
+      "prefix_commands": 576,
+      "actors": [
+        18,
+        95,
+        116,
+        108,
+        126,
+        117
+      ],
+      "group_size": 6,
+      "route": [
+        [
+          18,
+          0
+        ]
+      ],
+      "expanded": 1,
+      "passed": true
+    }
+  ],
+  "seed": 1485001,
+  "scope": "Six-cube contracted routing checked against official one-step endpoints; no global optimality or exhaustive coverage claim."
+}
